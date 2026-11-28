@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Iordanescu's first Watford interview - what we learned](https://www.bbc.co.uk/sport/football/articles/cw7726543kyzo) - **BBC News**
-2. ['Only one way to enjoy it; win!' - Iraola relishing first Merseyside derby](https://www.skysports.com/football/video/13617207/liverpool-andoni-iraola-previews-merseyside-derby-against-everton) - **Sky Sports**
-3. [Chelsea chase Jacobo Ramon and make Badiashile transfer decision](https://football-italia.net/chelsea-chase-ramon-badiashile-transfer-2027/) - **Football Italia**
-4. ['We won't take any risks' | Poch provides Bruno illness update](https://www.skysports.com/football/video/13617205/manchester-utd-latest-mauricio-pochettino-provides-update-on-bruno-fernandes) - **Sky Sports**
-5. [Studious Andrews sees Pochettino's imprints on United](https://www.rte.ie/sport/soccer/2026/1127/1600908-studious-andrews-sees-pochettinos-imprints-on-united/) - **RTE**
-6. [Rohit Sharma to captain Mumbai in 2027 IPL](https://www.channelnewsasia.com/sport/rohit-sharma-captain-mumbai-in-2027-ipl-6587851) - **CNA**
-7. [Barcelona greatly admire Manchester City megastar who dreams of playing in Spain – report](https://barcauniversal.com/barcelona-greatly-admire-manchester-city-megastar-who-dreams-of-playing-in-spain-report/) - **Barcauniversal.com**
-8. [The local boy aiming to be at the heart of Cardiff City's derby aims](https://www.bbc.com/sport/football/articles/cq23jpng4gy9o) - **BBC News**
-9. [Every word of Mauricio Pochettino’s Brentford pre-match press conference – live updates](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ca0dd2fd-9294-4d94-87ba-32c900783300) - **Yahoo Entertainment**
-10. [From Sachin Tendulkar to Rohit Sharma: All 10 Mumbai Indians captains and their records](https://timesofindia.indiatimes.com/sports/cricket/news/from-sachin-tendulkar-to-rohit-sharma-all-10-mumbai-indians-captains-and-their-records/articleshow/136219814.cms) - **The Times of India**
+1. ['You're not welcome here' - Chelsea's Fofana booed by own fans](https://www.bbc.com/sport/football/articles/cmqlqeqd4wg5o) - **BBC News**
+2. ['You're not welcome here' - Chelsea's Fofana booed by own fans](https://www.bbc.co.uk/sport/football/articles/cmqlqeqd4wg5o) - **BBC News**
+3. [Van de Ven And Tonali To Start | 4-2-3-1 Tottenham Hotspur Predicted Lineup Vs Sunderland](https://the4thofficial.net/2026/11/van-de-ven-and-tonali-to-start-4-2-3-1-tottenham-hotspur-predicted-lineup-vs-sunderland/) - **The4thofficial.net**
+4. [Huge blow for Arsenal! David Raya misses training as doubts grow over his fitness for Manchester City showdown](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_ba5563a7-c1b5-451a-a2f5-868405ea79ff) - **Yahoo Entertainment**
+5. [Farm that became a football factory: Club where Man United, Liverpool, Man City, Leeds and Ireland legends started out is back in national Cup final... and hoping it's the first of many more glory days](https://www.dailymail.com/sport/football/article-16327277/Farm-football-factory-Club-Man-United-Liverpool-Man-City-Leeds-Ireland-legends-started-national-Cup-final-hoping-glory-days.html) - **Dailymail.com**
+6. [Premier League: Substitute Emegha pulls goal back for Chelsea to half Forest lead](https://www.bbc.com/sport/football/live/cme3d91zygp8t) - **BBC News**
+7. [Man United eyeing Josh King, Morgan Gibbs-White to strengthen Pochettino’s attack](https://thepeoplesperson.com/2026/11/27/manchester-united-eye-josh-king-and-morgan-gibbs-white-323662/) - **The Peoples Person**
+8. [West Ham interested in signing Arsenal youngster who is out on loan](https://www.justarsenal.com/west-ham-interested-in-signing-arsenal-youngster-who-is-out-on-loan/426659) - **Just Arsenal News**
+9. [Big-Time Black Friday Streaming Savings: Apple TV, Disney+, HBO Max, Hulu, and Paramount+ Are All on Sale](https://uk.pcmag.com/video-streaming-services/168675/video-streaming-deals-apple-tv-disney-plus-hbo-hulu-black-friday) - **PCMag.com**
+10. [Football Daily](https://www.bbc.co.uk/sounds/play/p0pqb0nm?at_campaign=rss) - **BBC News**
 
 
 ---
-*최근 업데이트: 2026-11-28 22:59:36 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-11-29 06:39:36 (KST) / (하루 100회 제한 준수 중)*
