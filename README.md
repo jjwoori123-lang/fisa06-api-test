@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liverpool want another Barcelona star in January](https://getfootballnewsspain.com/liverpool-want-another-barcelona-star-in-january-2/) - **Getfootballnewsspain.com**
-2. [Pochettino says Man United rebuild tougher than expected after Brentford rout](https://www.channelnewsasia.com/sport/pochettino-says-man-united-rebuild-tougher-expected-after-brentford-rout-6589806) - **CNA**
-3. [Mauricio Pochettino warns Man United stars cannot rely on the 'badge' and 'history' to bail them out of relegation fight - insisting 'the whole club' is to blame for plight after 4-0 defeat](https://www.dailymail.com/sport/football/article-16329337/Mauricio-Pochettino-warns-Man-United-stars-rely-badge-history-bail-relegation-fight-insisting-club-blame-plight-4-0-defeat.html) - **Dailymail.com**
-4. [Pochettino admits Man Utd job is tougher than he expected](https://www.skysports.com/football/news/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing) - **Sky Sports**
-5. [Arsenal v Manchester City Preview: Team News, Predicted Lineup and Score Prediction](https://www.justarsenal.com/arsenal-v-manchester-city-preview-team-news-predicted-lineup-and-score-prediction/426746) - **Just Arsenal News**
-6. [From jeers to European dreams - how Farke transformed Leeds](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_38bf4704-3a8d-4b22-8035-a19fb9f9a592) - **Yahoo Entertainment**
-7. [From jeers to European dreams - how Farke transformed Leeds](https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo) - **BBC News**
-8. [Match Preview: Liverpool looking to build momentum against Everton](https://anfieldindex.com/103740/match-preview-liverpool-looking-to-build-momentum-against-everton.html) - **Anfieldindex.com**
-9. [12x possession lost, 75% duels lost, 0 crosses: Joshua Zirkzee failed to make rare chance count; he let Pochettino down v Brentford](https://thepeoplesperson.com/2026/11/28/joshua-zirkzee-lets-mauricio-pochettino-down-for-man-united-323763/) - **The Peoples Person**
-10. [Leeds fans can dream big but players must stay grounded, says Farke](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9d66ed2a-aaf5-47ed-a2b9-b47652e96f39) - **Yahoo Entertainment**
+1. [3 free agents Astros must sign before expected MLB lockout](https://clutchpoints.com/mlb/houston-astros/3-free-agents-astros-must-sign-before-expected-mlb-lockout) - **ClutchPoints**
+2. [Can Kenya's rising political star turn popularity into a presidential bid?](https://www.bbc.co.uk/news/articles/cj20v5wg3ezno) - **BBC News**
+3. [2026 PDC Darts Players Championship Finals Day 3 predictions and previews](https://www.sportingnews.com/us/darts/news/2026-darts-players-championship-finals-day-3-prediction-preview/e007645b2669172e5b06fc37) - **Sporting News**
+4. [Deportivo La Coruna vs Barcelona: Preview, predicted teams and where to watch](https://www.101greatgoals.com/match-previews/la-liga-matches/deportivo-la-coruna-vs-barcelona-preview-team-news-line-ups-stats-where-to-watch-tv-channel-live-online-stream-prediction/) - **101 Great Goals**
+5. [Pochettino’s Nightmare Debut Sees United Thrashed 4-0](https://gamedaychatter.com/pochettinos-nightmare-debut-sees-united-thrashed-4-0/) - **Gamedaychatter.com**
+6. [Joseph winner sinks Flying Antelopes](https://punchng.com/joseph-winner-sinks-flying-antelopes/) - **The Punch**
+7. [Chelsea, Everton eye out-of-favour Aina](https://punchng.com/chelsea-everton-eye-out-of-favour-aina/) - **The Punch**
+8. [3SC hit with stadium ban, N5m fine over fan violence](https://punchng.com/3sc-hit-with-stadium-ban-n5m-fine-over-fan-violence/) - **The Punch**
+9. [Puma Orbita Match Premier League Thrill Football $29.99 @jimkiddsports](https://www.ozbargain.com.au/node/986365) - **Ozbargain.com.au**
+10. [Ipswich Show Grit Salvage Point in Stunning Display](https://gamedaytimes.com/ipswich-show-grit-but-villa-still-dominate-the-draw/) - **Gamedaytimes.com**
 
 
 ---
-*최근 업데이트: 2026-11-30 04:08:11 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-11-30 10:27:29 (KST) / (하루 100회 제한 준수 중)*
