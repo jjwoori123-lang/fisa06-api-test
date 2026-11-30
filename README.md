@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [US money has disrupted European soccer. But will the investment party last or fizzle out? | CNN](https://www.cnn.com/2026/11/29/sport/american-investment-european-soccer-premier-league) - **CNN**
-2. [Arsenal Fans Prepare Something Special for Manchester City’s Visit](https://www.justarsenal.com/arsenal-fans-prepare-something-special-for-manchester-citys-visit/426776) - **Just Arsenal News**
-3. [Arsenal Fans Prepare Something Special for Manchester City’s Visit](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bf41e4f6-02da-4d82-969b-5883d1b0fa00) - **Yahoo Entertainment**
-4. [FanCode explores acquisitions, JVs to expand in overseas markets](https://www.livemint.com/companies/news/fancode-global-expansion-acquisitions-partnerships-dream-sports-11795890524239.html) - **Livemint**
-5. [Real Madrid closely tracking Bundesliga’s defensive prodigy; Barcelona also interested](https://madriduniversal.com/real-madrid-closely-tracking-bundesligas-defensive-prodigy-barcelona-also-interested/) - **Madriduniversal.com**
-6. [Arsenal Predicted XI vs Manchester City: Arteta faces Raya fitness call as Havertz and Eze push for starts](https://aftv.co.uk/match-centre/arsenal-predicted-xi-vs-manchester-city-arteta-faces-raya-fitness-call-as-havertz-and-eze-push-for-starts/) - **Aftv.co.uk**
-7. [Former Newcastle striker who failed to score a single Premier League goal joins eighth-tier Potters Bar Town in third transfer of 2026](https://www.goal.com/en-us/news/former-newcastle-striker-nile-ranger-joins-potters-bar-town-third-transfer-2026/bltccac32d510c1adad) - **Goal.com**
-8. [Tip of the Day: Liverpool to continue Merseyside derby dominance and Bournemouth to make it 11 in a row](https://www.101greatgoals.com/football/tip-of-the-day-liverpool-merseyside-derby/) - **101 Great Goals**
-9. [Where to watch Arsenal vs. Man City live stream, TV channel, start time for Premier League match](https://www.sportingnews.com/us/soccer/news/watch-arsenal-vs-man-city-live-stream-tv-channel-time-premier-league/9eda3c7ac58c165788ea7764) - **Sporting News**
-10. [Karis Memes to Gen Z: We are sorry for making you believe Manchester United was a big team](https://k24.digital/entertainment/celebrity/karis-memes-to-gen-z-we-are-sorry-for-making-you-believe-manchester-united-was-a-big-team) - **K24.digital**
+1. [Desperate Man United have their eyes on Richarlison as Mauricio Pochettino looks to add quality up top in January](https://thepeoplesperson.com/2026/11/29/man-united-eye-tottenhams-richarlison-for-mauricio-pochettino-323871/) - **The Peoples Person**
+2. [Has Scotland got another three-team title race on its hands?](https://www.bbc.com/sport/football/articles/c6y490y2j0vjo) - **BBC News**
+3. [Man City to seek explanation from Pro Ref after contentious Arsenal draw](https://www.channelnewsasia.com/sport/man-city-seek-explanation-pro-ref-after-contentious-arsenal-draw-6591411) - **CNA**
+4. [Journalist details why Noussair Mazraoui left stadium early during Brentford defeat](https://thepeoplesperson.com/2026/11/29/noussair-mazraoui-sent-home-unwell-during-man-united-defeat-323869/) - **The Peoples Person**
+5. [Petit Sparks Debate With His Arsenal 1998 vs 2026 Combined XI – What’s Yours?](https://www.justarsenal.com/petit-sparks-debate-with-his-arsenal-1998-vs-2026-combined-xi-whats-yours/426810) - **Just Arsenal News**
+6. [Barcelona & Atlético Madrid linked with surprise move for Arsenal star](https://getfootballnewsspain.com/barcelona-atletico-madrid-linked-with-surprise-move-for-arsenal-star/) - **Getfootballnewsspain.com**
+7. [Fabregas: ‘Como can never be on Juventus level, but I’m very happy here’](https://football-italia.net/fabregas-como-can-never-be-on-juventus-level/) - **Football Italia**
+8. [Watch: Match of the Day](https://www.bbc.co.uk/iplayer/episode/m0035186/match-of-the-day-29112026?at_campaign=rss&at_medium=RSS) - **BBC News**
+9. [EPL: Man City to lodge formal complaint over officiating in Arsenal draw](https://punchng.com/epl-man-city-to-lodge-formal-complaint-over-officiating-in-arsenal-draw/) - **The Punch**
+10. [Marvel Redefines X-Men With Real Reason They Have So Many Members](https://screenrant.com/x-men-biggest-team-reason-lore-change/) - **Screen Rant**
 
 
 ---
-*최근 업데이트: 2026-11-30 19:34:18 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-01 08:40:45 (KST) / (하루 100회 제한 준수 중)*
