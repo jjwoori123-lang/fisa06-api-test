@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [3 free agents Astros must sign before expected MLB lockout](https://clutchpoints.com/mlb/houston-astros/3-free-agents-astros-must-sign-before-expected-mlb-lockout) - **ClutchPoints**
-2. [Can Kenya's rising political star turn popularity into a presidential bid?](https://www.bbc.co.uk/news/articles/cj20v5wg3ezno) - **BBC News**
-3. [2026 PDC Darts Players Championship Finals Day 3 predictions and previews](https://www.sportingnews.com/us/darts/news/2026-darts-players-championship-finals-day-3-prediction-preview/e007645b2669172e5b06fc37) - **Sporting News**
-4. [Deportivo La Coruna vs Barcelona: Preview, predicted teams and where to watch](https://www.101greatgoals.com/match-previews/la-liga-matches/deportivo-la-coruna-vs-barcelona-preview-team-news-line-ups-stats-where-to-watch-tv-channel-live-online-stream-prediction/) - **101 Great Goals**
-5. [Pochettino’s Nightmare Debut Sees United Thrashed 4-0](https://gamedaychatter.com/pochettinos-nightmare-debut-sees-united-thrashed-4-0/) - **Gamedaychatter.com**
-6. [Joseph winner sinks Flying Antelopes](https://punchng.com/joseph-winner-sinks-flying-antelopes/) - **The Punch**
-7. [Chelsea, Everton eye out-of-favour Aina](https://punchng.com/chelsea-everton-eye-out-of-favour-aina/) - **The Punch**
-8. [3SC hit with stadium ban, N5m fine over fan violence](https://punchng.com/3sc-hit-with-stadium-ban-n5m-fine-over-fan-violence/) - **The Punch**
-9. [Puma Orbita Match Premier League Thrill Football $29.99 @jimkiddsports](https://www.ozbargain.com.au/node/986365) - **Ozbargain.com.au**
-10. [Ipswich Show Grit Salvage Point in Stunning Display](https://gamedaytimes.com/ipswich-show-grit-but-villa-still-dominate-the-draw/) - **Gamedaytimes.com**
+1. [US money has disrupted European soccer. But will the investment party last or fizzle out? | CNN](https://www.cnn.com/2026/11/29/sport/american-investment-european-soccer-premier-league) - **CNN**
+2. [Arsenal Fans Prepare Something Special for Manchester City’s Visit](https://www.justarsenal.com/arsenal-fans-prepare-something-special-for-manchester-citys-visit/426776) - **Just Arsenal News**
+3. [Arsenal Fans Prepare Something Special for Manchester City’s Visit](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_bf41e4f6-02da-4d82-969b-5883d1b0fa00) - **Yahoo Entertainment**
+4. [FanCode explores acquisitions, JVs to expand in overseas markets](https://www.livemint.com/companies/news/fancode-global-expansion-acquisitions-partnerships-dream-sports-11795890524239.html) - **Livemint**
+5. [Real Madrid closely tracking Bundesliga’s defensive prodigy; Barcelona also interested](https://madriduniversal.com/real-madrid-closely-tracking-bundesligas-defensive-prodigy-barcelona-also-interested/) - **Madriduniversal.com**
+6. [Arsenal Predicted XI vs Manchester City: Arteta faces Raya fitness call as Havertz and Eze push for starts](https://aftv.co.uk/match-centre/arsenal-predicted-xi-vs-manchester-city-arteta-faces-raya-fitness-call-as-havertz-and-eze-push-for-starts/) - **Aftv.co.uk**
+7. [Former Newcastle striker who failed to score a single Premier League goal joins eighth-tier Potters Bar Town in third transfer of 2026](https://www.goal.com/en-us/news/former-newcastle-striker-nile-ranger-joins-potters-bar-town-third-transfer-2026/bltccac32d510c1adad) - **Goal.com**
+8. [Tip of the Day: Liverpool to continue Merseyside derby dominance and Bournemouth to make it 11 in a row](https://www.101greatgoals.com/football/tip-of-the-day-liverpool-merseyside-derby/) - **101 Great Goals**
+9. [Where to watch Arsenal vs. Man City live stream, TV channel, start time for Premier League match](https://www.sportingnews.com/us/soccer/news/watch-arsenal-vs-man-city-live-stream-tv-channel-time-premier-league/9eda3c7ac58c165788ea7764) - **Sporting News**
+10. [Karis Memes to Gen Z: We are sorry for making you believe Manchester United was a big team](https://k24.digital/entertainment/celebrity/karis-memes-to-gen-z-we-are-sorry-for-making-you-believe-manchester-united-was-a-big-team) - **K24.digital**
 
 
 ---
-*최근 업데이트: 2026-11-30 10:27:29 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-11-30 19:34:18 (KST) / (하루 100회 제한 준수 중)*
