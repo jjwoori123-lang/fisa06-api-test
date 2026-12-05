@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Real Shaun Harvey - 'Supervillian' to Wrexham's 'top guy' and what he brings to club](https://www.alloutsoccer.com/news/real-shaun-harvey-supervillian-wrexhams-2127903) - **Alloutsoccer.com**
-2. [Neymar Reveals Pep Guardiola Talks Over Joining Manchester City After Leaving Paris Saint-Germain](https://cityxtra.co.uk/CITYXTRA/news/neymar-reveals-pep-guardiola-talks-over-joining-manchester-city-after-leaving-paris-saint-germain) - **Cityxtra.co.uk**
-3. [Premier League team boss wants Man City charges verdict before Champions League race ends](https://www.alloutsoccer.com/news/premier-league-manchester-city-verdict-2127907) - **Alloutsoccer.com**
-4. [Arsenal are playing in third gear when they should be out of sight - what's causing the problems that have 'p****d off' Mikel Arteta?](https://www.dailymail.com/sport/football/article-16342327/arsenal-mikel-arteta-problems-analysis.html) - **Dailymail.com**
-5. [The Rehabilitation of Wayne Rooney: What's behind his transformation from overweight, 'suicidal' and passed out on a pool table to thriving as 'I'm a Celebrity' star turn](https://www.dailymail.com/sport/football/article-16338839/Wayne-Rooney-Rehabilitation-Celebrity.html) - **Dailymail.com**
-6. [Former England captain Stokes among 282 players in IPL 2027 auction](https://www.channelnewsasia.com/sport/former-england-captain-stokes-among-282-players-in-ipl-2027-auction-6603056) - **CNA**
-7. [Shaw Shanks Defence, Team Brentford, Arteta Misdirects, Mouthy Moyes, What You Smiling For?](https://shows.acast.com/the-second-captains-podcast-1/episodes/shaw-shanks-defence-team-brentford-arteta-misdirects-mouthy) - **Acast.com**
-8. [Another club has joined the race to sign Virgil van Dijk amid Liverpool contract uncertainty](https://anfieldindex.com/103926/another-club-has-joined-the-race-to-sign-virgil-van-dijk-amid-liverpool-contract-uncertainty.html) - **Anfieldindex.com**
-9. [Mikel Arteta launches huge rant after Arsenal’s draw with Brentford](https://eplindex.com/153066/mikel-arteta-launches-huge-rant-after-arsenals-draw-with-brentford.html) - **English Premier League Index - Opta Stats**
+1. [Warner snubbed from IPL auction list, Beardman fetches max base price](https://www.abc.net.au/news/2026-12-04/cricket-warner-snubbed-ipl-auction-shortlist-beardman-max-price/107461148) - **ABC News (AU)**
+2. [Christopher Vivell: Days after new deal, German set to play significant role in Jason Wilcox’s absence](https://thepeoplesperson.com/2026/12/04/christopher-vivell-role-after-jason-wilcox-exit-at-man-united-324240/) - **The Peoples Person**
+3. [Who has made Troy's Premier League team of the week?](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_eced9ab0-d697-46d0-8b6d-a1d3dad7f56b) - **Yahoo Entertainment**
+4. [Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o) - **BBC News**
+5. [Malik Tillman: Man United target changes transfer stance ahead of January](https://thepeoplesperson.com/2026/12/04/man-united-monitor-malik-tillman-as-bayer-leverkusen-seek-exit-324233/) - **The Peoples Person**
+6. [NPFL’s N37bn squad value masks commercial gaps](https://punchng.com/npfls-n37bn-squad-value-masks-commercial-gaps/) - **The Punch**
+7. [Papers: Trio of Man Utd stars heading for Old Trafford exit in January](https://www.skysports.com/football/transfer-paper-talk/13619688/manchester-united-transfer-news-trio-of-stars-heading-for-old-trafford-exit-in-january-paper-talk) - **Sky Sports**
+8. [Arsenal is prepared for January swoop for Premier League striker](https://www.justarsenal.com/arsenal-is-prepared-for-january-swoop-for-premier-league-striker/427098) - **Just Arsenal News**
+9. [Who is talking rubbish? Sutton's predictions v Count Binface](https://www.bbc.co.uk/sport/football/articles/cr7821ved12po) - **BBC News**
+10. [Fantasy baseball's biggest winners from hot stove season so far include Shota Imanaga and Luis Arraez](https://www.cbssports.com/fantasy/baseball/news/fantasy-baseballs-biggest-winners-from-hot-stove-2026-season/) - **CBS Sports**
 
 
 ---
-*최근 업데이트: 2026-12-05 02:46:56 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-05 09:44:18 (KST) / (하루 100회 제한 준수 중)*
