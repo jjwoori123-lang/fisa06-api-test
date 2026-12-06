@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [What if Manchester United actually get relegated?](https://clutchpoints.com/soccer/what-if-manchester-united-actually-get-relegated) - **ClutchPoints**
-2. [Yohanna eyes January loan](https://punchng.com/yohanna-eyes-january-loan/) - **The Punch**
-3. [Xabi Alonso shuts down Chelsea firing speculation with blunt reply ahead of Liverpool reunion](https://www.alloutsoccer.com/news/xabi-alonso-chelsea-firing-liverpool-2128871) - **Alloutsoccer.com**
-4. [Roberto De Zerbi makes Tottenham transfer claim as North London derby nears](https://www.alloutsoccer.com/news/de-zerbi-tottenham-transfers-derby-2128868) - **Alloutsoccer.com**
-5. [How Damien Duff helped Brentford get equaliser against Arsenal](https://www.justarsenal.com/how-damien-duff-helped-brentford-get-equaliser-against-arsenal/427152) - **Just Arsenal News**
-6. [Papers: Real Madrid amused by Man Utd pursuit of highly-touted starlet](https://www.skysports.com/football/transfer-paper-talk/13620148/nico-paz-transfer-real-madrid-left-amused-by-man-utd-boss-mauricio-pochettinos-interest-in-como-star-paper-talk) - **Sky Sports**
-7. [Premier League standout reveals his Real Madrid ‘dream’](https://getfootballnewsspain.com/premier-league-standout-reveals-his-real-madrid-dream/) - **Getfootballnewsspain.com**
-8. [Why Mauricio Pochettino has dropped Matheus Cunha and Bryan Mbeumo despite dismal Man United's struggles - and the reservations over two other stars ahead of crunch Coventry clash, writes CHRIS WHEELER](https://www.dailymail.com/sport/football/article-16346129/Why-Mauricio-Pochettino-dropped-Matheus-Cunha-Bryan-Mbeumo-despite-dismal-Man-Uniteds-struggles-reservations-two-stars-ahead-crunch-Coventry-clash-writes-CHRIS-WHEELER.html) - **Dailymail.com**
-9. [Trey Nyoni signs new Liverpool contract until 2032 following summer exit](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_1eb50f42-b287-4d29-92ea-53ef066a9985) - **Yahoo Entertainment**
+1. [Manchester City vs Brentford: Surprisingly, City have a clean bill of health as they prepare for a tough test](https://esteemedkompany.com/2026/12/05/manchester-city-vs-brentford-surprisingly-city-have-a-clean-bill-of-health-as-they-prepare-for-a-tough-test/) - **Esteemedkompany.com**
+2. [Luis Enrique hails PSG's 'ability to stay focused' after 10-man leaders beat Toulouse 2-0 for 10th straight Ligue 1 win ahead of Aston Villa clash](https://www.goal.com/en-us/news/luis-enrique-hails-psg-ability-to-stay-focused-10-man-toulouse-win-aston-villa/blta305d7502fef9910) - **Goal.com**
+3. [How The Greatest Showman fell in love with Norwich City](https://www.bbc.com/news/articles/c6wy48ww7g9eo) - **BBC News**
+4. [The work of two Manchester City attackers typifies what Enzo Maresca demands](https://esteemedkompany.com/2026/12/05/the-work-of-two-manchester-city-attackers-typifies-what-enzo-maresca-demands/) - **Esteemedkompany.com**
+5. [This screeching karaoke version of Manchester United might not have hit rock bottom yet](https://www.irishtimes.com/sport/soccer/2026/12/05/this-screeching-karaoke-version-of-manchester-united-might-not-have-hit-rock-bottom-yet/) - **The Irish Times**
+6. [Munster taking nothing for granted against struggling Zebre](https://www.irishtimes.com/sport/rugby/2026/12/05/munster-taking-nothing-for-granted-against-struggling-zebre/) - **The Irish Times**
+7. [Where to watch Chelsea vs. Liverpool live stream, TV channel, start time for Premier League match](https://www.sportingnews.com/us/soccer/news/watch-chelsea-vs-liverpool-live-stream-tv-channel-time/dde602142c1006498f761f85) - **Sporting News**
+8. [Fan Letters: This Isn’t The Time For Sunderland To Panic](https://rokerreport.sbnation.com/fan-letters/161447/fan-letters-this-isnt-the-time-for-sunderland-to-panic) - **SB Nation**
+9. [Derby Eve: The Most Wonderful, Horrible Time of the Year](https://rokerreport.sbnation.com/opinion/161425/derby-eve-the-most-wonderful-horrible-time-of-the-year) - **SB Nation**
+10. [ICC suspends Bangladesh spinner Aliss Al Islam with immediate effect; here's why](https://timesofindia.indiatimes.com/sports/cricket/news/icc-suspends-bangladesh-spinner-aliss-al-islam-with-immediate-effect-heres-why/articleshow/136472199.cms) - **The Times of India**
 
 
 ---
-*최근 업데이트: 2026-12-06 08:54:09 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-06 15:30:27 (KST) / (하루 100회 제한 준수 중)*
