@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Shubman Gill ignored! Allan Donald picks 15-year-old Vaibhav Sooryavanshi in next Fab Four](https://timesofindia.indiatimes.com/sports/cricket/news/shubman-gill-ignored-allan-donald-picks-15-year-old-vaibhav-sooryavanshi-in-next-fab-four/articleshow/136492879.cms) - **The Times of India**
-2. [3 keys to a Detroit Lions victory over the Atlanta Falcons in Week 13](https://lionswire.usatoday.com/story/sports/nfl/lions/2026/12/05/detroit-lions-vs-atlanta-falcons-three-keys/93042365007/) - **USA Today**
-3. ['Tough to let him go': PBKS co-owner explains Gujarat Titans trade ahead of auction](https://timesofindia.indiatimes.com/sports/cricket/news/tough-to-let-him-go-punjab-kings-co-owner-explains-gujarat-titans-trade-ahead-of-auction/articleshow/136491745.cms) - **The Times of India**
-4. [Arsenal's league title parade cost taxpayers almost £600,000, new policing figures show - while last season's costliest game was derby day clash, ahead of Sunday rematch](https://www.dailymail.com/news/article-16348237/Arsenals-league-title-parade-cost-taxpayers-policing-game-derby-Sunday.html) - **Dailymail.com**
-5. [Andy Burnham 'had 14 undisclosed meetings' with Man City chiefs as PM faces calls to 'end cover-up'](https://www.dailymail.com/news/article-16348231/Andy-Burnham-meetings-Man-City-chiefs-PM.html) - **Dailymail.com**
-6. [Chaos, confusion and a game that nearly didn't happen](https://www.bbc.com/sport/football/articles/cj62pdvd1zyeo) - **BBC News**
-7. [The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.com/sport/football/articles/c63rgz3wpz4ro) - **BBC News**
-8. [The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro) - **BBC News**
-9. [Arokodare opens up on Premier League hell at Wolves](https://punchng.com/arokodare-opens-up-on-premier-league-hell-at-wolves/) - **The Punch**
-10. [Illia Zabarnyi: Man United launch enquiry as Paris Saint-Germain make January transfer stance clear](https://thepeoplesperson.com/2026/12/05/man-united-enquire-about-illia-zabarnyi-at-paris-saint-germain-324460/) - **The Peoples Person**
+1. [Sunday morning Rangers things](https://www.lonestarball.com/texas_rangers_news_links/94833/sunday-morning-rangers-things) - **Lone Star Ball**
+2. [Crystal Palace’s Problems: From UEFA Conference League Winners To Battling Premier League Relegation](https://sports.yahoo.com/soccer/articles/crystal-palace-problems-uefa-conference-153943459.html) - **Yahoo Entertainment**
+3. [Man City appeal ruling set for next year as Premier League releases full judgement](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_08e106b0-67da-484a-8398-5b4387540edc) - **Yahoo Entertainment**
+4. [Man City executives found to have lied to independent commission](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261206-930-105542/) - **Dpa-international.com**
+5. [Premier League: Team news as Spurs host north London rivals Arsenal](https://www.bbc.com/sport/football/live/c820qgwwkp40t) - **BBC News**
+6. [Rangers boss Derek McInnes reveals what has changed since his team last faced Hibs](https://www.dailymail.com/sport/football/article-16348971/Rangers-boss-Derek-McInnes-reveals-changed-team-faced-Hibs.html) - **Dailymail.com**
+7. [Tottenham v Arsenal: Confirmed team news and line-ups](https://www.101greatgoals.com/football/premier-league/tottenham-v-arsenal-confirmed-team-news-and-line-ups/) - **101 Great Goals**
+8. [Liverpool star wanted by Premier League club in £20m January move](https://anfieldindex.com/104022/liverpool-star-wanted-by-premier-league-club-in-20m-january-move.html) - **Anfieldindex.com**
+9. [Tottenham vs Arsenal: All-Time Premier League Combined XI](https://www.footballmuse.com/features/tottenham-vs-arsenal-all-time-premier-league-combined-xi) - **Footballmuse.com**
+10. [Confirmed Arsenal Team v Tottenham: Rice returns and Havertz starts](https://www.justarsenal.com/confirmed-arsenal-team-v-tottenham-rice-returns-and-havertz-starts/427233) - **Just Arsenal News**
 
 
 ---
-*최근 업데이트: 2026-12-07 13:04:38 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-08 00:42:43 (KST) / (하루 100회 제한 준수 중)*
