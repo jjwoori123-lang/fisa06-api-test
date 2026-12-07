@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Brentford's Igor Thiago snatches late equaliser against Man City](https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo) - **BBC News**
-2. [Man Utd claim first win under Pochettino against Coventry](https://www.bbc.co.uk/sport/football/videos/c933g8x5jxmzo) - **BBC News**
-3. ['I don't care if they are champions!': Antonin Kinsky insists Tottenham must 'focus on ourselves' and not bitter rivals Arsenal - as they look to end miserable north London derby run](https://www.dailymail.com/sport/football/article-16347633/I-dont-care-champions-Antonin-Kinsky-insists-Tottenham-focus-not-bitter-rivals-Arsenal-look-end-miserable-north-London-derby-run.html) - **Dailymail.com**
-4. [Mauricio Pochettino blames Premier League for Leny Yoro injury: Man United boss claims rush to start match after protest chaos put safety at risk after extraordinary bus blockade](https://www.dailymail.com/sport/football/article-16347999/Mauricio-Pochettino-blames-Premier-League-Leny-Yoro-injury-Man-United-boss-claims-rush-start-match-protest-chaos-safety-risk-extraordinary-bus-blockade.html) - **Dailymail.com**
-5. [Semenyo eyes reaction after 'frustrating' Brentford draw](https://www.mancity.com/news/mens/semenyo-post-brentford-reaction-pl-5-dec-63932092) - **Manchester City FC**
-6. [Digging Deeper into Liverpool’s 3-nil Defeat to Chelsea](https://liverpooloffside.sbnation.com/liverpool-fc-match-coverage/85610/digging-deeper-into-liverpools-3-nil-defeat-to-chelsea) - **SB Nation**
-7. [Manchester City slip up again at Brentford](https://www.the42.ie/man-city-brentford-3-7249349-Dec2026/) - **The42**
-8. [Penguins' Big Three Set NHL Record With Historic Milestone](https://sportsnetpittsburgh.com/pittsburgh-penguins/news/penguins-crosby-malkin-letang-nhl-record-games-together/18a6a036fdd8bb6b803acf95) - **Sportsnetpittsburgh.com**
-9. [Lopez And Gordon Get 8 | Barcelona Players Rated In Dominant Win Vs Celta Vigo](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_a3a71ff6-00ea-4628-ad81-461b333abc93) - **Yahoo Entertainment**
+1. [Shubman Gill ignored! Allan Donald picks 15-year-old Vaibhav Sooryavanshi in next Fab Four](https://timesofindia.indiatimes.com/sports/cricket/news/shubman-gill-ignored-allan-donald-picks-15-year-old-vaibhav-sooryavanshi-in-next-fab-four/articleshow/136492879.cms) - **The Times of India**
+2. [3 keys to a Detroit Lions victory over the Atlanta Falcons in Week 13](https://lionswire.usatoday.com/story/sports/nfl/lions/2026/12/05/detroit-lions-vs-atlanta-falcons-three-keys/93042365007/) - **USA Today**
+3. ['Tough to let him go': PBKS co-owner explains Gujarat Titans trade ahead of auction](https://timesofindia.indiatimes.com/sports/cricket/news/tough-to-let-him-go-punjab-kings-co-owner-explains-gujarat-titans-trade-ahead-of-auction/articleshow/136491745.cms) - **The Times of India**
+4. [Arsenal's league title parade cost taxpayers almost £600,000, new policing figures show - while last season's costliest game was derby day clash, ahead of Sunday rematch](https://www.dailymail.com/news/article-16348237/Arsenals-league-title-parade-cost-taxpayers-policing-game-derby-Sunday.html) - **Dailymail.com**
+5. [Andy Burnham 'had 14 undisclosed meetings' with Man City chiefs as PM faces calls to 'end cover-up'](https://www.dailymail.com/news/article-16348231/Andy-Burnham-meetings-Man-City-chiefs-PM.html) - **Dailymail.com**
+6. [Chaos, confusion and a game that nearly didn't happen](https://www.bbc.com/sport/football/articles/cj62pdvd1zyeo) - **BBC News**
+7. [The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.com/sport/football/articles/c63rgz3wpz4ro) - **BBC News**
+8. [The lowest-quality title race in years? Man City and Co stumble again](https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro) - **BBC News**
+9. [Arokodare opens up on Premier League hell at Wolves](https://punchng.com/arokodare-opens-up-on-premier-league-hell-at-wolves/) - **The Punch**
+10. [Illia Zabarnyi: Man United launch enquiry as Paris Saint-Germain make January transfer stance clear](https://thepeoplesperson.com/2026/12/05/man-united-enquire-about-illia-zabarnyi-at-paris-saint-germain-324460/) - **The Peoples Person**
 
 
 ---
-*최근 업데이트: 2026-12-07 07:43:31 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-07 13:04:38 (KST) / (하루 100회 제한 준수 중)*
