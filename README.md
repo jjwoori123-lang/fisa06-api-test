@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Manchester United protest 'not the end of this campaign' warns supporters' group](https://www.alloutsoccer.com/news/manchester-united-supporters-group-protest-2130256) - **Alloutsoccer.com**
-2. [Aston Villa v Paris Saint Germain: Preview, expected line-ups, stats and where to watch](https://www.101greatgoals.com/match-previews/champions-league-matches/aston-villa-paris-saint-germain-preview-expected-line-ups-stats-where-to-watch/) - **101 Great Goals**
-3. [Man City’s financial case takes fresh twist as Independent Football Regulator intervenes](https://sportsview.co.uk/2026/12/man-citys-financial-case-takes-fresh-twist-as-independent-football-regulator-intervenes) - **Sportsview.co.uk**
-4. [Arsenal learn FA Youth Cup 4th-round draw](https://dailycannon.com/2026/12/arsenal-fa-youth-cup-4th-round-draw/) - **Dailycannon.com**
-5. [Central Park is getting a new soccer field, albeit a 'mini' one](https://gothamist.com/news/central-park-is-getting-a-new-soccer-field-albeit-a-mini-one) - **Gothamist**
-6. [Man Utd defensive duo to miss Leipzig game – with another a doubt](https://hayters.com/man-utd-defensive-duo-to-miss-leipzig-game-with-another-a-doubt/) - **Hayters.com**
-7. [Ranking all 42 college football bowl games for 2026-27: CFP matchups shine along with Gator, Alamo, more](https://www.cbssports.com/college-football/news/college-football-bowl-game-rankings-2026-27-every-postseason-matchup/) - **CBS Sports**
-8. [Maresca backs Man City chiefs despite damning report](https://www.freemalaysiatoday.com/category/sports/2026/12/07/maresca-backs-man-city-chiefs-despite-damning-report) - **Free Malaysia Today**
-9. [Manchester United v RB Leipzig: Preview, expected line-ups, stats and where to watch](https://www.101greatgoals.com/match-previews/champions-league-matches/manchester-united-rb-leipzig-preview-expected-line-ups-stats-where-to-watch/) - **101 Great Goals**
-10. [Nick Kyrgios Calls Out Australian Tennis Player For Accusing Him Of ‘Misogynistic Abuse’ At Necker Island Retreat](https://brobible.com/sports/article/nick-kyrgios-denies-pat-cash-allegations/) - **BroBible**
+1. [Baroda cricket hero once worked as plumber for ₹90 daily wage](https://timesofindia.indiatimes.com/city/vadodara/baroda-cricket-hero-once-worked-as-plumber-for-90-daily-wage/articleshow/136540189.cms) - **The Times of India**
+2. [Aston Villa briefing: The unseen boardroom benefit to clashes with PSG, the out-of-sorts key man giving Unai Emery a headache and why Ibrahim Mbaye shouldn't be worried about lack of starts](https://www.dailymail.com/sport/football/article-16351905/aston-villa-psg-sawiris-mbaye-emery.html) - **Dailymail.com**
+3. [Xtreme Energy Drinks partners with Nepal Football League as title sponsor for five years](https://english.khabarhub.com/2026/08/578413/) - **Khabarhub.com**
+4. [Which team has the biggest purse in IPL 2027 mini auction?](https://www.cricketnews.com/en/cricket/news/which-team-biggest-purse-ipl-2027-mini-auction/aff0a3d4e5bfdad771452891) - **Cricketnews.com**
+5. [Perilous mission to rescue survivors after family car plunges off Blue Mountains cliff in Sydney](https://7news.com.au/news/disaster-and-emergency/perilous-mission-to-rescue-survivors-after-family-car-plunges-off-blue-mountains-cliff-in-sydney-c-23266611) - **7NEWS.com.au**
+6. [Two Manchester clubs and a weekend that laid bare the despoiling of soccer - The Guardian](https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUdmdUNJa0dXUk1CZFpGZWd6OEQ4empwM0EtcU5CMmU1UkZ1YzYxLXlLaDNqcEd4N2U3czZyRHBydWtETVNfWWhTc1NCbnE3bzBaLUdHdW42Qk5keUhCVExXQVlVc0NDNm9WY3dzekVrbnA3RjNJVTVzbkdhaklvSHRpM0c3TmpZTzRreG5wTE44bV9DOElkVlFzMkk4Rlk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAC0haCNECMHG4OaIgNjHBVamwkf9dzloxku0WTAb5wkeagL1JTDdkW7YAbWxxcXarlmpiayOdgdlf2tsP4cXqrjnyu-pYM) - **Google News**
+7. ['He knew if he didn't stop, he'd die': Inside Wayne Rooney's reinvention as family friends tell KATIE HIND about rows with Coleen, the moment he hit rock bottom... and why their marriage is now stronger than ever](https://www.dailymail.com/tvshowbiz/article-16351993/iInside-Wayne-Rooney-reinvention-KATIE-HIND.html) - **Dailymail.com**
+8. [NYCFC CFO accused of playing critical role in Manchester City cheating scandal](https://nypost.com/2026/12/07/sports/nycfc-cfo-accused-of-playing-critical-role-in-manchester-city-cheating-scandal/) - **New York Post**
+9. [Asylum seeker hotel that sparked angry anti-migrant protests in upmarket 'footballer-belt' village is set to be transformed into 'premium' accommodation for paying guests](https://www.dailymail.com/news/article-16345127/Asylum-seeker-hotel-sparked-angry-anti-migrant-protests-upmarket-footballer-belt-village-set-transformed-premium-accommodation-paying-guests.html) - **Dailymail.com**
+10. [Stench of cover-up over PM's ties to Man City 'liars': MPs demand No10 release its dossier on Burnham's links to shamed club's cheats](https://www.dailymail.com/news/article-16352563/Burnham-ties-Man-City-liars-dossier-clubs-cheats.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-09 01:20:51 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-09 11:06:43 (KST) / (하루 100회 제한 준수 중)*
