@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Baroda cricket hero once worked as plumber for ₹90 daily wage](https://timesofindia.indiatimes.com/city/vadodara/baroda-cricket-hero-once-worked-as-plumber-for-90-daily-wage/articleshow/136540189.cms) - **The Times of India**
-2. [Aston Villa briefing: The unseen boardroom benefit to clashes with PSG, the out-of-sorts key man giving Unai Emery a headache and why Ibrahim Mbaye shouldn't be worried about lack of starts](https://www.dailymail.com/sport/football/article-16351905/aston-villa-psg-sawiris-mbaye-emery.html) - **Dailymail.com**
-3. [Xtreme Energy Drinks partners with Nepal Football League as title sponsor for five years](https://english.khabarhub.com/2026/08/578413/) - **Khabarhub.com**
-4. [Which team has the biggest purse in IPL 2027 mini auction?](https://www.cricketnews.com/en/cricket/news/which-team-biggest-purse-ipl-2027-mini-auction/aff0a3d4e5bfdad771452891) - **Cricketnews.com**
-5. [Perilous mission to rescue survivors after family car plunges off Blue Mountains cliff in Sydney](https://7news.com.au/news/disaster-and-emergency/perilous-mission-to-rescue-survivors-after-family-car-plunges-off-blue-mountains-cliff-in-sydney-c-23266611) - **7NEWS.com.au**
-6. [Two Manchester clubs and a weekend that laid bare the despoiling of soccer - The Guardian](https://consent.google.com/ml?continue=https://news.google.com/rss/articles/CBMinwFBVV95cUxQUUdmdUNJa0dXUk1CZFpGZWd6OEQ4empwM0EtcU5CMmU1UkZ1YzYxLXlLaDNqcEd4N2U3czZyRHBydWtETVNfWWhTc1NCbnE3bzBaLUdHdW42Qk5keUhCVExXQVlVc0NDNm9WY3dzekVrbnA3RjNJVTVzbkdhaklvSHRpM0c3TmpZTzRreG5wTE44bV9DOElkVlFzMkk4Rlk?oc%3D5&gl=FR&hl=en-US&cm=2&pc=n&src=1&escs=AdYY5jAC0haCNECMHG4OaIgNjHBVamwkf9dzloxku0WTAb5wkeagL1JTDdkW7YAbWxxcXarlmpiayOdgdlf2tsP4cXqrjnyu-pYM) - **Google News**
-7. ['He knew if he didn't stop, he'd die': Inside Wayne Rooney's reinvention as family friends tell KATIE HIND about rows with Coleen, the moment he hit rock bottom... and why their marriage is now stronger than ever](https://www.dailymail.com/tvshowbiz/article-16351993/iInside-Wayne-Rooney-reinvention-KATIE-HIND.html) - **Dailymail.com**
-8. [NYCFC CFO accused of playing critical role in Manchester City cheating scandal](https://nypost.com/2026/12/07/sports/nycfc-cfo-accused-of-playing-critical-role-in-manchester-city-cheating-scandal/) - **New York Post**
-9. [Asylum seeker hotel that sparked angry anti-migrant protests in upmarket 'footballer-belt' village is set to be transformed into 'premium' accommodation for paying guests](https://www.dailymail.com/news/article-16345127/Asylum-seeker-hotel-sparked-angry-anti-migrant-protests-upmarket-footballer-belt-village-set-transformed-premium-accommodation-paying-guests.html) - **Dailymail.com**
-10. [Stench of cover-up over PM's ties to Man City 'liars': MPs demand No10 release its dossier on Burnham's links to shamed club's cheats](https://www.dailymail.com/news/article-16352563/Burnham-ties-Man-City-liars-dossier-clubs-cheats.html) - **Dailymail.com**
+1. [Real are perfect opponents as Arsenal seek to rediscover winning touch: Arteta](https://sports.yahoo.com/soccer/articles/real-perfect-opponents-arsenal-seek-150120650.html) - **Yahoo Entertainment**
+2. [Arsenal nominated for BBC Sports Personality award](https://dailycannon.com/2026/12/arsenal-bbc-sports-personality-award/) - **Dailycannon.com**
+3. [How David Blough hire set Jayden Daniels, Commanders offense up for failure](https://www.hogshaven.com/washington-commanders-analysis/460577/commanders-analysis-dan-quinn-david-blough-offense-jayden-daniels) - **Hogs Haven**
+4. [Al-Gharafa v Al-Nassr: Confirmed team news and line-ups as Ronaldo starts](https://www.101greatgoals.com/football/al-gharafa-v-al-nassr-confirmed-team-news-line-ups-as-ronaldo-starts/) - **101 Great Goals**
+5. [OFFSIDE | From prawn sandwich brigade to stopping the team bus: The evolution of the Manchester United fan](https://timesofindia.indiatimes.com/sports/football/offside/offside-from-prawn-sandwich-brigade-to-stopping-the-team-bus-the-evolution-of-the-manchester-united-fan/articleshow/136564816.cms) - **The Times of India**
+6. [Championship ref standards must improve - Mousinho](https://www.bbc.com/sport/football/articles/c6r7gpnkneg2o) - **BBC News**
+7. [Declan Rice pens fresh Arsenal contract as England star becomes joint highest earner](https://www.alloutsoccer.com/news/declan-rice-new-arsenal-contract-2130996) - **Alloutsoccer.com**
+8. [Arsenal boss Arteta describes Mourinho as ‘one of the best in history’ ahead of crunch Real Madrid clash](https://www.101greatgoals.com/football/champions-league/arsenal-mikel-arteta-describes-jose-mourinho-one-of-the-best-in-history-real-madrid/) - **101 Great Goals**
+9. [Man Utd supporters confirm NO Carrington protest ahead of RB Leipzig clash after local special needs school forced to shut](https://www.goal.com/en-us/news/man-utd-supporters-carrington-protest-rb-leipzig-school/blt587f821dc90a1200) - **Goal.com**
 
 
 ---
-*최근 업데이트: 2026-12-09 11:06:43 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-10 00:03:49 (KST) / (하루 100회 제한 준수 중)*
