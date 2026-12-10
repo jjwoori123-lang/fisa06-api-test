@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. ['We deserved something more from the game!' - Enzo Maresca insists Man City were unlucky in 2-1 Champions League defeat at Barcelona](https://www.goal.com/en-us/news/enzo-maresca-man-city-unlucky-champions-league-defeat-barcelona/bltc87ea61af468e16d) - **Goal.com**
-2. [Liverpool vs Porto – Match preview and team news](https://thefootballfaithful.com/liverpool-vs-porto-2/) - **The Football Faithful**
-3. [IPL 2026 ecosystem value rebounds 20% to $11.5 billion, but franchises struggle to cash in on fan loyalty](https://www.thehindubusinessline.com/books/reviews/sports/ipl-2026-ecosystem-value-rebounds-20-to-115-billion-but-franchises-struggle-to-cash-in-on-fan-loyalty/article71794149.ece) - **BusinessLine**
-4. [ISPL Season 4: Hyderabad, Srinagar storm to convincing wins with explosive chases](https://timesofindia.indiatimes.com/sports/cricket/news/ispl-season-4-hyderabad-srinagar-storm-to-convincing-wins-with-explosive-chases/articleshow/136579526.cms) - **The Times of India**
-5. [IPL brand value rebounds, but franchise valuations face a monetization test](https://www.livemint.com/industry/ipl-brand-value-rebounds-but-franchise-valuations-face-a-monetization-test-11796761658320.html) - **Livemint**
-6. [As climate change causes problems for cricket, players are batting for a safer game](https://abcnews.com/International/wireStory/climate-change-causes-problems-cricket-players-batting-safer-138772194) - **Abcnews.com**
-7. [Arsenal made a mistake with £75m Bruno Guimaraes - here's what they got wrong, why he's not the superhero they thought they were signing from Newcastle and the player they should have signed instead](https://www.dailymail.com/sport/football/article-16354111/Bruno-Guimaraes-Arsenal-Newcastle.html) - **Dailymail.com**
-8. [Man Utd struggles will not affect Old Trafford project, Coe says](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261209-930-118384/) - **Dpa-international.com**
-9. [PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw](https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw) - **Al Jazeera English**
-10. [Manchester United survive Leipzig onslaught to earn Champions League point](https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point) - **Al Jazeera English**
+1. [Liverpool 1-2 Porto: Late Champions League Collapse Increases Pressure on Andoni Iraola](https://eplindex.com/153296/liverpool-1-2-porto-late-champions-league-collapse-increases-pressure-on-andoni-iraola.html) - **English Premier League Index - Opta Stats**
+2. [Arsenal handed Champions League lesson by rampant Real Madrid](https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson) - **Sky Sports**
+3. [Liverpool stunned at Anfield as Porto complete late comeback win](https://www.skysports.com/football/news/13621822/liverpool-1-2-porto-borja-sainz-completes-late-comeback-as-reds-suffer-shock-champions-league-defeat) - **Sky Sports**
+4. [Immediate Reaction: Arsenal 2-4 Real Madrid](https://www.managingmadrid.com/real-madrid-cf-champions-league/116488/immediate-reaction-arsenal-2-4-real-madrid) - **Managing Madrid**
+5. [Man United's Harry Kane and Declan Rice transfer rejections explained by ex-coach](https://www.alloutsoccer.com/news/manchester-united-rice-kane-transfers-2132143) - **Alloutsoccer.com**
+6. [Fantasy Baseball Third Base Breakdown: Junior Caminero ascends, Jose Ramirez finally falls](https://www.nbcsports.com/fantasy/baseball/news/fantasy-baseball-third-base-breakdown-junior-caminero-ascends-jose-ramirez-finally-falls) - **NBCSports.com**
+7. [Europa League Preview: Juventus vs. Hapoel Be’er Sheva](https://www.blackwhitereadallover.com/previews-reviews/43520/juventus-hapoel-beer-sheva-2026-europa-league-league-phase-matchday-6-preview-team-news-schedule-how-to-watch) - **Black & White & Read All Over**
+8. [Premier League confirms VAR errors against Man City in Arsenal draw](https://www.abc.net.au/news/2026-12-10/premier-league-confirms-var-key-errors-man-city-arsenal/107482300) - **ABC News (AU)**
+9. [The England star, a five-star hotel, 12 women... and a public fallout (then private 'words') with his devout Christian lover](https://www.dailymail.com/sport/football/article-16357949/England-hotel-12-women-public-Christian-Cole-Palmer.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-10 14:48:12 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-11 07:08:35 (KST) / (하루 100회 제한 준수 중)*
