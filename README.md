@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liverpool 1-2 Porto: Late Champions League Collapse Increases Pressure on Andoni Iraola](https://eplindex.com/153296/liverpool-1-2-porto-late-champions-league-collapse-increases-pressure-on-andoni-iraola.html) - **English Premier League Index - Opta Stats**
-2. [Arsenal handed Champions League lesson by rampant Real Madrid](https://www.skysports.com/football/news/13621823/arsenal-2-4-real-madrid-kylian-mbappe-stars-as-jose-mourinhos-side-give-gunners-champions-league-lesson) - **Sky Sports**
-3. [Liverpool stunned at Anfield as Porto complete late comeback win](https://www.skysports.com/football/news/13621822/liverpool-1-2-porto-borja-sainz-completes-late-comeback-as-reds-suffer-shock-champions-league-defeat) - **Sky Sports**
-4. [Immediate Reaction: Arsenal 2-4 Real Madrid](https://www.managingmadrid.com/real-madrid-cf-champions-league/116488/immediate-reaction-arsenal-2-4-real-madrid) - **Managing Madrid**
-5. [Man United's Harry Kane and Declan Rice transfer rejections explained by ex-coach](https://www.alloutsoccer.com/news/manchester-united-rice-kane-transfers-2132143) - **Alloutsoccer.com**
-6. [Fantasy Baseball Third Base Breakdown: Junior Caminero ascends, Jose Ramirez finally falls](https://www.nbcsports.com/fantasy/baseball/news/fantasy-baseball-third-base-breakdown-junior-caminero-ascends-jose-ramirez-finally-falls) - **NBCSports.com**
-7. [Europa League Preview: Juventus vs. Hapoel Be’er Sheva](https://www.blackwhitereadallover.com/previews-reviews/43520/juventus-hapoel-beer-sheva-2026-europa-league-league-phase-matchday-6-preview-team-news-schedule-how-to-watch) - **Black & White & Read All Over**
-8. [Premier League confirms VAR errors against Man City in Arsenal draw](https://www.abc.net.au/news/2026-12-10/premier-league-confirms-var-key-errors-man-city-arsenal/107482300) - **ABC News (AU)**
-9. [The England star, a five-star hotel, 12 women... and a public fallout (then private 'words') with his devout Christian lover](https://www.dailymail.com/sport/football/article-16357949/England-hotel-12-women-public-Christian-Cole-Palmer.html) - **Dailymail.com**
+1. [Badenoch gives UK PM deadline to publish Man City meetings dossier](https://punchng.com/badenoch-gives-uk-pm-deadline-to-publish-man-city-meetings-dossier/) - **The Punch**
+2. ['Very unusual for us!' - Mikel Arteta makes brutally honest admission after Arsenal's chaotic 4-2 collapse against Real Madrid](https://www.goal.com/en-us/news/mikel-arteta-arsenal-real-madrid-champions-league-defeat/blt0f52075547fa82ab) - **Goal.com**
+3. [One headline says it all, in terms of football commentary](https://untold-arsenal.com/archives/124790) - **Untold-arsenal.com**
+4. [Gerrard says Declan Rice is already world-class—and predicts even better is yet to come at Arsenal](https://www.footballmuse.com/news/gerrard-says-declan-rice-is-already-world-classand-predicts-even-better-is-yet-to-come-at-arsenal) - **Footballmuse.com**
+5. [Plymouth Argyle recall Finn from Torquay United](https://www.bbc.com/sport/football/articles/c6grekgqe5y0o) - **BBC News**
+6. [Jeff Bezos has just invested in Liverpool FC—the highest-earning soccer club in the Premier League. Here’s how Hannah Pym plans to make the club even bigger](https://biztoc.com/x/8c4d66e4d4671f9a) - **Biztoc.com**
+7. [Emery signs new Villa deal until 2031](https://www.bbc.com/sport/football/articles/c6z0v0r9n5vko) - **BBC News**
+8. [Emery signs new Villa deal until 2031](https://www.bbc.co.uk/sport/football/articles/c6z0v0r9n5vko) - **BBC News**
+9. [USA Sports Announces 45+ Match Slate for 2026-27 LOVB Season on USA Network and Fandango Stream](http://www.thefutoncritic.com/news/2026/12/10/usa-sports-announces-45plus-match-slate-for-2026-27-lovb-season-on-usa-network-and-fandango-stream-171014/20261210usa01/) - **Thefutoncritic.com**
+10. [Errors at the back, short in attack - Arsenal's issues exposed](https://www.skysports.com/football/news/13622232/arsenal-were-opened-up-by-real-madrid-but-champions-league-loss-also-highlighted-need-for-attacking-investment) - **Sky Sports**
 
 
 ---
-*최근 업데이트: 2026-12-11 07:08:35 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-11 20:36:15 (KST) / (하루 100회 제한 준수 중)*
