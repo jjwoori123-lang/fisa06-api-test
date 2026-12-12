@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Arteta seeks answers to Arsenal struggles, Man Utd basement battle](https://sports.yahoo.com/soccer/articles/arteta-seeks-answers-arsenal-struggles-042249867.html) - **Yahoo Entertainment**
-2. [Meet the Welsh quartet vying for darting glory](https://www.bbc.com/sport/darts/articles/cm5y18583v0xo) - **BBC News**
-3. [PCB introduces trading window for new Pakistan Super League season](https://timesofindia.indiatimes.com/sports/cricket/news/players-can-now-switch-sides-mid-season-after-pcb-introduces-trading-window-for-new-psl-season/articleshow/136641537.cms) - **The Times of India**
-4. [NYCFC’s Brad Sims staunchly supports club CFO despite links to Manchester City scandal](https://nypost.com/2026/12/10/sports/nycfcs-brad-sims-supports-cfo-despite-links-to-manchester-city-scandal/) - **New York Post**
-5. [GPL Matchday 14 Promises Fierce Battles As Clubs Chase Crucial Points](https://thechronicle.com.gh/gpl-matchday-14-promises-fierce-battles-as-clubs-chase-crucial-points/) - **Thechronicle.com.gh**
-6. ['I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'starstruck' to beating the Premier League's best](https://www.dailymail.com/sport/football/article-16359231/Yehor-Yarmoliuk-Brentford-Ukraine-bombs.html) - **Dailymail.com**
-7. ['I have friends in my hometown who never came back': Brentford's Ukrainian star YEHOR YARMOLIUK on fleeing Russian bombs and going from 'starstruck' to beating the Premier League's best](https://www.dailymail.com/sport/football/article-16359231/Yehor-Yarmoliuk-Brentford-Ukraine-bombs.html) - **Dailymail.com**
-8. [3 big questions for Packers vs. Bills: Can defense survive against run?](https://packerswire.usatoday.com/story/sports/nfl/packers/2026/12/10/3-big-questions-for-packers-vs-bills-can-defense-survive-against-run/93183369007/) - **USA Today**
-9. [Michael Bishop’s ‘legacy’ goes beyond the field and classroom after tragic death](https://nypost.com/2026/12/10/sports/michael-bishops-legacy-goes-beyond-the-field-and-classroom/) - **New York Post**
-10. [YouTube clip that's raising even more questions about Burnham and Manchester City as No10 faces growing pressure to release the full dossier now](https://www.dailymail.com/news/article-16361447/YouTube-clip-Burnham-Manchester-City.html) - **Dailymail.com**
+1. [Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife](https://www.irishtimes.com/sport/2026/12/11/enzo-maresca-relishing-chelsea-reunion-after-divorce-and-happy-despite-city-strife/) - **The Irish Times**
+2. [Exclusive: Two Man Utd Fitness Coaches Could Depart Following Mauricio Pochettino's Arrival](https://roundtable.io/sports/soccer/premier-league/manchester-united/news/exclusive-two-man-utd-fitness-coaches-could-depart-following-mauricio-pochettinos-arrival) - **Roundtable.io**
+3. [California’s Mater Dei Hires Carson Palmer’s Offensive Coordinator (And College Roommate) After Two Title-Winning Coaches Depart](https://brobible.com/sports/article/mater-dei-new-football-coach-lenny-vandermade/) - **BroBible**
+4. [Manchester City vs Chelsea: Premier League – teams, prediction, lineups](https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups) - **Al Jazeera English**
+5. [British PM publishes record of Manchester City meetings](https://www.rte.ie/news/uk/2026/1211/1602650-burnham-manchester-city/) - **RTE**
+6. [Soccer Writers' main awards go to Coughlan and Agg](https://www.rte.ie/sport/soccer/2026/1211/1602649-soccer-writers-main-awards-go-to-coughlan-and-agg/) - **RTE**
+7. [Ex-France goalkeeper Hugo Lloris retires from football](https://punchng.com/ex-france-goalkeeper-hugo-lloris-retires-from-football/) - **The Punch**
+8. [UK's Burnham details 54 events with Man City figures after criticism of support for club's owners](https://www.channelnewsasia.com/sport/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301) - **CNA**
+9. [UK's Burnham details 54 events with Man City figures after criticism of support for club's owners](https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301) - **CNA**
 
 
 ---
-*최근 업데이트: 2026-12-12 13:29:39 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-13 05:03:49 (KST) / (하루 100회 제한 준수 중)*
