@@ -1,15 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Enzo Maresca relishing Chelsea reunion after ‘divorce’ and happy despite City strife](https://www.irishtimes.com/sport/2026/12/11/enzo-maresca-relishing-chelsea-reunion-after-divorce-and-happy-despite-city-strife/) - **The Irish Times**
-2. [Exclusive: Two Man Utd Fitness Coaches Could Depart Following Mauricio Pochettino's Arrival](https://roundtable.io/sports/soccer/premier-league/manchester-united/news/exclusive-two-man-utd-fitness-coaches-could-depart-following-mauricio-pochettinos-arrival) - **Roundtable.io**
-3. [California’s Mater Dei Hires Carson Palmer’s Offensive Coordinator (And College Roommate) After Two Title-Winning Coaches Depart](https://brobible.com/sports/article/mater-dei-new-football-coach-lenny-vandermade/) - **BroBible**
-4. [Manchester City vs Chelsea: Premier League – teams, prediction, lineups](https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups) - **Al Jazeera English**
-5. [British PM publishes record of Manchester City meetings](https://www.rte.ie/news/uk/2026/1211/1602650-burnham-manchester-city/) - **RTE**
-6. [Soccer Writers' main awards go to Coughlan and Agg](https://www.rte.ie/sport/soccer/2026/1211/1602649-soccer-writers-main-awards-go-to-coughlan-and-agg/) - **RTE**
-7. [Ex-France goalkeeper Hugo Lloris retires from football](https://punchng.com/ex-france-goalkeeper-hugo-lloris-retires-from-football/) - **The Punch**
-8. [UK's Burnham details 54 events with Man City figures after criticism of support for club's owners](https://www.channelnewsasia.com/sport/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301) - **CNA**
-9. [UK's Burnham details 54 events with Man City figures after criticism of support for club's owners](https://www.channelnewsasia.com/world/uks-burnham-details-54-events-man-city-figures-after-criticism-support-clubs-owners-6711301) - **CNA**
+1. [“We cannot sign a player…”: Man United manager Mauricio Pochettino sheds light on the type of signing he needs in January](https://thepeoplesperson.com/2026/12/12/mauricio-pochettino-outlines-man-united-january-needs-324864/) - **The Peoples Person**
+2. [Why is peacock so good?](https://www.lifesciencesworld.com/why-is-peacock-so-good/) - **Lifesciencesworld.com**
+3. [Mauricio Pochettino hands Man Utd major injury boost as Marcus Rashford nears return for Crystal Palace relegation scrap](https://www.goal.com/en-us/news/marcus-rashford-man-utd-return-crystal-palace-mauricio-pochettino/blt2a2cccd91d87dab4) - **Goal.com**
+4. [Premier League GW15 Predictions, Including Liverpool vs Leeds](https://sports.yahoo.com/soccer/articles/premier-league-gw15-predictions-including-080046131.html) - **Yahoo Entertainment**
+5. [Micah Parsons is back and coming after Josh Allen: 'Rumble, young man, rumble'](https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/12/buffalo-bills-packers-micah-parsons-josh-allen-matchup/93175131007/) - **Rochester Democrat and Chronicle**
+6. [Alonso on how veteran summer transfers are helping Chelsea’s next generation](https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/) - **Talk Chelsea**
+7. [In-form Real Madrid midfielder emerges as a favourite to start vs CA Osasuna](https://madriduniversal.com/in-form-real-madrid-midfielder-emerges-as-a-favourite-to-start-vs-ca-osasuna/) - **Madriduniversal.com**
+8. [Five football games you won't want to miss this weekend](https://www.footballmuse.com/features/football-games-you-wont-want-to-miss-this-weekend-liverpool-leeds-lazio-roma) - **Footballmuse.com**
+9. [Thibaut Courtois: If Those in Charge of Manchester City Have Cheated, It Has to Be Paid for](https://cityxtra.co.uk/CITYXTRA/news/thibaut-courtois-if-the-people-in-charge-of-manchester-city-have-cheated-it-has-to-be-paid-for) - **Cityxtra.co.uk**
 
 
 ---
-*최근 업데이트: 2026-12-13 05:03:49 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-13 17:42:50 (KST) / (하루 100회 제한 준수 중)*
