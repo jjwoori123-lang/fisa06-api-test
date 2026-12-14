@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Should Liverpool be concerned about a lack of goals at home?](https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o) - **BBC News**
-2. [Joshua Zirkzee has made a decision on his next destination as Man United’s January demands emerge](https://thepeoplesperson.com/2026/12/12/joshua-zirkzee-wants-italy-return-as-man-united-set-30m-fee-324910/) - **The Peoples Person**
-3. [Ogunbote begins Plateau ultimatum with Barau test](https://punchng.com/ogunbote-begins-plateau-ultimatum-with-barau-test/) - **The Punch**
-4. [Is Fernandez-Pardo the solution for Newcastle's striker problem?](https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o) - **BBC News**
-5. [Is Lewis-Potter forcing his way into England contention?](https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o) - **BBC News**
-6. [Osimhen leads United shortlist, may need pay-cut – Report](https://punchng.com/osimhen-leads-united-shortlist-may-need-pay-cut-report/) - **The Punch**
-7. [MacPhee proves key as Chelsea enjoy set-piece success - analysis](https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po) - **BBC News**
-8. [Iraola defends spluttering Liverpool after Leeds draw](https://www.freemalaysiatoday.com/category/sports/2026/12/13/iraola-defends-spluttering-liverpool-after-leeds-draw) - **Free Malaysia Today**
-9. [Fabregas: ‘Como find new ways to win, 4-5 years ahead of schedule’](https://football-italia.net/fabregas-como-find-new-ways-4-5-years-ahead/) - **Football Italia**
-10. [Haway The Podcast | “THIS IS HUGE!” | Sunderland v Nottingham Forest | Match Preview](https://rokerreport.sbnation.com/haway-the-podcast/162230/haway-the-podcast-this-is-huge-sunderland-v-nottingham-forest-match-preview) - **SB Nation**
+1. [EPL: Man City charges appeal begins Monday](https://punchng.com/epl-man-city-charges-appeal-begins-monday/) - **The Punch**
+2. [Brighton star makes history to end lengthy Premier League goal drought](https://onefootball.com/en/news/brighton-star-makes-history-to-end-lengthy-premier-league-goal-drought-43953903) - **Onefootball.com**
+3. [Man City charges appeal to begin on Monday](https://sports.yahoo.com/sports-business/articles/man-city-charges-appeal-begin-143229057.html) - **Yahoo Entertainment**
+4. [Milos Kerkez urges Liverpool to keep believing in Andoni Iraola after frustrating Leeds United draw](https://www.goal.com/en-us/news/milos-kerkez-liverpool-andoni-iraola-leeds-united/blt0a8dd3685302f026) - **Goal.com**
+5. [Newcastle United perspective on Premier League fixtures to play out today (13 December 2026)](https://www.themag.co.uk/2026/12/premier-league-fixtures-newcastle-united/) - **The Mag**
+6. [Man City appeal against guilty verdict to get under way on Monday](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261213-930-141875/) - **Dpa-international.com**
+7. [Doku says Man City players have to focus on ‘what we can do better’](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261213-930-141848/) - **Dpa-international.com**
+8. [Can Ronald Acuña Jr take his training to the next level?](https://www.batterypower.com/atlanta-braves-discussion/143237/can-ronald-acuna-jr-take-his-training-to-the-next-level) - **Batterypower.com**
+9. [Ipswich 0-3 Newcastle — Match Report: Lucas Fernandez-Wildo](https://cominghomenewcastle.sbnation.com/newcastle-united-match-reports/27284/ipswich-0-3-newcastle-match-report-lucas-fernandez-wildo) - **SB Nation**
+10. [Red Sox's $142 Million December Gamble Remains A Fascinating Cautionary Tale](https://nesn.com/boston-red-sox/news/red-soxs-142-million-december-gamble-remains-fascinating-cautionary-tale/3d5386f6ca3e172d903361b5) - **NESN**
 
 
 ---
-*최근 업데이트: 2026-12-14 09:38:01 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-14 23:54:34 (KST) / (하루 100회 제한 준수 중)*
