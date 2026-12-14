@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [“We cannot sign a player…”: Man United manager Mauricio Pochettino sheds light on the type of signing he needs in January](https://thepeoplesperson.com/2026/12/12/mauricio-pochettino-outlines-man-united-january-needs-324864/) - **The Peoples Person**
-2. [Why is peacock so good?](https://www.lifesciencesworld.com/why-is-peacock-so-good/) - **Lifesciencesworld.com**
-3. [Mauricio Pochettino hands Man Utd major injury boost as Marcus Rashford nears return for Crystal Palace relegation scrap](https://www.goal.com/en-us/news/marcus-rashford-man-utd-return-crystal-palace-mauricio-pochettino/blt2a2cccd91d87dab4) - **Goal.com**
-4. [Premier League GW15 Predictions, Including Liverpool vs Leeds](https://sports.yahoo.com/soccer/articles/premier-league-gw15-predictions-including-080046131.html) - **Yahoo Entertainment**
-5. [Micah Parsons is back and coming after Josh Allen: 'Rumble, young man, rumble'](https://www.democratandchronicle.com/story/sports/football/nfl/bills/2026/12/12/buffalo-bills-packers-micah-parsons-josh-allen-matchup/93175131007/) - **Rochester Democrat and Chronicle**
-6. [Alonso on how veteran summer transfers are helping Chelsea’s next generation](https://www.talkchelsea.net/news/alonso-veteran-summer-transfer-helping-chelsea/) - **Talk Chelsea**
-7. [In-form Real Madrid midfielder emerges as a favourite to start vs CA Osasuna](https://madriduniversal.com/in-form-real-madrid-midfielder-emerges-as-a-favourite-to-start-vs-ca-osasuna/) - **Madriduniversal.com**
-8. [Five football games you won't want to miss this weekend](https://www.footballmuse.com/features/football-games-you-wont-want-to-miss-this-weekend-liverpool-leeds-lazio-roma) - **Footballmuse.com**
-9. [Thibaut Courtois: If Those in Charge of Manchester City Have Cheated, It Has to Be Paid for](https://cityxtra.co.uk/CITYXTRA/news/thibaut-courtois-if-the-people-in-charge-of-manchester-city-have-cheated-it-has-to-be-paid-for) - **Cityxtra.co.uk**
+1. [Should Liverpool be concerned about a lack of goals at home?](https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o) - **BBC News**
+2. [Joshua Zirkzee has made a decision on his next destination as Man United’s January demands emerge](https://thepeoplesperson.com/2026/12/12/joshua-zirkzee-wants-italy-return-as-man-united-set-30m-fee-324910/) - **The Peoples Person**
+3. [Ogunbote begins Plateau ultimatum with Barau test](https://punchng.com/ogunbote-begins-plateau-ultimatum-with-barau-test/) - **The Punch**
+4. [Is Fernandez-Pardo the solution for Newcastle's striker problem?](https://www.bbc.co.uk/sport/football/videos/cr93042q48j8o) - **BBC News**
+5. [Is Lewis-Potter forcing his way into England contention?](https://www.bbc.co.uk/sport/football/videos/cj3vg0ywxev7o) - **BBC News**
+6. [Osimhen leads United shortlist, may need pay-cut – Report](https://punchng.com/osimhen-leads-united-shortlist-may-need-pay-cut-report/) - **The Punch**
+7. [MacPhee proves key as Chelsea enjoy set-piece success - analysis](https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po) - **BBC News**
+8. [Iraola defends spluttering Liverpool after Leeds draw](https://www.freemalaysiatoday.com/category/sports/2026/12/13/iraola-defends-spluttering-liverpool-after-leeds-draw) - **Free Malaysia Today**
+9. [Fabregas: ‘Como find new ways to win, 4-5 years ahead of schedule’](https://football-italia.net/fabregas-como-find-new-ways-4-5-years-ahead/) - **Football Italia**
+10. [Haway The Podcast | “THIS IS HUGE!” | Sunderland v Nottingham Forest | Match Preview](https://rokerreport.sbnation.com/haway-the-podcast/162230/haway-the-podcast-this-is-huge-sunderland-v-nottingham-forest-match-preview) - **SB Nation**
 
 
 ---
-*최근 업데이트: 2026-12-13 17:42:50 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-14 09:38:01 (KST) / (하루 100회 제한 준수 중)*
