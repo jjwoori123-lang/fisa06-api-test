@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [EPL: Man City charges appeal begins Monday](https://punchng.com/epl-man-city-charges-appeal-begins-monday/) - **The Punch**
-2. [Brighton star makes history to end lengthy Premier League goal drought](https://onefootball.com/en/news/brighton-star-makes-history-to-end-lengthy-premier-league-goal-drought-43953903) - **Onefootball.com**
-3. [Man City charges appeal to begin on Monday](https://sports.yahoo.com/sports-business/articles/man-city-charges-appeal-begin-143229057.html) - **Yahoo Entertainment**
-4. [Milos Kerkez urges Liverpool to keep believing in Andoni Iraola after frustrating Leeds United draw](https://www.goal.com/en-us/news/milos-kerkez-liverpool-andoni-iraola-leeds-united/blt0a8dd3685302f026) - **Goal.com**
-5. [Newcastle United perspective on Premier League fixtures to play out today (13 December 2026)](https://www.themag.co.uk/2026/12/premier-league-fixtures-newcastle-united/) - **The Mag**
-6. [Man City appeal against guilty verdict to get under way on Monday](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261213-930-141875/) - **Dpa-international.com**
-7. [Doku says Man City players have to focus on ‘what we can do better’](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261213-930-141848/) - **Dpa-international.com**
-8. [Can Ronald Acuña Jr take his training to the next level?](https://www.batterypower.com/atlanta-braves-discussion/143237/can-ronald-acuna-jr-take-his-training-to-the-next-level) - **Batterypower.com**
-9. [Ipswich 0-3 Newcastle — Match Report: Lucas Fernandez-Wildo](https://cominghomenewcastle.sbnation.com/newcastle-united-match-reports/27284/ipswich-0-3-newcastle-match-report-lucas-fernandez-wildo) - **SB Nation**
-10. [Red Sox's $142 Million December Gamble Remains A Fascinating Cautionary Tale](https://nesn.com/boston-red-sox/news/red-soxs-142-million-december-gamble-remains-fascinating-cautionary-tale/3d5386f6ca3e172d903361b5) - **NESN**
+1. [Arsenal now favourites to sign Bundesliga star](https://eplindex.com/153437/arsenal-now-favourites-to-sign-bundesliga-star.html) - **English Premier League Index - Opta Stats**
+2. [Luke Littler next match at World Darts Championship 2026/27: TV schedule, scores, results for defending champion](https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec) - **Sporting News**
+3. [Inter willing to let Stones leave after just six months](https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months) - **Sky Sports**
+4. [Real Madrid prodigy making waves in academy after rejecting Barcelona, Premier League to join club](https://madriduniversal.com/real-madrid-prodigy-making-waves-in-academy-after-rejecting-barcelona-premier-league-to-join-club/) - **Madriduniversal.com**
+5. [Manchester City appeal, explained: Can City overturn 114 guilty verdicts? What happens next?](https://www.cbssports.com/soccer/news/manchester-city-appeal-explained-can-city-overturn-114-guilty-verdicts-what-happens-next/) - **CBS Sports**
+6. [Player Ratings As Arsenal Hit Four Past Bournemouth With The Help Of A Couple Of Penalties](https://roundtable.io/sports/soccer/premier-league/afc-bournemouth/news/player-ratings-as-arsenal-hit-four-past-bournemouth-with-the-help-of-a-couple-of-penalties) - **Roundtable.io**
+7. [‘He’s been outstanding’: John Aldridge names surprise Liverpool player of the season so far](https://www.empireofthekop.com/2026/12/14/john-aldridge-ronald-araujo-liverpool-best-player-this-season/) - **Empire of The Kop**
+8. [Wayne Rooney claims even Pep Guardiola would FAIL at Man Utd as club icon delivers brutal relegation warning after Crystal Palace disaster](https://www.goal.com/en-us/news/wayne-rooney-pep-guardiola-man-utd-relegation-crystal-palace/blt98f3c6ebb61665d3) - **Goal.com**
+9. [Global Streaming Revenue Hits $175 Billion, Overtaking Pay TV](https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/) - **Hollywood Reporter**
+10. [Man City's lawyer 'confident' club will win appeal as they head into London hearing to try to overturn guilty verdict](https://www.dailymail.com/sport/football/article-16367829/Man-Citys-lawyer-confident-club-win-appeal-head-London-hearing-try-overturn-guilty-verdict.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-14 23:54:34 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-15 20:52:52 (KST) / (하루 100회 제한 준수 중)*
