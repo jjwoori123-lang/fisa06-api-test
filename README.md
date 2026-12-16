@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Arsenal now favourites to sign Bundesliga star](https://eplindex.com/153437/arsenal-now-favourites-to-sign-bundesliga-star.html) - **English Premier League Index - Opta Stats**
-2. [Luke Littler next match at World Darts Championship 2026/27: TV schedule, scores, results for defending champion](https://www.sportingnews.com/us/darts/news/luke-littler-next-match-world-darts-championship-2026-27-schedule-results/7bc94a5bf18f5b3d971949ec) - **Sporting News**
-3. [Inter willing to let Stones leave after just six months](https://www.skysports.com/football/news/13623724/john-stones-transfer-news-inter-milan-willing-to-let-former-man-city-defender-leave-in-january-after-just-six-months) - **Sky Sports**
-4. [Real Madrid prodigy making waves in academy after rejecting Barcelona, Premier League to join club](https://madriduniversal.com/real-madrid-prodigy-making-waves-in-academy-after-rejecting-barcelona-premier-league-to-join-club/) - **Madriduniversal.com**
-5. [Manchester City appeal, explained: Can City overturn 114 guilty verdicts? What happens next?](https://www.cbssports.com/soccer/news/manchester-city-appeal-explained-can-city-overturn-114-guilty-verdicts-what-happens-next/) - **CBS Sports**
-6. [Player Ratings As Arsenal Hit Four Past Bournemouth With The Help Of A Couple Of Penalties](https://roundtable.io/sports/soccer/premier-league/afc-bournemouth/news/player-ratings-as-arsenal-hit-four-past-bournemouth-with-the-help-of-a-couple-of-penalties) - **Roundtable.io**
-7. [‘He’s been outstanding’: John Aldridge names surprise Liverpool player of the season so far](https://www.empireofthekop.com/2026/12/14/john-aldridge-ronald-araujo-liverpool-best-player-this-season/) - **Empire of The Kop**
-8. [Wayne Rooney claims even Pep Guardiola would FAIL at Man Utd as club icon delivers brutal relegation warning after Crystal Palace disaster](https://www.goal.com/en-us/news/wayne-rooney-pep-guardiola-man-utd-relegation-crystal-palace/blt98f3c6ebb61665d3) - **Goal.com**
-9. [Global Streaming Revenue Hits $175 Billion, Overtaking Pay TV](https://www.hollywoodreporter.com/business/business-news/global-streaming-subscription-revenue-overtakes-pay-tv-1236775827/) - **Hollywood Reporter**
-10. [Man City's lawyer 'confident' club will win appeal as they head into London hearing to try to overturn guilty verdict](https://www.dailymail.com/sport/football/article-16367829/Man-Citys-lawyer-confident-club-win-appeal-head-London-hearing-try-overturn-guilty-verdict.html) - **Dailymail.com**
+1. ['It was sneaking in!' - Matt Crooks fights to claim opening goal as Hull City stun Tottenham 2-0 to climb to sixth](https://www.goal.com/en-us/news/matt-crooks-fights-claim-opening-goal-hull-city-tottenham-premier-league/bltb7b20a3313e23ca6) - **Goal.com**
+2. ['Our only goal is to stay in the Premier League!' - Oli McBurnie plays down top-four talk despite Hull City soaring to sixth](https://www.goal.com/en-us/news/oli-mcburnie-plays-down-top-four-talk-hull-city-sixth-premier-league/bltf52d255d7e3125e5) - **Goal.com**
+3. [ECB says no to Harry Brook's Rs 92 crore PSL deal despite IPL absence](https://timesofindia.indiatimes.com/sports/cricket/news/ecb-says-no-to-harry-brooks-rs-92-crore-psl-deal-despite-ipl-absence/articleshow/136746847.cms) - **The Times of India**
+4. [Manchester City vs Bradford City – Match preview and team news](https://thefootballfaithful.com/manchester-city-vs-bradford-city-2/) - **The Football Faithful**
+5. [Bayern Munich News: Could FC Bayern bring in Kai Havertz next summer?; English winger on Bayern’s radar?; and MORE!](https://www.bavarianfootballworks.com/transfer-rumors/293015/bayern-munich-havertz-arsenal-moore-tottenham-koln-liverpool-fc-barcelona-araujo) - **Bavarian Football Works**
+6. [Sri Lanka's Pathum Nissanka signs up with PSL, to stay part of IPL auction; Marsh signs big money deal with Hyderabad Kingsmen](https://m.economictimes.com/news/sports/cricket/sri-lankas-pathum-nissanka-signs-up-with-psl-to-stay-part-of-ipl-auction-marsh-signs-big-money-deal-with-hyderabad-kingsmen/articleshow/136746514.cms) - **Economictimes.com**
+7. [Nick Kyrgios almost hits elderly woman with thunderbolt serve in dramatic return to tennis after cocaine ban](https://www.dailymail.com/sport/tennis/article-16369815/nick-kyrgios-elderly-woman-serve-cocaine-ban-tennis-comeback.html) - **Dailymail.com**
+8. [Explained: Why ECB rejected Harry Brook's ₹92 crore PSL deal with Multan Sultans despite allowing IPL participation](https://www.cricketnews.com/en/cricket/news/explained-why-ecb-rejected-harry-brook-psl-deal-multan-sultans/c5e60811770bea22dc9ff65a) - **Cricketnews.com**
+9. ['IPL is not going anywhere': Former India cricketer reacts to overseas player exodus](https://timesofindia.indiatimes.com/sports/cricket/ipl/top-stories/ipl-is-not-going-anywhere-former-india-cricketer-reacts-to-overseas-player-exodus/articleshow/136746099.cms) - **The Times of India**
+10. [Aussie cricket star Mitch Marsh quits Indian Premier League saying he was away from his family too much - then signs $13million deal with major rival](https://www.dailymail.com/sport/cricket/article-16369771/Aussie-cricket-star-Mitch-Marsh-quits-Indian-Premier-League-saying-away-family-signs-13million-deal-pakistan.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-15 20:52:52 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-16 14:41:41 (KST) / (하루 100회 제한 준수 중)*
