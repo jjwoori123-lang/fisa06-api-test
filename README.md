@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liverpool offered the chance to sign former Arsenal star on free transfer](https://anfieldindex.com/104297/liverpool-offered-the-chance-to-sign-former-arsenal-star-on-free-transfer.html) - **Anfieldindex.com**
-2. [Former captain says ‘toxic’ Manchester United will struggle to sign new players in January](https://www.101greatgoals.com/football/premier-league/former-captain-says-toxic-manchester-united-will-struggle-to-sign-new-players-in-january/) - **101 Great Goals**
-3. [Makhanya best defender in Scotland since Van Dijk - Halliday](https://www.bbc.com/sport/football/articles/cxzd963me2vgo) - **BBC News**
-4. [How to watch San Antonio Spurs vs Cleveland Cavaliers: TV/live stream info for tonight's game](https://www.nbcsports.com/nba/news/how-to-watch-san-antonio-spurs-vs-cleveland-cavaliers-tv-live-stream-info-for-tonights-game) - **NBCSports.com**
-5. [Manchester United news and rumors today, December 15, 2026: Wayne Rooney, Bruno Fernandes, and more](https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-15-2026/) - **Worldsoccertalk.com**
-6. [QPR boss Stephan wants VAR for specific scenarios](https://www.bbc.com/sport/football/articles/cmlyd0n7vprdo) - **BBC News**
-7. [Rooney wants Fernandes, Rashford out of Man Utd](https://sports.yahoo.com/soccer/articles/rooney-wants-fernandes-rashford-man-163941930.html) - **Yahoo Entertainment**
-8. [How to watch Manchester City vs Bradford match in the USA: Live stream and TV for 2026-27 Carabao Cup](https://worldsoccertalk.com/watch-on-us-tv/how-to-watch-manchester-city-vs-bradford-match-in-the-usa-live-stream-and-tv-for-2026-27-carabao-cup/) - **Worldsoccertalk.com**
-9. [QPR boss Stephan wants VAR for 'specific' scenarios](https://www.bbc.co.uk/sport/football/articles/cmlyd0n7vprdo) - **BBC News**
-10. [Former Liberty Media CEO’s F1-Style Horse Racing League Teams With Carbone Restaurant Owner for Inaugural Season (EXCLUSIVE)](https://variety.com/2026/tv/news/horse-racing-league-carbone-major-food-group-1236975146/) - **Variety**
+1. [Cherki's perfect response serves as reminder of magical talent](https://www.bbc.co.uk/sport/football/articles/cqdj1vzym0rpo) - **BBC News**
+2. [NPFL fines Plateau United N3m over fan misconduct](https://punchng.com/npfl-fines-plateau-united-n3m-over-fan-misconduct/) - **The Punch**
+3. [Liverpool eye Newcastle's Willock - Wednesday's gossip](https://www.bbc.com/sport/football/articles/cmpdwgznex4lo) - **BBC News**
+4. [Opinion: Why are some pretending the Premier League isn’t important anymore?](https://www.justarsenal.com/opinion-why-are-some-pretending-the-premier-league-isnt-important-anymore/427777) - **Just Arsenal News**
+5. [2026 College Football Bowl Game Picks, Projections, Odds, Best Bets: Buffalo vs North Texas, Tulsa, More!](https://www.nbcsports.com/betting/college-football/news/2026-college-football-bowl-game-picks-projections-odds-best-bets-buffalo-vs-north-texas-tulsa-more) - **NBCSports.com**
+6. [Man City thrash Bradford to reach League Cup semi-finals](https://sports.yahoo.com/soccer/articles/man-city-thrash-bradford-reach-220044934.html) - **Yahoo Entertainment**
+7. [2027 Concacaf Gold Cup: Teams, Venues, How To Watch, What To Know](https://www.foxsports.com/stories/soccer/concacaf-gold-cup-usmnt-mexico-how-to-watch-bracket-stadiums) - **Fox Sports**
+8. [Man City thrash Bradford 5-0 to reach League Cup semi-finals](https://punchng.com/man-city-thrash-bradford-5-0-to-reach-league-cup-semi-finals/) - **The Punch**
+9. [Man City routs Bradford 5-0 and advances to the English League Cup semifinals](https://sports.yahoo.com/soccer/articles/man-city-routs-bradford-5-223405041.html) - **Yahoo Entertainment**
+10. [Liverpool eye Newcastle's Willock - Wednesday's gossip](https://www.bbc.co.uk/sport/football/articles/cmpdwgznex4lo) - **BBC News**
 
 
 ---
-*최근 업데이트: 2026-12-17 01:50:57 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-17 08:20:43 (KST) / (하루 100회 제한 준수 중)*
