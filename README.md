@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Old Trafford audition passed! Man Utd join Premier League rivals in €65m race for RB Leipzig midfielder admired by Mauricio Pochettino](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_58317d1c-f790-474f-b7fd-132c7285897b) - **Yahoo Entertainment**
-2. [Serie A’s in-form star could get Arsenal return](https://www.justarsenal.com/serie-as-in-form-star-could-get-arsenal-return/427852) - **Just Arsenal News**
-3. [Ball numbers, how to watch live, fixture dates, potential opponents – Carabao Cup semi-final draw](https://cityxtra.co.uk/CITYXTRA/news/ball-numbers-how-to-watch-live-fixture-dates-potential-opponents-carabao-cup-semi-final-draw) - **Cityxtra.co.uk**
-4. [Bailapudi Yeswanth: Unsold twice in Andhra Premier League, poultry farmer's son strikes Rs 15.25 crore IPL jackpot](https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/bailapudi-yeswanth-unsold-twice-in-andhra-premier-league-poultry-farmers-son-strikes-rs-15-25-crore-ipl-jackpot/articleshow/136786254.cms) - **The Times of India**
-5. [Officials announced for Fulham encounter](https://www.leedsunited.com/en/news/officials-announced-for-fulham-encounter) - **Leedsunited.com**
-6. [Inside Netflix's ruthless $20bn sports takeover: Streaming juggernaut have outgunned Fox Sports for the World Cup and have left rivals looking over their shoulders - so, are their sights set on the Premier League?](https://www.dailymail.com/sport/football/article-16371143/netflix-sports-takeover-world-cup-premier-league.html) - **Dailymail.com**
-7. [IPL 2027: Siddharth Joon becomes most expensive uncapped buy at Rs 19.75 cr](https://www.business-standard.com/cricket/ipl/ipl-2027-siddharth-joon-most-expensive-uncapped-player-lsg-rs-19-75-crore-126121600748_1.html) - **Business Standard**
-8. ['Mikel always knows exactly what's about to happen in the game. It's a gift': My night at the museum with JURRIEN TIMBER talking art, Arteta, love, pain, faith, trophies and Arsenal's 'unfinished business' as he signs new contract](https://www.dailymail.com/sport/football/article-16357149/Jurrien-Timber-interview-Arsenal-contract-Arteta-trophies.html) - **Dailymail.com**
-9. [Arsenal defender signs new long-term contract](https://hayters.com/arsenal-defender-signs-new-long-term-contract/) - **Hayters.com**
-10. [Timber signs new Arsenal contract](https://www.skysports.com/football/news/13624377/arsenals-jurrien-timber-signs-new-contract-as-defender-commits-to-deal-until-2031-with-gunners) - **Sky Sports**
+1. [Watford owner Pozzo in talks to sell club](https://www.bbc.com/sport/football/articles/cmz6q559xn6xo) - **BBC News**
+2. [Liverpool FC issues warning to fans after data breach](https://www.bbc.com/news/articles/cmde188x87kko) - **BBC News**
+3. [Every licence fee payer in Britain coughs up £3.60 a year for Welsh-language TV and £10 for BBC salaries and offices: The Beeb's funding in numbers](https://www.dailymail.com/news/article-16335431/BBC-licence-fee-Welsh-shows-funding-numbers.html) - **Dailymail.com**
+4. [Watford owner Pozzo in talks to sell Championship club](https://www.bbc.co.uk/sport/football/articles/cmz6q559xn6xo) - **BBC News**
+5. [Simon Jordan attributes Rangers’ resurgence to Celtic’s decline amid boardroom ambition debate](https://celticshorts.com/2026/12/simon-jordan-attributes-rangers-resurgence-to-celtics-decline-amid-boardroom-ambition-debate/) - **Celticshorts.com**
+6. [IPL ownership moves beyond trophy assets as PE, growth capital enter the game](https://www.thehindubusinessline.com/news/sports/ipl-ownership-moves-beyond-trophy-assets-as-pe-growth-capital-enter-the-game/article71823855.ece) - **BusinessLine**
+7. [Livvy Dunne claps back over Paul Skenes quotes about Pirates](https://www.usatoday.com/story/sports/mlb/pirates/2026/12/16/paul-skenes-livvy-dunne-weigh-in-on-pirates-future-amid-mlb-lockout/93261484007/) - **USA Today**
+8. [Cunha: Self-doubt is holding us back - but we can beat Arsenal](https://www.skysports.com/football/news/13624523/matheus-cunha-confidence-issues-behind-man-utds-nightmare-season-but-we-can-win-at-arsenal) - **Sky Sports**
+9. [Manchester United transfer news: USMNT's Antonee Robinson among January targets](https://www.nbcsports.com/soccer/news/manchester-united-transfer-news-usmnts-antonee-robinson-among-january-targets) - **NBCSports.com**
+10. [Newcastle United reveal $1.7 billion new stadium plan as St James' Park could face demolition](https://www.alloutsoccer.com/news/newcastle-united-new-stadium-plan-2136513) - **Alloutsoccer.com**
 
 
 ---
-*최근 업데이트: 2026-12-17 19:30:41 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-18 01:55:03 (KST) / (하루 100회 제한 준수 중)*
