@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Crystal Palace reach first Carabao Cup semi-final since 2012 as Quinten Timber's 25-yard strike sinks Sunderland](https://www.goal.com/en-us/news/crystal-palace-carabao-cup-semi-final-quinten-timber-sunderland/bltc7c4535c3ee7a6b3) - **Goal.com**
-2. [Bayern Munich News: FC Bayern looking to sell defender in January; FC Barcelona laying groundwork with Man City’s Erling Haaland; and MORE!](https://www.bavarianfootballworks.com/transfer-rumors/265266/bayern-munich-fc-barcelona-manchester-city-united-erling-haaland-dortmund-liverpool-real-madrid) - **Bavarian Football Works**
-3. [Regular tournaments will help sports move forward](https://peoplesreview.com.np/2026/12/17/regular-tournaments-will-help-sports-move-forward/) - **Peoplesreview.com.np**
-4. [IPL: Varanasi likely to host Lucknow Super Giants ties](https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-varanasi-likely-to-host-lucknow-super-giants-ties/articleshow/136808497.cms) - **The Times of India**
-5. [The bat swing that swayed Lucknow: Siddharth Joon honed skills on pitches set up by his father](https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/the-bat-swing-that-swayed-lucknow-siddharth-joon-honed-skills-on-pitches-set-up-by-his-father/articleshow/136808211.cms) - **The Times of India**
-6. [IPL doors to shut on ‘unethical’ overseas players; Indian owners plan global boycott](https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/ipl-doors-to-shut-on-unethical-overseas-players-indian-owners-plan-global-boycott/articleshow/136808051.cms) - **The Times of India**
-7. [Age is no barrier for 87-year-old Sunderland superfan Ian Todd](https://sports.yahoo.com/soccer/articles/age-no-barrier-87-old-014439417.html) - **Yahoo Entertainment**
-8. [PCB denies permission for BBL as star player reaches overseas league limit](https://timesofindia.indiatimes.com/sports/cricket/news/pcb-denies-permission-for-bbl-as-star-player-reaches-overseas-league-limit/articleshow/136805879.cms) - **The Times of India**
-9. [David Lynch’s 5 Key Takeaways from Liverpool’s 4-2 Win Over Bournemouth](https://anfieldindex.com/104357/david-lynchs-5-key-takeaways-from-liverpools-4-2-win-over-bournemouth.html) - **Anfieldindex.com**
-10. ['Special' Nyoni impresses as youngsters bring excitement back to Anfield](https://www.bbc.com/sport/football/articles/ckp800ld82mpo) - **BBC News**
+1. [The 'up and down' making of Liverpool 'dark horse' James McConnell: Why Andoni Iraola blocked him from leaving Anfield, where it went wrong at Ajax and what's next](https://www.dailymail.com/sport/football/article-16376489/Liverpool-James-McConnell-Andoni-Iraola.html) - **Dailymail.com**
+2. [Fletcher has 'lot of potential' despite lack of United minutes](https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o) - **BBC News**
+3. [Premier League sides join Serie A giants in showing interest in Rennes’ Mahamadou Nagida](https://www.getfootballnewsfrance.com/2026/premier-league-sides-join-serie-a-giants-in-showing-interest-in-rennes-mahamadou-nagida/) - **Get French Football News**
+4. [Mauricio Pochettino turns to Saudi Pro League as Man Utd eye £45m move for Mohamed Simakan](https://www.goal.com/en-us/news/mauricio-pochettino-saudi-pro-league-man-utd-mohamed-simakan-transfer/bltf4ba2f36168030b3) - **Goal.com**
+5. [Arsenal have strong relationship with January transfer target’s agency](https://dailycannon.com/2026/12/nusa-arsenal-keen/) - **Dailycannon.com**
+6. [Bargain hunting! Liverpool plot €30m permanent deal with Barcelona for standout Uruguayan defender Ronald Araujo after stellar Anfield loan spell](https://www.goal.com/en-us/news/liverpool-plot-permanent-deal-barcelona-defender-ronald-araujo-anfield-loan/bltbccef0d6dc1cb916) - **Goal.com**
+7. [Believe the hype: Nguomha and Williams-Barnett shining ahead of Anfield clash](https://www.skysports.com/football/news/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs) - **Sky Sports**
+8. [Matchday supporter information for Fulham fixture](https://www.leedsunited.com/en/news/matchday-supporter-information-for-fulham-fixture) - **Leedsunited.com**
+9. ['It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache](https://www.skysports.com/football/news/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat) - **Sky Sports**
 
 
 ---
-*최근 업데이트: 2026-12-18 14:53:33 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-18 21:12:14 (KST) / (하루 100회 제한 준수 중)*
