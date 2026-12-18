@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liberty GM reveals underlying reason things didn’t work out with Chris DeMarco](https://clutchpoints.com/wnba/new-york-liberty/liberty-news-gm-reveals-underlying-reason-things-didnt-work-out-chris-demarco) - **ClutchPoints**
-2. [Twenty two teams to compete in Fortis Premier League cricket tournament in Jaipur from Dec 17 to 19](https://timesofindia.indiatimes.com/city/jaipur/twenty-two-teams-to-compete-in-fortis-premier-league-cricket-tournament-in-jaipur-from-dec-17-to-19/articleshow/136801921.cms) - **The Times of India**
-3. [Man Utd target Schlotterbeck move - Thursday's gossip](https://www.bbc.co.uk/sport/football/articles/cx62pyme4d35o) - **BBC News**
-4. [Shankland wants to give McInnes 'a sore head' by forcing his way back into selection plans at Rangers](https://www.dailymail.com/sport/football/article-16375231/Rangers-Shankland-McInes.html) - **Dailymail.com**
-5. [ Quinten Timber opens his Palace account with Carabao Cup strike](https://onefootball.com/en/news/quinten-timber-opens-his-palace-account-with-carabao-cup-strike-43974318) - **Onefootball.com**
-6. [Agent's Take: NFL players making good use of a contract year with rising performances](https://www.cbssports.com/nfl/news/agents-take-nfl-players-contract-years-parker-washington-geno-smith/) - **CBS Sports**
-7. [Atlético Ottawa to host champions league match at home in February](https://www.cbc.ca/news/canada/ottawa/atletico-ottawa-concacaf-champions-league-host-2027-9.7464396) - **CBC News**
-8. [Major Mark Walter investigation update: What it means for Dodgers](https://www.usatoday.com/story/sports/mlb/dodgers/2026/12/16/mark-walter-dodgers-owner-federal-investigation-update/93266097007/) - **USA Today**
-9. [Fubo Brings Live Sports to PS5 and PS4 in Canada](https://www.iphoneincanada.ca/2026/12/16/fubo-playstation-ps5-ps4-canada/) - **iPhone in Canada**
-10. [West Ham ask again about taking Arsenal teenager on loan](https://www.justarsenal.com/west-ham-ask-again-about-taking-arsenal-teenager-on-loan/427895) - **Just Arsenal News**
+1. [David Lynch’s 5 Key Takeaways from Liverpool’s 4-2 Win Over Bournemouth](https://anfieldindex.com/104357/david-lynchs-5-key-takeaways-from-liverpools-4-2-win-over-bournemouth.html) - **Anfieldindex.com**
+2. ['Special' Nyoni impresses as youngsters bring excitement back to Anfield](https://www.bbc.com/sport/football/articles/ckp800ld82mpo) - **BBC News**
+3. [Opinion: The January transfer window, a season saver?](https://thebusbybabe.sbnation.com/latest-news/36712/opinion-the-january-transfer-window-a-season-saver) - **SB Nation**
+4. ['Special' Nyoni impresses as youngsters bring excitement back to Anfield](https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo) - **BBC News**
+5. [Osimhen, Onuachu, Nwaiwu shine at Turkish media awards](https://punchng.com/osimhen-onuachu-nwaiwu-shine-at-turkish-media-awards/) - **The Punch**
+6. [Milan eye two Premier League full-backs ahead of January transfer window](https://www.getfootballnewsitaly.com/2026/milan-eye-two-premier-league-full-backs-ahead-of-january-transfer-window/) - **Getfootballnewsitaly.com**
+7. [Twickenham wins battle for its future in huge victory for English rugby: Local council votes in favour of staging non-rugby events in boost to £660m redevelopment plan](https://www.dailymail.com/sport/rugbyunion/article-16375689/Twickenham-wins-battle-future-councillors-vote-events-boost-revenues.html) - **Dailymail.com**
+8. [Five Nigerian stars with most minutes in Europe](https://punchng.com/five-nigerian-stars-with-most-minutes-in-europe/) - **The Punch**
+9. [Biffo backs Enyimba revival with transfer plans](https://punchng.com/biffo-backs-enyimba-revival-with-transfer-plans/) - **The Punch**
+10. [Matheus Cunha emphasizes importance of United's 'mindset' as 'doubt' creeps in ahead of Arsenal trip](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_458a2648-0a12-4969-840c-a1fc26e4c87e) - **Yahoo Entertainment**
 
 
 ---
-*최근 업데이트: 2026-12-18 05:58:58 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-18 09:23:40 (KST) / (하루 100회 제한 준수 중)*
