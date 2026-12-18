@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [The 'up and down' making of Liverpool 'dark horse' James McConnell: Why Andoni Iraola blocked him from leaving Anfield, where it went wrong at Ajax and what's next](https://www.dailymail.com/sport/football/article-16376489/Liverpool-James-McConnell-Andoni-Iraola.html) - **Dailymail.com**
-2. [Fletcher has 'lot of potential' despite lack of United minutes](https://www.bbc.co.uk/sport/football/articles/cqevrr0mgnj7o) - **BBC News**
-3. [Premier League sides join Serie A giants in showing interest in Rennes’ Mahamadou Nagida](https://www.getfootballnewsfrance.com/2026/premier-league-sides-join-serie-a-giants-in-showing-interest-in-rennes-mahamadou-nagida/) - **Get French Football News**
-4. [Mauricio Pochettino turns to Saudi Pro League as Man Utd eye £45m move for Mohamed Simakan](https://www.goal.com/en-us/news/mauricio-pochettino-saudi-pro-league-man-utd-mohamed-simakan-transfer/bltf4ba2f36168030b3) - **Goal.com**
-5. [Arsenal have strong relationship with January transfer target’s agency](https://dailycannon.com/2026/12/nusa-arsenal-keen/) - **Dailycannon.com**
-6. [Bargain hunting! Liverpool plot €30m permanent deal with Barcelona for standout Uruguayan defender Ronald Araujo after stellar Anfield loan spell](https://www.goal.com/en-us/news/liverpool-plot-permanent-deal-barcelona-defender-ronald-araujo-anfield-loan/bltbccef0d6dc1cb916) - **Goal.com**
-7. [Believe the hype: Nguomha and Williams-Barnett shining ahead of Anfield clash](https://www.skysports.com/football/news/13624379/rio-ngumoha-and-luca-williams-barnett-to-showcase-talent-of-englands-next-generation-when-liverpool-host-spurs) - **Sky Sports**
-8. [Matchday supporter information for Fulham fixture](https://www.leedsunited.com/en/news/matchday-supporter-information-for-fulham-fixture) - **Leedsunited.com**
-9. ['It still hurts' - Peck determined to lead Sheff Utd to PL after Wembley heartache](https://www.skysports.com/football/news/13623727/sydie-peck-interview-it-still-hurts-sheffield-united-midfielder-determined-to-make-up-for-play-off-final-defeat) - **Sky Sports**
+1. [RCB enters a new era: New owners complete acquisition of IPL, WPL champs](https://timesofindia.indiatimes.com/sports/cricket/ipl/ipl-2027/rcb-enters-a-new-era-new-owners-complete-acquisition-of-ipl-wpl-champs/articleshow/136828979.cms) - **The Times of India**
+2. [Sutton's predictions v Mr Blobby & The Wild Things](https://www.bbc.com/sport/football/articles/ck9870ey46d1o) - **BBC News**
+3. [Sutton's predictions v Mr Blobby & The Wild Things](https://www.bbc.co.uk/sport/football/articles/ck9870ey46d1o) - **BBC News**
+4. [Hellberg gives Boro 10/10 for season so far](https://www.bbc.com/sport/football/articles/cqy7rre845yzo) - **BBC News**
+5. [Malo Gusto, Jacobo Ramon: Chelsea and Como hold talks in potential Man United transfer blow](https://thepeoplesperson.com/2026/12/17/malo-gusto-jacobo-ramon-chelsea-como-talks-threaten-man-united-325237/) - **The Peoples Person**
+6. [Two DU students bag IPL deals; matter of pride, says VC](https://timesofindia.indiatimes.com/city/delhi/two-du-students-bag-ipl-deals-matter-of-pride-says-vc/articleshow/136829469.cms) - **The Times of India**
+7. [Fernandes sums up Man Utd's shot problem as White unlocks Arsenal](https://www.skysports.com/football/news/13624811/bruno-fernandes-sums-up-man-utds-shooting-problem-as-ben-whites-overlaps-unlock-arsenals-attack-the-radar) - **Sky Sports**
+8. [The Rockets’ terrifying new offense is the NBA’s best, and it should be built to last](https://www.sbnation.com/nba/1140062/rockets-offense-nba-best-number-one-kevin-durant-vanvleet-goon) - **SB Nation**
+9. ['Grandma would ask how Sir Alex was treating me - even long after he'd retired': Ex-Man United star Ashley Young backs our Dementia Carers Together campaign after his first-hand experience of devastating effects](https://www.dailymail.com/sport/football/article-16374907/Grandma-ask-Sir-Alex-treating-long-hed-retired-Ex-Man-United-star-Ashley-Young-backs-Dementia-Carers-campaign-hand-experience-devastating-effects.html) - **Dailymail.com**
+10. [Everton at Fleetwood: Starting Lineups, TV and Live Streams, How to Watch Carabao Cup Online](https://royalbluemersey.sbnation.com/league-cup-efl-cup-carabao-cup/85501/fleetwood-everton-starting-lineups-tv-and-live-streams-how-to-watch-carabao-cup-online) - **SB Nation**
 
 
 ---
-*최근 업데이트: 2026-12-18 21:12:14 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-19 02:45:16 (KST) / (하루 100회 제한 준수 중)*
