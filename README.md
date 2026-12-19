@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [“We will keep” Arsenal warned off January attempt for attacker](https://www.justarsenal.com/we-will-keep-arsenal-warned-off-january-attempt-for-attacker/428018) - **Just Arsenal News**
-2. [The future is now? Breaking down Netflix's £3.1bn World Cup swoop](https://www.bbc.com/sport/football/articles/cqx2e20mdg6ko) - **BBC News**
-3. [USMNT Looks to Ex-Portugal, Belgium Boss to Replace Pochettino](https://frontofficesports.com/article/usmnt-looks-to-ex-portugal-belgium-boss-to-replace-pochettino/) - **Frontofficesports.com**
-4. [Agent's Take: The economic fallout of a potential Bucky Irving retirement](https://www.cbssports.com/nfl/news/agents-take-economic-fallout-potential-bucky-irving-retirement/) - **CBS Sports**
-5. [Xabi Alonso speaks out on Chelsea's January transfer window approach](https://www.alloutsoccer.com/news/xabi-alonso-chelsea-january-transfers-2138130) - **Alloutsoccer.com**
-6. ['We all accept responsibility' - Virgil van Dijk opens up on Liverpool's tough 2026 and sends consistency warning ahead of Tottenham visit](https://www.goal.com/en-us/news/we-all-accept-responsibility-virgil-van-dijk-opens-up-on-liverpool-s-tough-2026-and-sends-consistency-warning-ahead-of-tottenham-visit/bltdca1d15ac3678e9e) - **Goal.com**
-7. [A day later, England show glimpses of new era](https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo) - **BBC News**
-8. [Sir Jim Ratcliffe refuses to walk away from Man Utd despite fan protests as calls grow for David Beckham to invest in club](https://www.goal.com/en-us/news/sir-jim-ratcliffe-refuses-walk-away-man-utd-despite-fan-protests-calls-grow-david-beckham-invest-club/blt5349ae6b63418b97) - **Goal.com**
-9. [Canadian MLS clubs face murky future due to dollar, calendar changes: experts](https://www.cbc.ca/sports/soccer/mls/canadian-mls-clubs-face-murky-future-due-to-dollar-calendar-changes-experts-9.7467844) - **CBC News**
+1. [Papers: Man Utd expected to bank seven-figure transfer fee for JJ Gabriel](https://www.skysports.com/football/transfer-paper-talk/13625513/man-utd-transfer-news-united-expected-to-bank-seven-figure-transfer-fee-for-jj-gabriel-from-real-madrid) - **Sky Sports**
+2. [Paul Ince charged with assaulting police constable after early-morning stop](https://thepeoplesperson.com/2026/12/18/paul-ince-ex-man-united-midfielder-charged-with-assault-325317/) - **The Peoples Person**
+3. [Opinion: Are you finding the Premier League entertaining this season?](https://www.justarsenal.com/opinion-are-you-finding-the-premier-league-entertaining-this-season/428048) - **Just Arsenal News**
+4. [Jack Grealish will NOT be given green light to play for Everton in Carabao Cup semi-final - after parent club Man City inserted clause into his loan deal to stop him facing them](https://www.dailymail.com/sport/football/article-16380623/Jack-Grealish-NOT-given-green-light-play-Everton-Carabao-Cup-semi-final-parent-club-Man-City-inserted-clause-loan-deal-stop-facing-them.html) - **Dailymail.com**
+5. [Inside Ollie Watkins' Saudi Arabian nightmare: England star has clashed with his team-mate while his wife has sought sanctuary in the UK - with FOUR Premier League clubs eyeing up a move in January](https://www.dailymail.com/sport/football/article-16379375/ollie-watkins-saudi-arabia-premier-league.html) - **Dailymail.com**
+6. [Full focus on Hull City - Khusanov](https://www.mancity.com/news/mens/abdukodir-khusanov-manchester-city-hull-city-63933227) - **Manchester City FC**
+7. [Manchester United Under-21s player ratings as Jack Fletcher shines in Southampton win](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8805f671-3dda-4501-ab75-5c2f0fd15919) - **Yahoo Entertainment**
+8. [How Wouter Vrancken's healing hands have helped lead free-scoring Hearts out of the darkness and into the light](https://www.dailymail.com/sport/football/article-16380377/How-Wouter-Vranckens-healing-hands-helped-lead-free-scoring-Hearts-darkness-light.html) - **Dailymail.com**
+9. [Virgil Van Dijk Wishes For Consistency In Captain’s Notes](https://liverpooloffside.sbnation.com/liverpool-fc-news-coverage/85993/liverpool-fc-team-news-virgil-van-dijk-wishes-for-consistency-in-captains-notes) - **SB Nation**
+10. [Andoni Iraola provides Virgil van Dijk update ahead of Liverpool vs Spurs](https://eplindex.com/154172/andoni-iraola-provides-virgil-van-dijk-update-ahead-of-liverpool-vs-spurs.html) - **English Premier League Index - Opta Stats**
 
 
 ---
-*최근 업데이트: 2026-12-20 05:30:19 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-20 08:29:51 (KST) / (하루 100회 제한 준수 중)*
