@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Maresca backs Donnarumma after Man City keeper's latest howler](https://sports.yahoo.com/soccer/articles/maresca-backs-donnarumma-man-city-191613816.html) - **Yahoo Entertainment**
-2. [Donnarumma blunders at Man City are stacking up but Maresca maintains support of keeper](https://sports.yahoo.com/soccer/articles/donnarumma-blunders-man-city-stacking-191547855.html) - **Yahoo Entertainment**
-3. [Raul Asencio suffers fresh injury blow as Manchester United pull plug on January move](https://thepeoplesperson.com/2026/12/19/man-united-rule-out-real-madrids-raul-asencio-after-injury-325660/) - **The Peoples Person**
-4. ['Best referees in the galaxy' - Arbeloa fumes after loss](https://www.bbc.com/sport/football/articles/cvde1epdw0jzo) - **BBC News**
-5. ['Best referees in the galaxy' - Arbeloa fumes after loss](https://www.bbc.co.uk/sport/football/articles/cvde1epdw0jzo) - **BBC News**
-6. [Maresca backs Man City keeper Donnarumma after latest error](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261219-930-175924/) - **Dpa-international.com**
-7. [James Maddison makes his case for a starting spot with Anfield goal ](https://onefootball.com/en/news/james-maddison-makes-his-case-for-a-starting-spot-with-anfield-goal-43992961) - **Onefootball.com**
-8. [Why Vincent Kompany wants to sign Arsenal star](https://www.justarsenal.com/why-vincent-kompany-wants-to-sign-arsenal-star/428087) - **Just Arsenal News**
-9. [Fenerbahçe make first move for Arsenal defender on Inter’s Christmas list](https://football-italia.net/fenerbahce-inter-for-arsenal-mosquera/) - **Football Italia**
-10. [Calvert-Lewin Gets 8, Wilson With 7.5 | Leeds United Players Rated In Impressive Win Vs Fulham](https://the4thofficial.net/2026/12/calvert-lewin-gets-8-wilson-with-7-5-leeds-united-players-rated-in-impressive-win-vs-fulham/) - **The4thofficial.net**
+1. [Arsenal History: Remembering the Gunners’ dramatic final visit to Upton Park](https://www.justarsenal.com/arsenal-history-remembering-the-gunners-dramatic-final-visit-to-upton-park/428116) - **Just Arsenal News**
+2. [Spurs crying out for a goalscorer - and a penalty](https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o) - **BBC News**
+3. [Pochettino was once his 'protection', now Arteta is the benchmark](https://www.bbc.com/sport/football/articles/cr15e59v5ggdo) - **BBC News**
+4. [Pochettino was once his 'protection', now Arteta is the benchmark](https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo) - **BBC News**
+5. [Waking up at 5.30am with no alarm, writing journal entries by the outdoor fire - and annoying his family by falling asleep watching films... Mikel Arteta opens up on the secrets behind his seven years in charge of Arsenal](https://www.dailymail.com/sport/football/article-16382169/Waking-5-30am-no-alarm-writing-journal-entries-outdoor-fire-annoying-family-falling-asleep-watching-films-Mikel-Arteta-opens-secrets-seven-years-charge-Arsenal.html) - **Dailymail.com**
+6. [Mikel Arteta on 'delaying' the start of his Arsenal tenure and why he 'feels great to continue' with champions](https://www.cbssports.com/soccer/news/mikel-arteta-on-delaying-the-start-of-his-arsenal-tenure-and-why-he-feels-great-to-continue-with-champions/) - **CBS Sports**
+7. [Papers: Man Utd and Arsenal in race to sign Watkins](https://www.skysports.com/football/transfer-paper-talk/13625963/paper-talkman-utd-and-arsenal-transfer-news-premier-league-rivals-in-race-to-sign-ollie-watkins-paper-talk) - **Sky Sports**
+8. [Match of the Day](https://www.bbc.co.uk/programmes/m0035znn) - **BBC News**
+9. [EPL: Haaland matches Shearer’s Premier League record with 150 goal involvements](https://punchng.com/epl-haaland-matches-shearers-premier-league-record-with-150-goal-involvements/) - **The Punch**
+10. [Arsenal vs Manchester United: Premier League – teams, prediction, lineups](https://www.aljazeera.com/sports/2026/12/19/arsenal-vs-manchester-united-premier-league-teams-prediction-lineups) - **Al Jazeera English**
 
 
 ---
-*최근 업데이트: 2026-12-21 04:24:14 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-21 07:48:09 (KST) / (하루 100회 제한 준수 중)*
