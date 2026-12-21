@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Only Two SEC Teams Remain in the College Football Playoff After Shocking First Round Results](https://www.seccountry.com/only-two-sec-teams-remain-in-the-college-football-playoff-after-shocking-first-round-results/) - **Seccountry.com**
-2. [Calvert-Lewin hitting his peak and getting better - Dublin](https://www.bbc.co.uk/sport/football/videos/c6vg2gynvjvzo) - **BBC News**
-3. ['He's forcing it' - What went wrong with Donnarumma blunder?](https://www.bbc.co.uk/sport/football/videos/cq3dgd7x4epno) - **BBC News**
-4. [Could Valdimarsson have saved Barnes' free-kick?](https://www.bbc.co.uk/sport/football/videos/crwy4yzp51l7o) - **BBC News**
-5. [Elitism is NOT a dirty word, Andy. It's what keeps your team in the Premier League and would fix our schools, the BBC and the economy: QUENTIN LETTS](https://www.dailymail.com/opinion/uk/article-16382621/Elitism-NOT-dirty-word-Andy-schools-BBC-QUENTIN-LETTS.html) - **Dailymail.com**
-6. [Bilal El Khannouss: Man United strongly interested in a January move for Moroccan attacking gem](https://thepeoplesperson.com/2026/12/19/man-united-keen-on-bilal-el-khannouss-of-vfb-stuttgart-325674/) - **The Peoples Person**
-7. [Spurs crying out for a goalscorer - and a penalty](https://www.bbc.com/sport/football/articles/c98r7r2m84n4o) - **BBC News**
-8. [Plateau captain confident ahead Insurance test](https://punchng.com/plateau-captain-confident-ahead-insurance-test/) - **The Punch**
-9. [Fredrick close to Brentford debut](https://punchng.com/fredrick-close-to-brentford-debut/) - **The Punch**
-10. [Osimhen can save United from relegation – Rooney](https://punchng.com/osimhen-can-save-united-from-relegation-rooney/) - **The Punch**
+1. [Bradley Barcola beats Mohamed Salah's Liverpool assist pace in win over Tottenham](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_9249e45f-78a8-4caf-8361-65443f8abaa1) - **Yahoo Entertainment**
+2. [Erling Haaland hits 150 goal involvements to match Alan Shearer as Man City beat Hull](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_8936d6df-3688-461d-ab37-197814b45563) - **Yahoo Entertainment**
+3. [Everton Can't Underestimate Forest As League Doesn't Tell Full Story](https://roundtable.io/sports/soccer/premier-league/everton/news/everton-cant-underestimate-forest-as-league-doesnt-tell-full-story) - **Roundtable.io**
+4. [Five Things Learned: Manchester City 2-1 Hull City (Premier League)](https://cityxtra.co.uk/CITYXTRA/match-coverage/five-things-learned-manchester-city-2-1-hull-city-premier-league) - **Cityxtra.co.uk**
+5. [Manchester United look at multiple defensive options](https://eplindex.com/154223/manchester-united-look-at-multiple-defensive-options.html) - **English Premier League Index - Opta Stats**
+6. [Liverpool star acknowledges good record against Spurs](https://anfieldindex.com/104466/liverpool-star-acknowledges-good-record-against-spurs.html) - **Anfieldindex.com**
+7. [Crystal Palace predicted XI vs Sunderland: Eagles chase back-to-back Premier League wins](https://sportsview.co.uk/2026/12/crystal-palace-predicted-xi-vs-sunderland-eagles-chase-back-to-back-premier-league-wins) - **Sportsview.co.uk**
+8. [Travis Head offered record $15m deal by PSL’s Multan Sultans – reports](https://www.aljazeera.com/sports/2026/12/20/travis-head-record-15-million-deal-pakistan-super-league-psl-multan-sultans) - **Al Jazeera English**
+9. [Arsenal urged to launch shock January raid for Manchester United star as ex-Gunners striker identifies ideal transfer target](https://www.goal.com/en-us/news/arsenal-manchester-united-benjamin-sesko/blt626ada752f11fdf4) - **Goal.com**
+10. [Arsenal boss Mikel Arteta issues Bukayo Saka training update ahead of Man Utd test](https://www.goal.com/en-us/news/mikel-arteta-bukayo-saka-arsenal-training-update-man-utd/blt4d52d0eb376cfbd2) - **Goal.com**
 
 
 ---
-*최근 업데이트: 2026-12-21 10:53:28 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-21 17:33:49 (KST) / (하루 100회 제한 준수 중)*
