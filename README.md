@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liverpool insiders ‘shocked’ by one thing in ongoing Rio Ngumoha contract impasse as Bayern lurk](https://www.empireofthekop.com/2026/12/21/liverpool-insiders-shocked-by-ngumoha-contract-impasse/) - **Empire of The Kop**
-2. ['Incredibly excited' - Roberto Martínez named US coach](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261221-930-183993/) - **Dpa-international.com**
-3. [Why was Myles Lewis-Skelly missing from Arsenal’s squad vs Manchester United?](https://dailycannon.com/2026/12/lewis-skelly-arsenal-manchester-united/) - **Dailycannon.com**
-4. [Manchester United news and rumors today, December 21, 2026: Mauricio Pochettino, Nottingham Forest, Paul Merson, and more](https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-21-2026/) - **Worldsoccertalk.com**
-5. [Spurs agree deal to sell Richarlison to Trabzonspor](https://www.rte.ie/sport/soccer/2026/1221/1603686-spurs-agree-deal-to-sell-spurs-agree-deal-to-sell/) - **RTE**
-6. [Report Chiesa eager for Serie A after Liverpool nightmare, will keep Besiktas waiting](https://football-italia.net/report-chiesa-eager-for-serie-a-liverpool/) - **Football Italia**
-7. [Kolkata appoint Stokes as captain for IPL 2027](https://www.channelnewsasia.com/sport/kolkata-appoint-stokes-captain-ipl-2027-6730141) - **CNA**
-8. [Tiger Woods and Rory McIlroy's TMRW Sports Raises Money](https://www.hollywoodreporter.com/business/business-news/tiger-woods-tmrw-sports-raises-money-billion-valuation-1236781275/) - **Hollywood Reporter**
-9. [Who is Roberto Martinez? New USMNT manager’s previous teams, records, fall outs and more to know](https://www.sportingnews.com/us/soccer/news/who-robert-martinez-usmnt-manager-teams-records-more/2b51c478d972ff6f9059e07d) - **Sporting News**
-10. [Tottenham agree to sell Richarlison to Trabzonspor for £10 million](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261221-930-183840/) - **Dpa-international.com**
+1. [Everton dealt huge blow in race to sign Bundesliga striker](https://eplindex.com/154274/everton-dealt-huge-blow-in-race-to-sign-bundesliga-striker.html) - **English Premier League Index - Opta Stats**
+2. [2027 Concacaf Champions Cup draw: How it works, who's in and where to watch](https://www.usatoday.com/story/sports/soccer/2026/12/21/2027-concacaf-champions-cup-draw-where-to-watch-pots-teams/93333989007/) - **USA Today**
+3. [Man Utd want Espanyol's Fernandez - Tuesday's gossip](https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o) - **BBC News**
+4. [Chelsea vs Aston Villa live: Neville accuses Blues defenders after Alysson scores](https://www.101greatgoals.com/football/premier-league/chelsea-vs-aston-villa-live-alysson-goal-gary-neville-acheampong-colwill/) - **101 Great Goals**
+5. [Man City charges Q&A: What happens now the appeal hearing is done?](https://www.skysports.com/football/news/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end) - **Sky Sports**
+6. [On the Horizon: Dec. 21-27 Watchguide](https://www.midmajormadness.com/horizon-league/39001/on-the-horizon-dec-21-27-watchguide) - **Midmajormadness.com**
+7. [Premier League: Alysson heads Aston Villa into deserved early lead at Chelsea](https://www.bbc.com/sport/football/live/c68x00pwg0wqt) - **BBC News**
+8. [Tiger Woods and Rory McIlroy’s TMRW Sports Hits $1.2 Billion Valuation](https://www.thewrap.com/culture-lifestyle/sports/tiger-woods-rory-mcilroy-tmrw-sports-valuation/) - **TheWrap**
+9. [Lavia reveals secrets behind Chelsea resurgence, Alonso’s demands and Liverpool fans’ taunts](https://sportsview.co.uk/2026/12/romeo-lavia-reveals-secrets-behind-chelsea-resurgence-alonsos-demands-and-liverpool-fans-taunts) - **Sportsview.co.uk**
+10. [Xabi Alonso makes Alejandro Garnacho transfer stance clear as Chelsea loan details emerge](https://www.alloutsoccer.com/news/alonso-garnacho-chelsea-villa-transfer-2140000) - **Alloutsoccer.com**
 
 
 ---
-*최근 업데이트: 2026-12-23 00:16:58 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-23 05:53:32 (KST) / (하루 100회 제한 준수 중)*
