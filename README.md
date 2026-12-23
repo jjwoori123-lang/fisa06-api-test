@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Finalists selected for the 2027 Navy All-American Bowl Coach of the Year award](https://www.nbcsports.com/college-football/navy-all-american-bowl/news/finalists-selected-for-the-2027-navy-all-american-bowl-coach-of-the-year-award) - **NBCSports.com**
-2. [Why Nike fired Kevin Durant over a competing youth basketball league](https://sports.yahoo.com/nba/article/why-nike-fired-kevin-durant-over-a-competing-youth-basketball-league-005727107.html) - **Yahoo Entertainment**
-3. [‘Fulham won’t let Bassey go in January’](https://punchng.com/fulham-wont-let-bassey-go-in-january/) - **The Punch**
-4. [Basake Holy Stars appoints Abdul Karim Zito as their new head coach](https://thechronicle.com.gh/basake-holy-stars-appoints-abdul-karim-zito-as-their-new-head-coach/) - **Thechronicle.com.gh**
-5. [Man City lawyer Lord Pannick confirms their appeal against guilty verdict 'is all finished' - with a decision on seismic Premier League case set to be reached in January](https://www.dailymail.com/sport/football/article-16386739/Man-City-lawyer-Lord-Pannick-confirms-appeal-against-guilty-verdict-finished-decision-seismic-Premier-League-case-set-reached-January.html) - **Dailymail.com**
-6. [One rushed and one overturned - Aston Villa's red card chaos](https://www.bbc.com/sport/football/articles/cx7vv5vzr7reo) - **BBC News**
-7. [Who has made Troy's Premier League team of the week?](https://www.bbc.com/sport/football/articles/ck988582qyngo) - **BBC News**
-8. [Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/ck988582qyngo) - **BBC News**
-9. [Alysson brace gives Emery's 10-man Villa early Christmas present at Chelsea](https://www.channelnewsasia.com/sport/alysson-brace-gives-emerys-10-man-villa-early-christmas-present-chelsea-6730861) - **CNA**
-10. [One Year Later: Reflecting on the White Sox Signing Munetaka Murakami](https://roundtable.io/sports/mlb/white-sox/history/one-year-later-reflecting-on-the-white-sox-signing-munetaka-murakami) - **Roundtable.io**
+1. [Chelsea midfielder Dario Essugo sees Strasbourg loan cut short due to injury](https://sportsview.co.uk/2026/12/chelsea-midfielder-dario-essugo-sees-strasbourg-loan-cut-short-due-to-injury) - **Sportsview.co.uk**
+2. [Grave mistake! Villa fans hound Emi Martinez over 'cemetery' jibe as Chelsea reunion turns into nightmare](https://www.goal.com/en-us/news/emiliano-martinez-chelsea-aston-villa-reunion-cemetery/blt526bee57d1cf1e8c) - **Goal.com**
+3. [Wembley to Eden! England’s surprising superstar DJ that rocked the Premier League & Ibiza](https://www.goal.com/en-us/originals/wembley-eden-england-superstar-dj-rocked-premier-league-ibiza/blt1a8b528710f334a0) - **Goal.com**
+4. [Man City lawyers confirm Premier League appeal is over; outcome expected in January](https://footballtoday.com/2026/12/22/man-city-lawyers-confirm-premier-league-appeal-is-over-outcome-expected-in-january/) - **Footballtoday.com**
+5. [‘Just laughable’: Bayern Munich receive blunt Rio Ngumoha transfer verdict](https://footballtoday.com/2026/12/22/just-laughable-bayern-munich-receive-blunt-rio-ngumoha-transfer-verdict/) - **Footballtoday.com**
+6. ['They crowd the keeper!' - Zion Suzuki opens up on Stamford Bridge battle and Alysson's double work](https://www.goal.com/en-us/news/zion-suzuki-aston-villa-clean-sheet-chelsea/blt0c4ebb810a444e5d) - **Goal.com**
+7. [Man City appeal hearing ends, verdict expected in January](https://punchng.com/man-city-appeal-hearing-ends-verdict-expected-in-january/) - **The Punch**
+8. [A significant question for Manchester City doesn’t have a clear answer](https://esteemedkompany.com/2026/12/22/a-significant-question-for-manchester-city-doesnt-have-a-clear-answer/) - **Esteemedkompany.com**
+9. [Why Premier League Predictions Change During the Season](https://footballtoday.com/2026/12/22/why-premier-league-predictions-change-during-the-season/) - **Footballtoday.com**
+10. [Facundo Herrera: Man United considering submitting January offer for Argentine defender](https://thepeoplesperson.com/2026/12/22/man-united-consider-january-bid-for-facundo-herrera-325860/) - **The Peoples Person**
 
 
 ---
-*최근 업데이트: 2026-12-23 10:07:05 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-23 16:22:29 (KST) / (하루 100회 제한 준수 중)*
