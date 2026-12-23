@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Romano: Chelsea summer transfer’s agents already talking to new clubs about January loan](https://www.talkchelsea.net/news-now/valentin-barcos-agents-talking-to-new-clubs/) - **Talk Chelsea**
-2. [Blackburn post loss of £15.8m despite player sales](https://www.bbc.co.uk/sport/football/articles/cr9ddygepjnlo) - **BBC News**
-3. [Liverpool handed major January transfer boost! AS Monaco 'ready to sell' £47m-plus midfield target Lamine Camara as Reds surge ahead of Chelsea](https://www.goal.com/en-us/news/liverpool-january-transfer-monaco-gbp47m-lamine-camara-reds-chelsea/bltca8be94816b7a293) - **Goal.com**
-4. [REPORT: Piero Ausilio reaches verbal agreement to be next Tottenham Director of Football](https://cartilagefreecaptain.sbnation.com/tottenham-hotspur-transfers-rumors/75572/tottenham-hotspuru-transfer-news-rumors-piero-ausilio-verbal-agreement-director-of-football) - **SB Nation**
-5. [Manchester United join race for ex-Arsenal striker in January transfer window](https://dailycannon.com/2026/12/manchester-united-balogun-january-arsenal/) - **Dailycannon.com**
-6. [Arsenal gets boost in bid to sign Bournemouth forward](https://www.justarsenal.com/arsenal-gets-boost-in-bid-to-sign-bournemouth-forward/428265) - **Just Arsenal News**
-7. [£40m Chelsea star considering January exit](https://eplindex.com/154297/40m-chelsea-star-considering-january-exit.html) - **English Premier League Index - Opta Stats**
-8. [At the double!! All EIGHT braces from the PL this weekend](https://www.skysports.com/football/video/13626836/watch-all-eight-braces-from-the-premier-league-this-weekend-a-joint-record-tally) - **Sky Sports**
-9. [Jeremy Doku Handed Six Penalty Points And Court Bill After Mercedes Speeding Incident](https://cityxtra.co.uk/CITYXTRA/news/jeremy-doku-handed-six-penalty-points-and-court-bill-after-mercedes-speeding-incident) - **Cityxtra.co.uk**
-10. [What was the best Premier League match of 2026? Take a look at the contenders](https://www.skysports.com/football/video/13626833/what-was-the-best-premier-league-match-of-2026-take-a-look-at-the-contenders) - **Sky Sports**
+1. [Man United make contact over deal for Real Madrid defender](https://getfootballnewsspain.com/man-united-make-contact-over-deal-for-real-madrid-defender/) - **Getfootballnewsspain.com**
+2. [Think of the fans! Now Manchester City supporter groups beg Premier League to consider the impact of severe sanctions on paying public and on the livelihoods of club staff](https://www.dailymail.com/sport/football/article-16389159/Think-fans-Manchester-City-supporter-groups-beg-Premier-League-consider-impact-severe-sanctions-paying-public-livelihoods-club-staff.html) - **Dailymail.com**
+3. [England coach closing in on Ipswich Town job in setback for Three Lions ahead of Euro 2028](https://www.alloutsoccer.com/news/england-barry-ipswich-tuchel-euro-2140842) - **Alloutsoccer.com**
+4. [Why Barcelona had scouts at Chelsea vs Aston Villa](https://getfootballnewsspain.com/why-barcelona-had-scouts-at-chelsea-vs-aston-villa/) - **Getfootballnewsspain.com**
+5. [Raum linked with Roma as transfer race heats up](https://romapress.net/raum-linked-with-roma-as-transfer-race-heats-up/) - **RomaPress**
+6. [Rangers urge fans to end use of pyrotechnics after being hit with ticket sanctions from SPFL](https://www.dailymail.com/sport/football/article-16389191/Rangers-urge-fans-end-use-pyrotechnics-hit-ticket-sanctions-SPFL.html) - **Dailymail.com**
+7. [Tottenham to beat Manchester United to former Inter chief Ausilio](https://football-italia.net/tottenham-close-in-on-ausilio/) - **Football Italia**
+8. [Ipswich close to appointing England assistant Barry](https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo) - **BBC News**
+9. [Sharks’ Macklin Celebrini, Ivar Stenberg look to extend record point streaks vs. Kraken](https://clutchpoints.com/nhl/san-jose-sharks/sharks-news-macklin-celebrini-ivar-stenberg-extend-record-point-streaks) - **ClutchPoints**
+10. [Arsenal interest in player causing problems for his club](https://www.justarsenal.com/arsenal-interest-in-player-causing-problems-for-his-club/428284) - **Just Arsenal News**
 
 
 ---
-*최근 업데이트: 2026-12-24 00:10:56 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-24 05:46:02 (KST) / (하루 100회 제한 준수 중)*
