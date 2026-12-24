@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. ['Big enough and strong enough!' - Joe Hart backs Gianluigi Donnarumma to bounce back after latest Man City blunder](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70e59d3-3641-4402-9d8c-5c383bef47fa) - **Yahoo Entertainment**
-2. [The Hoddle of Coffee: Tottenham Hotspur News and Links for Wednesday, December 23](https://cartilagefreecaptain.sbnation.com/hoddle-of-coffee/75539/the-hoddle-of-coffee-tottenham-hotspur-news-and-links-for-wednesday-december-23) - **SB Nation**
-3. [EPL: Man United eye Ivan Toney ahead of January transfer window](https://punchng.com/epl-man-united-eye-ivan-toney-ahead-of-january-transfer-window/) - **The Punch**
-4. [Ivan Toney open to Manchester United move as club weighs January striker options](https://www.footballmuse.com/transfers/ivan-toney-open-to-manchester-united-move-as-club-weighs-january-striker-options) - **Footballmuse.com**
-5. [Real Madrid superstar seriously considering departure; club willing to facilitate exit – report](https://madriduniversal.com/real-madrid-superstar-seriously-considering-departure-club-willing-to-facilitate-exit-report/) - **Madriduniversal.com**
-6. [IPL teams overpay in the race to spot the next superstar, says Dan Weston](https://www.business-standard.com/sports/business/ipl-ipl-2027-auction-dan-weston-interview-uncapped-players-126122300279_1.html) - **Business Standard**
-7. [Winter transfer window 2027: Targets for every Premier League club](https://footballtoday.com/2026/12/23/winter-transfer-window-2027-targets-for-every-premier-league-club/) - **Footballtoday.com**
-8. [Burglars raid Cole Palmer’s £4.5m mansion during Chelsea vs Aston Villa clash with partner inside](https://footballtoday.com/2026/12/23/burglars-raid-cole-palmers-4-5m-mansion-during-chelsea-vs-aston-villa-clash-with-partner-inside/) - **Footballtoday.com**
-9. [The Shortlist: Why Freiburg 'punisher' Igor Matanovic is set to spark bidding war between Man Utd & Tottenham](https://www.goal.com/en-us/originals/freiburg-punisher-igor-matanovic-bidding-war-man-utd-tottenham/bltf4bf803d0e372e0a) - **Goal.com**
-10. [Eder Militao: Man United made approach for Real Madrid star, received swift response](https://thepeoplesperson.com/2026/12/23/man-united-contact-real-madrid-for-eder-militao-in-january-325923/) - **The Peoples Person**
+1. [Sources: Former Vancouver Whitecaps coach Vanni Sartini named Loudoun United head coach](https://www.goal.com/en-us/lists/sources-former-vancouver-whitecaps-head-coach-vanni-sartini-named-head-coach-of-usl-championship-side-loudoun-united/bltf60acbdb3ef49353) - **Goal.com**
+2. [Alonso on Palmer, Pedro's return and Estevao minutes](https://www.bbc.com/sport/football/articles/cm8xxe0094ylo) - **BBC News**
+3. [The best sports studio shows and hosts of 2026](https://awfulannouncing.com/orig/the-2026-awfulies-best-studio-shows-hosts-analysts.html) - **Awful Announcing**
+4. [Commanders DC Daronte Jones returns to Minnesota for Saturday night clash - Daily Slop](https://www.hogshaven.com/washington-commanders-news/464065/daronte-jones-returns-to-minnesota-for-saturday-night-clash-jayden-daniels-sonny-styles) - **Hogs Haven**
+5. [Struggling Arsenal still Kings at Premier League Power rankings](https://www.justarsenal.com/struggling-arsenal-still-kings-at-premier-league-power-rankings/428343) - **Just Arsenal News**
+6. [Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates](https://www.skysports.com/football/news/13627103/arsenal-transfer-news-mikel-arteta-gives-updates-on-futures-of-kai-havertz-cristhian-mosquera-and-ethan-nwaneri-as-january-window-beckons) - **Sky Sports**
+7. [Eintracht Frankfurt join race for Manchester United defender Amass](https://bulinews.com/eintracht-frankfurt-join-race-for-manchester-united-defender-amass) - **Bulinews.com**
+8. ['The Premier League is so tough' - Enzo Maresca demands more from improving Man City ahead of Newcastle Boxing Day clash](https://www.goal.com/en-us/news/premier-league-enzo-maresca-man-city-newcastle-boxing-day/bltd56b44cf8030e61f) - **Goal.com**
+9. [Iraola on Van Dijk's fitness and Ngumoha's future](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_174709f7-0536-491e-9504-b8ae6b878959) - **Yahoo Entertainment**
+10. [Senne Lammens reveals Mauricio Pochettino's training regime came as a 'big shock' - and admits Man United's players used to 'do what they want' in the gym before matches](https://www.dailymail.com/sport/football/article-16391055/Senne-Lammens-reveals-Mauricio-Pochettinos-training-regime-came-big-shock.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-24 16:30:14 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-25 00:05:34 (KST) / (하루 100회 제한 준수 중)*
