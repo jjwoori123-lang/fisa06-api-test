@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Where does Erling Haaland rank after matching Alan Shearer?](https://clutchpoints.com/soccer/where-does-erling-haaland-rank-after-matching-alan-shearer) - **ClutchPoints**
-2. [NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal](https://www.foxnews.com/outkick-sports/nba-owners-roll-dice-las-vegas-expansion-franchise-amid-gambling-scandal) - **Fox News**
-3. [NBA set for expansion with new Las Vegas team](https://www.abc.net.au/news/2026-12-23/nba-set-for-expansion-with-new-las-vegas-team/107531076) - **ABC News (AU)**
-4. [NBA approves new franchise in Las Vegas](https://www.bbc.com/sport/basketball/articles/cm9qqvpyd8ydo) - **BBC News**
-5. [NBA approves new franchise in Las Vegas](https://www.bbc.co.uk/sport/basketball/articles/cm9qqvpyd8ydo) - **BBC News**
-6. [NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season](https://www.cbc.ca/sports/basketball/nba/las-vegas-nba-expansion-9.7472562) - **CBC News**
-7. [NBA awards expansion franchise to Las Vegas; will join for 2029-30 season](https://www.deseret.com/sports/2026/12/22/nba-awards-las-vegas-franchise/) - **Deseret News**
-8. [Ranking every Premier League champion from worst to best: Part Two (17–1)](https://www.justarsenal.com/ranking-every-premier-league-champion-from-worst-to-best-part-two-17-1/428243) - **Just Arsenal News**
-9. [Papers: Espanyol striker Fernandez a leading target for Man Utd in January](https://www.skysports.com/football/transfer-paper-talk/13626922/man-utd-make-espanyol-striker-roberto-fernandez-a-leading-transfer-target-in-january-window-paper-talk) - **Sky Sports**
-10. [Chelsea and England star Cole Palmer's '£4.5m mansion is ROBBED during Blues' 2-0 defeat by Aston Villa with his girlfriend Olivia Holder inside their home during burglary'](https://www.dailymail.com/sport/football/article-16389639/Chelsea-Cole-Palmer-robbed-girlfriend-Olivia-Holder-inside.html) - **Dailymail.com**
+1. ['Big enough and strong enough!' - Joe Hart backs Gianluigi Donnarumma to bounce back after latest Man City blunder](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_c70e59d3-3641-4402-9d8c-5c383bef47fa) - **Yahoo Entertainment**
+2. [The Hoddle of Coffee: Tottenham Hotspur News and Links for Wednesday, December 23](https://cartilagefreecaptain.sbnation.com/hoddle-of-coffee/75539/the-hoddle-of-coffee-tottenham-hotspur-news-and-links-for-wednesday-december-23) - **SB Nation**
+3. [EPL: Man United eye Ivan Toney ahead of January transfer window](https://punchng.com/epl-man-united-eye-ivan-toney-ahead-of-january-transfer-window/) - **The Punch**
+4. [Ivan Toney open to Manchester United move as club weighs January striker options](https://www.footballmuse.com/transfers/ivan-toney-open-to-manchester-united-move-as-club-weighs-january-striker-options) - **Footballmuse.com**
+5. [Real Madrid superstar seriously considering departure; club willing to facilitate exit – report](https://madriduniversal.com/real-madrid-superstar-seriously-considering-departure-club-willing-to-facilitate-exit-report/) - **Madriduniversal.com**
+6. [IPL teams overpay in the race to spot the next superstar, says Dan Weston](https://www.business-standard.com/sports/business/ipl-ipl-2027-auction-dan-weston-interview-uncapped-players-126122300279_1.html) - **Business Standard**
+7. [Winter transfer window 2027: Targets for every Premier League club](https://footballtoday.com/2026/12/23/winter-transfer-window-2027-targets-for-every-premier-league-club/) - **Footballtoday.com**
+8. [Burglars raid Cole Palmer’s £4.5m mansion during Chelsea vs Aston Villa clash with partner inside](https://footballtoday.com/2026/12/23/burglars-raid-cole-palmers-4-5m-mansion-during-chelsea-vs-aston-villa-clash-with-partner-inside/) - **Footballtoday.com**
+9. [The Shortlist: Why Freiburg 'punisher' Igor Matanovic is set to spark bidding war between Man Utd & Tottenham](https://www.goal.com/en-us/originals/freiburg-punisher-igor-matanovic-bidding-war-man-utd-tottenham/bltf4bf803d0e372e0a) - **Goal.com**
+10. [Eder Militao: Man United made approach for Real Madrid star, received swift response](https://thepeoplesperson.com/2026/12/23/man-united-contact-real-madrid-for-eder-militao-in-january-325923/) - **The Peoples Person**
 
 
 ---
-*최근 업데이트: 2026-12-24 10:13:25 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-24 16:30:14 (KST) / (하루 100회 제한 준수 중)*
