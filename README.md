@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Arsenal icon backs club to sign Real Madrid superstar Vinicius Jr.: ‘Would be an incredible coup’](https://madriduniversal.com/arsenal-icon-backs-club-to-sign-real-madrid-superstar-vinicius-jr-would-be-an-incredible-coup/) - **Madriduniversal.com**
-2. [Which Premier League clubs have the best record when top at Christmas?](https://www.footballmuse.com/features/which-premier-league-clubs-have-the-best-record-when-top-at-christmas) - **Footballmuse.com**
-3. [NHL power rankings: Each team’s holiday wishlist this season](https://www.sportingnews.com/us/nhl/news/nhl-power-rankings-each-teams-holiday-wishlist-season/3eff6a3f609ba51e5896e236) - **Sporting News**
-4. [Crystal Palace Eye Olympiacos Left-Back Valued at €20 Million](https://roundtable.io/sports/soccer/slgr/olympiacos/news/crystal-palace-eye-olympiacos-left-back-valued-at-20-million) - **Roundtable.io**
-5. [I see a team, not individuals - Parker](https://www.bbc.com/sport/football/articles/cqn442lekkv3o) - **BBC News**
-6. [I see a team, not individuals - Parker](https://www.bbc.co.uk/sport/football/articles/cqn442lekkv3o) - **BBC News**
-7. [England assistant Anthony Barry opts not to become new Ipswich manager](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261224-930-197739/) - **Dpa-international.com**
-8. [NBA Christmas Day 2026: LeBron James among 5 most interesting players to watch](https://sports.yahoo.com/nba/article/nba-christmas-day-2026-lebron-james-among-5-most-interesting-players-to-watch-150211695.html) - **Yahoo Entertainment**
-9. [From VAR 'conning' referees to the decline of maverick players and football 'becoming non-contact': Dave Bassett and David Pleat reveal what's wrong with the modern game](https://www.dailymail.com/sport/football/article-16391981/dave-bassett-david-pleat-modern-game-issues.html) - **Dailymail.com**
-10. [Real Madrid take steps to frustrate Arsenal’s interest in another of their wingers](https://www.justarsenal.com/real-madrid-take-steps-to-frustrate-arsenals-interest-in-another-of-their-wingers/428410) - **Just Arsenal News**
+1. [Liverpool star admits he is ‘very pleased’ with his recent performances](https://anfieldindex.com/104592/liverpool-star-admits-he-is-very-pleased-with-his-recent-performances.html) - **Anfieldindex.com**
+2. [Ten for Ten, Week 8: Sweater weather](https://www.insidenu.com/general/76770/ten-for-ten-week-8-sweater-weather) - **Inside NU**
+3. [Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace](https://the4thofficial.net/2026/12/timber-and-saliba-to-start-4-2-3-1-arsenal-predicted-lineup-vs-crystal-palace/) - **The4thofficial.net**
+4. [Liverpool midfielder open to January switch to get more game time](https://www.empireofthekop.com/2026/12/24/liverpool-midfielder-open-to-january-switch-to-get-more-game-time/) - **Empire of The Kop**
+5. [Competition for World Cup teenager heats up as Arsenal push to sign him](https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431) - **Just Arsenal News**
+6. [“A real worry” – Jamie Carragher warns Chelsea transfer will struggle in Premier League](https://www.talkchelsea.net/news/jamie-carragher-chelsea-transfer-struggle/) - **Talk Chelsea**
+7. [Manchester City Face Transfer Battle to Sign Highly-Rated Newcastle United Rising Star](https://cityxtra.co.uk/CITYXTRA/transfers/manchester-city-face-transfer-battle-to-sign-highly-rated-newcastle-united-rising-star) - **Cityxtra.co.uk**
+8. [Journalist: Liverpool hold firm stance on potential January signings](https://anfieldindex.com/104591/journalist-liverpool-hold-firm-stance-on-potential-january-signings.html) - **Anfieldindex.com**
+9. [Spurs Flop Set To Depart To Turkey For £10m](https://eplindex.com/154373/spurs-flop-set-to-depart-to-turkey-for-10m.html) - **English Premier League Index - Opta Stats**
+10. [Arsenal wants to beat Bournemouth to sign Brazilian teenager](https://www.justarsenal.com/arsenal-wants-to-beat-bournemouth-to-sign-brazilian-teenager/428430) - **Just Arsenal News**
 
 
 ---
-*최근 업데이트: 2026-12-26 00:31:39 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-26 05:51:01 (KST) / (하루 100회 제한 준수 중)*
