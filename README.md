@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Steve Smith signs deal worth reported $1.1m in Pakistan Super League](https://www.abc.net.au/news/2026-12-24/steve-smith-multan-sultans-pakistan-super-league/107534042) - **ABC News (AU)**
-2. [Enzo Maresca makes Manchester City transfer claim despite 114 charge](https://www.alloutsoccer.com/news/maresca-oreilly-manchester-city-transfer-2141616) - **Alloutsoccer.com**
-3. [Christmas comes early for Cristiano! Ronaldo moves EIGHT goals away from 1000 target and leads Al-Nassr to Saudi Super Cup glory in wild scenes of celebration - with Man United target Ivan Toney also on scoresheet](https://www.dailymail.com/sport/football/article-16391651/Cristiano-Ronaldo-Saudi-Super-Cup-1000-Ivan-Toney-Man-United.html) - **Dailymail.com**
-4. [Will Le Bris Make Any Changes? | 3-4-2-1 Sunderland Predicted Lineup Vs Everton](https://the4thofficial.net/2026/12/will-le-bris-make-any-changes-3-4-2-1-sunderland-predicted-lineup-vs-everton/) - **The4thofficial.net**
-5. [Channing Frye, Jeremy Lin Say Christmas Belongs to NBA](https://frontofficesports.com/article/channing-frye-jeremy-lin-nba-christmas/) - **Frontofficesports.com**
-6. [Ho Ho Hopefully: What Football Teams Need From Santa This Holiday Season](https://urbanpitch.com/ho-ho-hopefully-what-football-teams-need-from-santa-this-holiday-season/) - **Urbanpitch.com**
-7. [Tchatchoua Wolverhampton situation a problem for Udinese](https://football-italia.net/tchatchoua-wolverhampton-situation-udinese/) - **Football Italia**
-8. [Arsenal interested in move for controversial Argentinian winger](https://www.justarsenal.com/arsenal-interested-in-move-for-controversial-argentinian-winger/428365) - **Just Arsenal News**
-9. [The NFL's lackluster schedule during Christmas week is a disservice to all football fans](https://www.foxnews.com/outkick-sports/nfl-lackluster-schedule-christmas-week-disservice-football-fans) - **Fox News**
-10. [Chelsea star Cole Palmer's home burgled during Aston Villa game as updates provided](https://www.alloutsoccer.com/news/chelsea-cole-palmer-home-burgled-2141571) - **Alloutsoccer.com**
+1. [Bangladesh ex-PM Hasina to return on Dec 26 after two years in exile](https://www.channelnewsasia.com/asia/bangladesh-ex-pm-hasina-return-dec-26-after-two-years-exile-6734631) - **CNA**
+2. [Iraola on Hull: “It Hasn’t Been Against Them in Any Game This Season”](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_108093c6-4048-4cfb-95a6-032d7d1a01d2) - **Yahoo Entertainment**
+3. [Biggest Premier League Storylines Ahead Of Boxing Day Action](https://www.foxsports.com/stories/soccer/premier-league-boxing-day-schedule-arsenal-man-city-man-united-relegation) - **Fox Sports**
+4. [Sacked Inter Lagos coach tags dismissal ‘inevitable’](https://punchng.com/sacked-inter-lagos-coach-tags-dismissal-inevitable/) - **The Punch**
+5. [DAZN Is Reportedly Up for Sale and Talking to Disney. What It Means for NFL Fans](https://www.iphoneincanada.ca/2026/12/23/dazn-sale-disney-partnership-report/) - **iPhone in Canada**
+6. [Jets gamewrecker David Bailey salivating to truly make his ‘mark in the league’](https://nypost.com/2026/12/23/sports/jets-david-bailey-salivating-to-make-his-mark-in-the-league/) - **New York Post**
+7. [Man Utd push for January Nunez deal - Thursday's gossip](https://www.bbc.com/sport/football/articles/c6x22ywd0p9mo) - **BBC News**
+8. [Papers: Man Utd linked with 'Mick Jagger lookalike'](https://www.skysports.com/football/transfer-paper-talk/13627151/man-utd-among-clubs-eyeing-move-for-boca-juniors-youngster-likened-to-mick-jagger-paper-talk) - **Sky Sports**
+9. [Enzo Maresca on Erling Haaland selection headache and double injury update ahead of Newcastle](https://www.alloutsoccer.com/news/maresca-haaland-manchester-city-newcastle-2141710) - **Alloutsoccer.com**
 
 
 ---
-*최근 업데이트: 2026-12-25 05:42:39 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-25 10:07:32 (KST) / (하루 100회 제한 준수 중)*
