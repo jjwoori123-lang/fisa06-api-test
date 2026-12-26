@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Di Marzio’s Best 11 Transfers in 2026: Lazio, Leeds & Spurs Signings Selected](https://thelaziali.com/2026/12/25/di-marzios-best-11-transfers-in-2026-lazio-leeds-spurs-signings-selected/) - **Thelaziali.com**
-2. [Rangers Make Christmas Call On £2.2m Winger: Can It Get Even Better For The Gers?](https://the4thofficial.net/2026/12/rangers-make-christmas-call-on-2-2m-winger-can-it-get-even-better-for-the-gers/) - **The4thofficial.net**
-3. [Juventus make contact for Patrick Dorgu, Man United’s stance is clear](https://thepeoplesperson.com/2026/12/25/juventus-contact-patrick-dorgu-as-man-united-reject-loan-326110/) - **The Peoples Person**
-4. ['Ethan Ampadu is not replaceable' - Daniel Farke puts suspended Leeds captain in same category as Harry Kane ahead of Aston Villa clash](https://www.goal.com/en-us/news/ethan-ampadu-not-replaceable-daniel-farke-suspended-leeds-captain-same-category-harry-kane-aston-villa-clash/blt00b991bd3ee71ab2) - **Goal.com**
-5. [Dortmund and Newcastle United keen on Lazio midfielder Belahyane](https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane) - **Bulinews.com**
-6. [Boxing Day football 2026: all seven Premier League fixtures, kick-off times and TV channels](https://www.thepinknews.com/2026/12/25/boxing-day-football-2026-all-seven-premier-league-fixtures-kick-off-times-and-tv-channels/) - **Thepinknews.com**
-7. [Matthias Jaissle Makes Feelings Clear on Sven Botman’s Possible Newcastle Exit](https://cominghomenewcastle.sbnation.com/newcastle-united-transfer-news-rumors/27432/matthias-jaissle-makes-feelings-clear-on-sven-botmans-possible-newcastle-exit) - **SB Nation**
-8. [Everton boss David Moyes admits club are in 'rocky waters' ahead of 600th game in charge as winless run hits six](https://www.goal.com/en-us/news/everton-boss-david-moyes-admits-club-rocky-waters-600th-game-charge-winless-run-hits-six/blt67d5f82924deeaf9) - **Goal.com**
-9. [Barcelona make progress in negotiations for Moroccan teenage defender – report](https://barcauniversal.com/barcelona-make-progress-in-negotiations-for-moroccan-teenage-defender-report/) - **Barcauniversal.com**
-10. [Hull City vs. Liverpool: Premier League 2026-27 Preview & Team News](https://liverpooloffside.sbnation.com/liverpool-fc-match-coverage/86083/hull-city-vs-liverpool-premier-league-2026-27-preview-team-news) - **SB Nation**
+1. [Many Tottenham fans have given up on him and the club are targeting attacking reinforcements over the next two transfer windows - so what does the future hold for Dominic Solanke at Spurs with his eroded self-belief?](https://www.dailymail.com/sport/football/article-16393969/Tottenham-fans-Dominic-Solanke-Spurs.html) - **Dailymail.com**
+2. [Tottenham Hotspur Are In The Mix To Land This Experienced Forward: Good Option For De Zerbi?](https://the4thofficial.net/2026/12/tottenham-hotspur-are-in-the-mix-to-land-this-experienced-forward/) - **The4thofficial.net**
+3. [De Zerbi insists Spurs must spend in January](https://hayters.com/de-zerbi-insists-spurs-must-spend-in-january/) - **Hayters.com**
+4. [Robert Lewandowski: Man United eyeing blockbuster January raid](https://thepeoplesperson.com/2026/12/25/man-united-and-bayern-munich-eye-chicago-fires-robert-lewandowski-326115/) - **The Peoples Person**
+5. [Everton Lead The Race For Former Manchester City Defender: Should Moyes Bring Him Back?](https://the4thofficial.net/2026/12/everton-lead-the-race-for-former-manchester-city-defender-should-moyes-bring-him-back/) - **The4thofficial.net**
+6. [No Christmas Day off for Man Utd! Mauricio Pochettino calls bottom-of-the-table squad into Carrington ahead of vital Nottingham Forest clash](https://www.goal.com/en-us/news/no-christmas-day-off-man-utd-mauricio-pochettino-bottom-table-squad-carrington-nottingham-forest/blt44fd1507a6062e07) - **Goal.com**
+7. [World’s Largest Wind Farm Begins Operations in North Sea](https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html) - **OilPrice.com**
+8. [NBA on Christmas winners, losers: Wembanyama, Spurs serve up Finals revenge](https://www.usatoday.com/story/sports/nba/2026/12/25/nba-christmas-games-winners-losers-analysis/93378655007/) - **USA Today**
+9. [Carlos Baleba closing in on return to Man United action as Pochettino eagerly waits for his comeback](https://thepeoplesperson.com/2026/12/25/carlos-baleba-nears-man-united-return-under-mauricio-pochettino-326112/) - **The Peoples Person**
+10. [Manchester City Are Keeping Tabs On This Eredivisie Full-Back: Should Maresca Snap Him Up?](https://the4thofficial.net/2026/12/manchester-city-are-keeping-tabs-on-this-eredivisie-full-back-2/) - **The4thofficial.net**
 
 
 ---
-*최근 업데이트: 2026-12-27 03:57:11 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-27 07:40:39 (KST) / (하루 100회 제한 준수 중)*
