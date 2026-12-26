@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Man Utd target shock reunion for former Arsenal striker as Mauricio Pochettino seeks reinforcements](https://www.goal.com/en-us/news/man-utd-folargin-balogun-ex-arsenal-striker-mauricio-pochettino-usmnt/bltb79d411e4deb9904) - **Goal.com**
-2. [Relegation-haunted Man Utd seek festive cheer](https://sylhetmirror.com/2026/12/25/relegation-haunted-man-utd-seek-festive-cheer/) - **Sylhetmirror.com**
-3. [Real Madrid accept Manchester United’s two demands to secure JJ Gabriel transfer – report](https://madriduniversal.com/real-madrid-accept-manchester-uniteds-two-demands-to-secure-jj-gabriel-transfer-report/) - **Madriduniversal.com**
-4. [Ipswich name Ex-Super Eagles player Aluko in coaching team for Brentford clash](https://punchng.com/ipswich-name-ex-super-eagles-player-aluko-in-coaching-team-for-brentford-clash/) - **The Punch**
-5. [Bangladeshi residents fear new violence as Hasina vows return](https://www.freemalaysiatoday.com/category/world/2026/12/25/bangladeshi-residents-fear-new-violence-as-hasina-vows-return) - **Free Malaysia Today**
-6. [Arsenal fans should not expect player awards for their stars](https://www.justarsenal.com/arsenal-fans-should-not-expect-player-awards-for-their-stars/428455) - **Just Arsenal News**
-7. [The Knicks’ championship hangover is real, and this is why they’re struggling so far](https://www.sbnation.com/nba/1140887/knicks-why-they-are-not-good-championship-hangover-nba-christmas) - **SB Nation**
-8. [Aston Villa receive injury boost ahead of Liverpool clash](https://anfieldindex.com/104596/aston-villa-receive-injury-boost-ahead-of-liverpool-clash.html) - **Anfieldindex.com**
-9. [Curtis adamant he's ready to take his game to the next level after committing future to Rangers](https://www.dailymail.com/sport/football/article-16391745/Curtis-adamant-hes-ready-game-level-committing-future-Rangers.html) - **Dailymail.com**
-10. [My dad didn't speak to me after Jablonec humiliation... now I've got him a first major trophy and a new contract as a present, beams Curtis](https://www.dailymail.com/sport/football/article-16391747/My-dad-didnt-speak-Jablonec-humiliation-Ive-got-major-trophy-new-contract-present-beams-Curtis.html) - **Dailymail.com**
+1. [Di Marzio’s Best 11 Transfers in 2026: Lazio, Leeds & Spurs Signings Selected](https://thelaziali.com/2026/12/25/di-marzios-best-11-transfers-in-2026-lazio-leeds-spurs-signings-selected/) - **Thelaziali.com**
+2. [Rangers Make Christmas Call On £2.2m Winger: Can It Get Even Better For The Gers?](https://the4thofficial.net/2026/12/rangers-make-christmas-call-on-2-2m-winger-can-it-get-even-better-for-the-gers/) - **The4thofficial.net**
+3. [Juventus make contact for Patrick Dorgu, Man United’s stance is clear](https://thepeoplesperson.com/2026/12/25/juventus-contact-patrick-dorgu-as-man-united-reject-loan-326110/) - **The Peoples Person**
+4. ['Ethan Ampadu is not replaceable' - Daniel Farke puts suspended Leeds captain in same category as Harry Kane ahead of Aston Villa clash](https://www.goal.com/en-us/news/ethan-ampadu-not-replaceable-daniel-farke-suspended-leeds-captain-same-category-harry-kane-aston-villa-clash/blt00b991bd3ee71ab2) - **Goal.com**
+5. [Dortmund and Newcastle United keen on Lazio midfielder Belahyane](https://bulinews.com/dortmund-and-newcastle-united-keen-lazio-midfielder-belahyane) - **Bulinews.com**
+6. [Boxing Day football 2026: all seven Premier League fixtures, kick-off times and TV channels](https://www.thepinknews.com/2026/12/25/boxing-day-football-2026-all-seven-premier-league-fixtures-kick-off-times-and-tv-channels/) - **Thepinknews.com**
+7. [Matthias Jaissle Makes Feelings Clear on Sven Botman’s Possible Newcastle Exit](https://cominghomenewcastle.sbnation.com/newcastle-united-transfer-news-rumors/27432/matthias-jaissle-makes-feelings-clear-on-sven-botmans-possible-newcastle-exit) - **SB Nation**
+8. [Everton boss David Moyes admits club are in 'rocky waters' ahead of 600th game in charge as winless run hits six](https://www.goal.com/en-us/news/everton-boss-david-moyes-admits-club-rocky-waters-600th-game-charge-winless-run-hits-six/blt67d5f82924deeaf9) - **Goal.com**
+9. [Barcelona make progress in negotiations for Moroccan teenage defender – report](https://barcauniversal.com/barcelona-make-progress-in-negotiations-for-moroccan-teenage-defender-report/) - **Barcauniversal.com**
+10. [Hull City vs. Liverpool: Premier League 2026-27 Preview & Team News](https://liverpooloffside.sbnation.com/liverpool-fc-match-coverage/86083/hull-city-vs-liverpool-premier-league-2026-27-preview-team-news) - **SB Nation**
 
 
 ---
-*최근 업데이트: 2026-12-26 23:16:45 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-27 03:57:11 (KST) / (하루 100회 제한 준수 중)*
