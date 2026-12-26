@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Liverpool star admits he is ‘very pleased’ with his recent performances](https://anfieldindex.com/104592/liverpool-star-admits-he-is-very-pleased-with-his-recent-performances.html) - **Anfieldindex.com**
-2. [Ten for Ten, Week 8: Sweater weather](https://www.insidenu.com/general/76770/ten-for-ten-week-8-sweater-weather) - **Inside NU**
-3. [Timber And Saliba To Start | 4-2-3-1 Arsenal Predicted Lineup Vs Crystal Palace](https://the4thofficial.net/2026/12/timber-and-saliba-to-start-4-2-3-1-arsenal-predicted-lineup-vs-crystal-palace/) - **The4thofficial.net**
-4. [Liverpool midfielder open to January switch to get more game time](https://www.empireofthekop.com/2026/12/24/liverpool-midfielder-open-to-january-switch-to-get-more-game-time/) - **Empire of The Kop**
-5. [Competition for World Cup teenager heats up as Arsenal push to sign him](https://www.justarsenal.com/competition-for-world-cup-teenager-heats-up-as-arsenal-push-to-sign-him/428431) - **Just Arsenal News**
-6. [“A real worry” – Jamie Carragher warns Chelsea transfer will struggle in Premier League](https://www.talkchelsea.net/news/jamie-carragher-chelsea-transfer-struggle/) - **Talk Chelsea**
-7. [Manchester City Face Transfer Battle to Sign Highly-Rated Newcastle United Rising Star](https://cityxtra.co.uk/CITYXTRA/transfers/manchester-city-face-transfer-battle-to-sign-highly-rated-newcastle-united-rising-star) - **Cityxtra.co.uk**
-8. [Journalist: Liverpool hold firm stance on potential January signings](https://anfieldindex.com/104591/journalist-liverpool-hold-firm-stance-on-potential-january-signings.html) - **Anfieldindex.com**
-9. [Spurs Flop Set To Depart To Turkey For £10m](https://eplindex.com/154373/spurs-flop-set-to-depart-to-turkey-for-10m.html) - **English Premier League Index - Opta Stats**
-10. [Arsenal wants to beat Bournemouth to sign Brazilian teenager](https://www.justarsenal.com/arsenal-wants-to-beat-bournemouth-to-sign-brazilian-teenager/428430) - **Just Arsenal News**
+1. [Who will be football's winners and losers in 2027? BBC Sport predictions](https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo) - **BBC News**
+2. [Who will be football's winners and losers in 2027? BBC Sport predictions](https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo) - **BBC News**
+3. [Ben White’s five assists in 10 games underline his importance to Arsenal](https://www.justarsenal.com/ben-whites-five-assists-in-10-games-underline-his-importance-to-arsenal/428319) - **Just Arsenal News**
+4. [Botman To Play From The Start | 4-2-3-1 Newcastle United Predicted Lineup Vs Manchester City](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d4b5f28f-f44f-47e4-a842-465feea04689) - **Yahoo Entertainment**
+5. [Alysson is no longer a selection dilemma for Unai Emery](https://roundtable.io/sports/soccer/premier-league/aston-villa/news/alysson-is-no-longer-a-selection-dilemma-for-unai-emery) - **Roundtable.io**
+6. [Tottenham Hotspur Are Showing Interest In This Bundesliga Striker: Good Option For De Zerbi?](https://the4thofficial.net/2026/12/tottenham-hotspur-are-showing-interest-in-this-bundesliga-striker-2/) - **The4thofficial.net**
+7. [Palestra, Lacroix And Pedro To Start | 4-2-3-1 Chelsea Predicted Lineup Vs Coventry City](https://the4thofficial.net/2026/12/palestra-lacroix-and-pedro-to-start-4-2-3-1-chelsea-predicted-lineup-vs-coventry-city/) - **The4thofficial.net**
+8. [Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest](https://the4thofficial.net/2026/12/tielemans-and-cunha-to-start-4-2-3-1-manchester-united-predicted-lineup-vs-nottingham-forest/) - **The4thofficial.net**
+9. [Richarlison's deal to play alongside Mo Salah: Trabzonspor reveal exact details of striker's salary after he agreed £10m move to end outcast exile - as Brazilian sends parting shot to 'those who let me down' at Tottenham](https://www.dailymail.com/sport/football/article-16393053/Richarlisons-deal-play-alongside-Mo-Salah-Trabzonspor-reveal-exact-details-strikers-salary-agreed-10m-end-outcast-exile-Brazilian-sends-parting-shot-let-Tottenham.html) - **Dailymail.com**
+10. [Will Maresca Make Any Changes? | 4-2-3-1 Manchester City Predicted Lineup Vs Newcastle United](https://the4thofficial.net/2026/12/will-maresca-make-any-changes-4-2-3-1-manchester-city-predicted-lineup-vs-newcastle-united/) - **The4thofficial.net**
 
 
 ---
-*최근 업데이트: 2026-12-26 05:51:01 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-26 09:58:05 (KST) / (하루 100회 제한 준수 중)*
