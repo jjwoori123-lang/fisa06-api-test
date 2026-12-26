@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Who will be football's winners and losers in 2027? BBC Sport predictions](https://www.bbc.com/sport/football/articles/c6pqr0xz1zzeo) - **BBC News**
-2. [Who will be football's winners and losers in 2027? BBC Sport predictions](https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo) - **BBC News**
-3. [Ben White’s five assists in 10 games underline his importance to Arsenal](https://www.justarsenal.com/ben-whites-five-assists-in-10-games-underline-his-importance-to-arsenal/428319) - **Just Arsenal News**
-4. [Botman To Play From The Start | 4-2-3-1 Newcastle United Predicted Lineup Vs Manchester City](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_d4b5f28f-f44f-47e4-a842-465feea04689) - **Yahoo Entertainment**
-5. [Alysson is no longer a selection dilemma for Unai Emery](https://roundtable.io/sports/soccer/premier-league/aston-villa/news/alysson-is-no-longer-a-selection-dilemma-for-unai-emery) - **Roundtable.io**
-6. [Tottenham Hotspur Are Showing Interest In This Bundesliga Striker: Good Option For De Zerbi?](https://the4thofficial.net/2026/12/tottenham-hotspur-are-showing-interest-in-this-bundesliga-striker-2/) - **The4thofficial.net**
-7. [Palestra, Lacroix And Pedro To Start | 4-2-3-1 Chelsea Predicted Lineup Vs Coventry City](https://the4thofficial.net/2026/12/palestra-lacroix-and-pedro-to-start-4-2-3-1-chelsea-predicted-lineup-vs-coventry-city/) - **The4thofficial.net**
-8. [Tielemans And Cunha To Start | 4-2-3-1 Manchester United Predicted Lineup Vs Nottingham Forest](https://the4thofficial.net/2026/12/tielemans-and-cunha-to-start-4-2-3-1-manchester-united-predicted-lineup-vs-nottingham-forest/) - **The4thofficial.net**
-9. [Richarlison's deal to play alongside Mo Salah: Trabzonspor reveal exact details of striker's salary after he agreed £10m move to end outcast exile - as Brazilian sends parting shot to 'those who let me down' at Tottenham](https://www.dailymail.com/sport/football/article-16393053/Richarlisons-deal-play-alongside-Mo-Salah-Trabzonspor-reveal-exact-details-strikers-salary-agreed-10m-end-outcast-exile-Brazilian-sends-parting-shot-let-Tottenham.html) - **Dailymail.com**
-10. [Will Maresca Make Any Changes? | 4-2-3-1 Manchester City Predicted Lineup Vs Newcastle United](https://the4thofficial.net/2026/12/will-maresca-make-any-changes-4-2-3-1-manchester-city-predicted-lineup-vs-newcastle-united/) - **The4thofficial.net**
+1. [Tulane rally falls short in 34-26 New Mexico Bowl loss to Wyoming](https://www.underdogdynasty.com/american-conference/48885/tulane-rally-falls-short-in-34-26-new-mexico-bowl-loss-to-wyoming) - **Underdogdynasty.com**
+2. [Centre back NOT left back is the January priority, Mauricio Pochettino is NOT to blame and here's where Man United will finish: Daily Mail Sport readers reveal how they'd fix the Reds](https://www.dailymail.com/sport/football/article-16385879/manchester-united-daily-mail-sport-readers-vote.html) - **Dailymail.com**
+3. [Tottenham Must Sign One of These Four Strikers to Complete Roberto De Zerbi's Team in January](https://roundtable.io/sports/soccer/premier-league/tottenham/opinion/tottenham-must-sign-one-of-these-four-strikers-to-complete-roberto-de-zerbis-team-in-january) - **Roundtable.io**
+4. [Lui Bradbury: Halifax to the land of Santa Claus and life as a footballer in Finland](https://www.goal.com/en-us/originals/lui-bradbury-halifax-santa-claus-life-footballer-finland/blt0e20975d8842b583) - **Goal.com**
+5. [Ipswich Town interim boss Sone Aluko backs squad to 'embrace the challenge' against Brentford after Gary O'Neil sacking](https://www.goal.com/en-us/news/ipswich-town-interim-boss-sone-aluko-backs-squad-brentford-gary-oneil/blt797943cdd3b2b09f) - **Goal.com**
+6. [Everton transfer blow! Sporting reject €45m bid for Luis Suarez as David Moyes clears the air with Thierno Barry](https://www.goal.com/en-us/news/everton-transfer-blow-sporting-reject-luis-suarez-bid-moyes-barry/blt27b98459f20b890f) - **Goal.com**
+7. [Athletic: Why Chelsea are desperate to avoid sacking Xabi Alonso even as results turn sour](https://www.talkchelsea.net/news/chelsea-athletic-desperate-avoid-sacking/) - **Talk Chelsea**
+8. [Arteta gifted Arsenal Christmas presents! But what do they mean to him?](https://www.skysports.com/football/video/13627032/mikel-arteta-gifted-arsenal-christmas-presents-but-what-do-they-mean-to-him) - **Sky Sports**
+9. [Bay Area sports calendar, Dec. 25-27](https://www.sfchronicle.com/sports/article/sportscal-22595395.php) - **San Francisco Chronicle**
+10. [BEST Premier League goals of 2026: Cherki, Szoboszlai and more!](https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more) - **Sky Sports**
 
 
 ---
-*최근 업데이트: 2026-12-26 09:58:05 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-26 16:08:10 (KST) / (하루 100회 제한 준수 중)*
