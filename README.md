@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Tulane rally falls short in 34-26 New Mexico Bowl loss to Wyoming](https://www.underdogdynasty.com/american-conference/48885/tulane-rally-falls-short-in-34-26-new-mexico-bowl-loss-to-wyoming) - **Underdogdynasty.com**
-2. [Centre back NOT left back is the January priority, Mauricio Pochettino is NOT to blame and here's where Man United will finish: Daily Mail Sport readers reveal how they'd fix the Reds](https://www.dailymail.com/sport/football/article-16385879/manchester-united-daily-mail-sport-readers-vote.html) - **Dailymail.com**
-3. [Tottenham Must Sign One of These Four Strikers to Complete Roberto De Zerbi's Team in January](https://roundtable.io/sports/soccer/premier-league/tottenham/opinion/tottenham-must-sign-one-of-these-four-strikers-to-complete-roberto-de-zerbis-team-in-january) - **Roundtable.io**
-4. [Lui Bradbury: Halifax to the land of Santa Claus and life as a footballer in Finland](https://www.goal.com/en-us/originals/lui-bradbury-halifax-santa-claus-life-footballer-finland/blt0e20975d8842b583) - **Goal.com**
-5. [Ipswich Town interim boss Sone Aluko backs squad to 'embrace the challenge' against Brentford after Gary O'Neil sacking](https://www.goal.com/en-us/news/ipswich-town-interim-boss-sone-aluko-backs-squad-brentford-gary-oneil/blt797943cdd3b2b09f) - **Goal.com**
-6. [Everton transfer blow! Sporting reject €45m bid for Luis Suarez as David Moyes clears the air with Thierno Barry](https://www.goal.com/en-us/news/everton-transfer-blow-sporting-reject-luis-suarez-bid-moyes-barry/blt27b98459f20b890f) - **Goal.com**
-7. [Athletic: Why Chelsea are desperate to avoid sacking Xabi Alonso even as results turn sour](https://www.talkchelsea.net/news/chelsea-athletic-desperate-avoid-sacking/) - **Talk Chelsea**
-8. [Arteta gifted Arsenal Christmas presents! But what do they mean to him?](https://www.skysports.com/football/video/13627032/mikel-arteta-gifted-arsenal-christmas-presents-but-what-do-they-mean-to-him) - **Sky Sports**
-9. [Bay Area sports calendar, Dec. 25-27](https://www.sfchronicle.com/sports/article/sportscal-22595395.php) - **San Francisco Chronicle**
-10. [BEST Premier League goals of 2026: Cherki, Szoboszlai and more!](https://www.skysports.com/football/video/13622399/sensational-the-best-premier-league-goals-of-2026-rayan-cherki-dominik-szoboszlai-and-more) - **Sky Sports**
+1. [Man Utd target shock reunion for former Arsenal striker as Mauricio Pochettino seeks reinforcements](https://www.goal.com/en-us/news/man-utd-folargin-balogun-ex-arsenal-striker-mauricio-pochettino-usmnt/bltb79d411e4deb9904) - **Goal.com**
+2. [Relegation-haunted Man Utd seek festive cheer](https://sylhetmirror.com/2026/12/25/relegation-haunted-man-utd-seek-festive-cheer/) - **Sylhetmirror.com**
+3. [Real Madrid accept Manchester United’s two demands to secure JJ Gabriel transfer – report](https://madriduniversal.com/real-madrid-accept-manchester-uniteds-two-demands-to-secure-jj-gabriel-transfer-report/) - **Madriduniversal.com**
+4. [Ipswich name Ex-Super Eagles player Aluko in coaching team for Brentford clash](https://punchng.com/ipswich-name-ex-super-eagles-player-aluko-in-coaching-team-for-brentford-clash/) - **The Punch**
+5. [Bangladeshi residents fear new violence as Hasina vows return](https://www.freemalaysiatoday.com/category/world/2026/12/25/bangladeshi-residents-fear-new-violence-as-hasina-vows-return) - **Free Malaysia Today**
+6. [Arsenal fans should not expect player awards for their stars](https://www.justarsenal.com/arsenal-fans-should-not-expect-player-awards-for-their-stars/428455) - **Just Arsenal News**
+7. [The Knicks’ championship hangover is real, and this is why they’re struggling so far](https://www.sbnation.com/nba/1140887/knicks-why-they-are-not-good-championship-hangover-nba-christmas) - **SB Nation**
+8. [Aston Villa receive injury boost ahead of Liverpool clash](https://anfieldindex.com/104596/aston-villa-receive-injury-boost-ahead-of-liverpool-clash.html) - **Anfieldindex.com**
+9. [Curtis adamant he's ready to take his game to the next level after committing future to Rangers](https://www.dailymail.com/sport/football/article-16391745/Curtis-adamant-hes-ready-game-level-committing-future-Rangers.html) - **Dailymail.com**
+10. [My dad didn't speak to me after Jablonec humiliation... now I've got him a first major trophy and a new contract as a present, beams Curtis](https://www.dailymail.com/sport/football/article-16391747/My-dad-didnt-speak-Jablonec-humiliation-Ive-got-major-trophy-new-contract-present-beams-Curtis.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-26 16:08:10 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-26 23:16:45 (KST) / (하루 100회 제한 준수 중)*
