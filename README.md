@@ -1,15 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. ['Definitely not Manchester United!' - Oliver Glasner sends stark warning ahead of Old Trafford trip](https://www.goal.com/en-us/news/oliver-glasner-nottingham-forest-manchester-united-warning/blta1a9dd64637bc036) - **Goal.com**
-2. [Should Arsenal show more respect to Kai Havertz](https://www.justarsenal.com/should-arsenal-show-more-respect-to-kai-havertz/428462) - **Just Arsenal News**
-3. [Manchester United v Nottingham Forest: Preview, expected line-ups, stats and where to watch](https://www.101greatgoals.com/match-previews/manchester-united-v-nottingham-forest-preview-expected-line-ups-stats-and-where-to-watch/) - **101 Great Goals**
-4. [Every player to score a Premier League hat-trick on Boxing Day](https://www.footballmuse.com/features/every-player-to-score-a-premier-league-hat-trick-on-boxing-day) - **Footballmuse.com**
-5. [Real Madrid can re-sign former academy gem for €9m but player attracted by Premier League move](https://madriduniversal.com/real-madrid-can-re-sign-former-academy-gem-for-e9m-but-player-attracted-by-premier-league-move/) - **Madriduniversal.com**
-6. [Arsenal track Roberto Fernandez as Espanyol striker draws Premier League interest](https://www.footballmuse.com/transfers/arsenal-track-roberto-fernandez-as-espanyol-striker-draws-premier-league-interest) - **Footballmuse.com**
-7. [Roberto De Zerbi makes Spurs transfer demand ahead of January window](https://eplindex.com/154395/roberto-de-zerbi-makes-spurs-transfer-demand-ahead-of-january-window.html) - **English Premier League Index - Opta Stats**
-8. [UK bans unlicensed gambling firms from sponsoring Premier League clubs](https://www.freemalaysiatoday.com/category/business/2026/12/26/uk-bans-unlicensed-gambling-firms-from-sponsoring-premier-league-clubs) - **Free Malaysia Today**
-9. ['It's for Arsenal to lose!' - Thomas Frank makes bold title claim before Gunners test](https://www.goal.com/en-us/news/thomas-frank-arsenal-premier-league-title-favourites-crystal-palace/bltc8e2f3b0c2be5fca) - **Goal.com**
+1. [ Hull & Liverpool name starting XIs for Boxing Day clash](https://onefootball.com/en/news/hull-liverpool-name-starting-xis-for-boxing-day-clash-44026978) - **Onefootball.com**
+2. [Brentford's Balcombe gets Premier League debut, 19 years after joining](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261226-930-202570/) - **Dpa-international.com**
+3. [Liverpool Starting XI vs Hull City](https://anfieldindex.com/104618/liverpool-starting-xi-vs-hull-city.html) - **Anfieldindex.com**
+4. [EPL: Villa beat Leeds after gift from Gruev](https://punchng.com/epl-villa-beat-leeds-after-gift-from-gruev/) - **The Punch**
+5. [Success for Willie Mullins and Harry Cobden in novice chase at Leopardstown](https://www.thejournal.ie/rare-et-precieux-leopardstown-2-7269322-Dec2026/) - **TheJournal.ie**
+6. [Manzambi reflects on outstanding Jackson partnership after Villa beat Leeds](https://hayters.com/manzambi-reflects-on-outstanding-jackson-partnership-after-villa-beat-leeds/) - **Hayters.com**
+7. [Pochettino says ‘I’m thinking now’ as he bids to lift Man United](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261226-930-202539/) - **Dpa-international.com**
+8. [Pochettino wants Man Utd players to ignore transfer rumours](https://www.bbc.co.uk/sport/football/articles/c6800v9kz447o) - **BBC News**
+9. [I could match Ronaldo, but not Messi – Eden Hazard](https://punchng.com/i-could-match-ronaldo-but-not-messi-eden-hazard/) - **The Punch**
 
 
 ---
-*최근 업데이트: 2026-12-27 18:03:53 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-28 01:20:57 (KST) / (하루 100회 제한 준수 중)*
