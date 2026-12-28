@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Instant Analysis: 3 Big Things From Illinois' Blowout Win Over North Carolina](https://www.si.com/college/illinois/football/instant-analysis-3-big-things-from-illinois-blowout-win-over-north-carolina) - **Sports Illustrated**
-2. [Manchester City coach Maresca hints at rest for goalkeeper Donnarumma](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261227-930-203155/) - **Dpa-international.com**
-3. [Is the injury time out law flawed?](https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo) - **BBC News**
-4. [Donnarumma needs to be taken out of Man City team - Rooney](https://www.bbc.co.uk/sport/football/videos/ck9ddp7pgdj0o) - **BBC News**
-5. [Another 'terrible' error - even Maresca says Donnarumma may need rest](https://www.bbc.com/sport/articles/cv366e94dpn1o) - **BBC News**
-6. [Another 'huge mistake' - even Maresca says Donnarumma may need rest](https://www.bbc.co.uk/sport/articles/cv366e94dpn1o) - **BBC News**
-7. [Inter won’t sign Bassey in January](https://punchng.com/inter-wont-sign-bassey-in-january/) - **The Punch**
-8. [Match Preview: Manchester United vs Nottingham Forest](https://thebusbybabe.sbnation.com/general/36763/match-preview-manchester-united-vs-nottingham-forest) - **SB Nation**
-9. [Beware the new Red Queen, Andy: Labour bigwigs warn PM amid embarrassing briefing war with the Palace and claims Burnham is 'sleeping eight hours a night' while his powerful deputy Louise Haigh 'does the hard yards'](https://www.dailymail.com/news/article-16395345/Red-Queen-Andy-Burnham-Louise-Haigh.html) - **Dailymail.com**
-10. [Altoona Inferno to play at 1st Summit Arena @ Cambria County War Memorial](https://www.tribdem.com/sports/altoona-inferno-to-play-at-1st-summit-arena-cambria-county-war-memorial/article_a804640a-7967-4f85-920a-72967e0e86c5.html) - **TribDem.com**
+1. [Final Thoughts: Liverpool Need More Players with Ngumoha’s Attacking Ambition](https://anfieldindex.com/104637/final-thoughts-liverpool-need-more-players-with-ngumohas-attacking-ambition.html) - **Anfieldindex.com**
+2. [Manchester United set to face La Liga giants for Premier League attacker](https://eplindex.com/154422/manchester-united-set-to-face-la-liga-giants-for-premier-league-attacker.html) - **English Premier League Index - Opta Stats**
+3. [Brazilian president leaves Vinicius’ superstardom in doubt – “The last real star was Neymar”](https://madriduniversal.com/brazilian-president-leaves-vinicius-superstardom-in-doubt-the-last-real-star-was-neymar/) - **Madriduniversal.com**
+4. [Crystal Palace predicted XI vs Arsenal: Nketiah leads the line against his former club due to injuries](https://sportsview.co.uk/2026/12/crystal-palace-predicted-xi-vs-arsenal-nketiah-leads-the-line-against-his-former-club-due-to-injuries) - **Sportsview.co.uk**
+5. [Chelsea predicted XI vs Coventry City: Alonso looks to pile misery on ex-Blues star Lampard](https://sportsview.co.uk/2026/12/chelsea-predicted-xi-vs-coventry-city-alonso-looks-to-pile-misery-on-blues-legend-lampard) - **Sportsview.co.uk**
+6. [Contrasting fortunes! Villa outcast Garnacho set for exit while Europa League hero Buendia pens new deal](https://www.goal.com/en-us/news/alejandro-garnacho-aston-villa-exit-emiliano-buendia-new-contract/blt7613248a1720f15d) - **Goal.com**
+7. [️ Arbeloa in trouble, transfer market heats up: today's front pages](https://onefootball.com/en/news/arbeloa-in-trouble-transfer-market-heats-up-todays-front-pages-44029283) - **Onefootball.com**
+8. [Nottingham Forest vs Manchester United Prediction, Odds, Pick (December 27)](https://www.actionnetwork.com/soccer/nottingham-forest-vs-manchester-united-prediction-odds-pick-december-27) - **The Action Network**
+9. [How to watch Man Utd vs Nottingham Forest](https://www.skysports.com/football/news/13627070/man-utd-vs-nottingham-forest-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction) - **Sky Sports**
+10. [How to watch Crystal Palace vs Arsenal](https://www.skysports.com/football/news/13627077/crystal-palace-vs-arsenal-how-to-watch-tv-channel-live-stream-now-tv-and-score-prediction) - **Sky Sports**
 
 
 ---
-*최근 업데이트: 2026-12-28 09:53:51 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-28 16:50:49 (KST) / (하루 100회 제한 준수 중)*
