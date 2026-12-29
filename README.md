@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Winderman’s view: Instead of a Heat flex, more sand kicked in their faces](https://www.sun-sentinel.com/2026/12/27/windermans-view-instead-of-a-heat-flex-more-sand-kicked-in-their-faces/) - **Sun Sentinel**
-2. [Handball: Rima Strikers eye more success after maiden league title](https://punchng.com/handball-rima-strikers-eye-more-success-after-maiden-league-title/) - **The Punch**
-3. [STEPHEN GLOVER: Burnham and his deputy Louise Haigh are in a league of their own as class warriors - but they will regret taking on rural England](https://www.dailymail.com/opinion/uk/article-16396441/Burnham-Haigh-league-class-warriors-rural-England.html) - **Dailymail.com**
-4. [STEPHEN GLOVER: Burnham and his deputy Louise Haigh are in a league of their own as class warriors - but they will regret taking on rural England](https://www.dailymail.com/opinion/uk/article-16396441/Burnham-Haigh-league-class-warriors-rural-England.html) - **Dailymail.com**
-5. [Nigerian stars enduring goal droughts in Europe](https://punchng.com/nigerian-stars-enduring-goal-droughts-in-europe/) - **The Punch**
-6. [Aluko hails Ipswich players, fans after EPL coaching debut](https://punchng.com/aluko-hails-ipswich-players-fans-after-epl-coaching-debut/) - **The Punch**
-7. [United contact Bassey’s agent despite Fulham stance](https://punchng.com/united-contact-basseys-agent-despite-fulham-stance/) - **The Punch**
-8. [Jaguars vs Cowboys Predictions, Odds, Picks, Sunday Night Football Inactives](https://www.actionnetwork.com/nfl/jacksonville-jaguars-vs-dallas-cowboys-prediction-pick-odds-nfl-sunday-night-football-december-27) - **The Action Network**
-9. [Who has made Troy's Premier League team of the week?](https://www.bbc.com/sport/football/articles/c9kggrzydz8ko) - **BBC News**
-10. [Who has made Troy's Premier League team of the week?](https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko) - **BBC News**
+1. [Should Arsenal's goal have been ruled out?](https://www.bbc.com/sport/football/articles/cm4ggw4102evo) - **BBC News**
+2. [Why Gomez is the Premier League's most unique player](https://www.skysports.com/football/news/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player) - **Sky Sports**
+3. [Donnarumma to be given a rest - or just dropped?](https://www.bbc.com/sport/football/articles/c6vggezjvd1xo) - **BBC News**
+4. [Premier League Team of the Week: Our Best XI](https://www.footballmuse.com/features/premier-league-team-of-the-week-haaland-rashford-hinshelwood) - **Footballmuse.com**
+5. [Top of the league while playing rather poorly. Just imagine what happens when it all clicks!](https://untold-arsenal.com/archives/125058) - **Untold-arsenal.com**
+6. [Gruev has to show more awareness - Dublin](https://www.bbc.com/sport/football/articles/cxr553ped2ljo) - **BBC News**
+7. [756 days later: Why Mauricio Pochettino wants to keep 'special player' Marcus Rashford at Man United](https://www.sportingnews.com/us/soccer/manchester-united/news/756-days-mauricio-pochettino-special-player-marcus-rashford-man-united/d7b779aada3139faa253e243) - **Sporting News**
+8. [PSG target Amad Diallo as European giants join race for underused Manchester United winger](https://www.footballmuse.com/transfers/psg-target-amad-diallo-as-european-giants-join-race-for-underused-manchester-united-winger) - **Footballmuse.com**
+9. [Bayern Munich face obstacles in pursuit of Rio Ngumoha and Marcus Rashford](https://www.getfootballnewsgermany.com/2026/bayern-munich-gumoha-rashford/) - **Getfootballnewsgermany.com**
+10. [Arteta disappointed with Crystal Palace draw despite Arsenal’s dominance](https://www.justarsenal.com/arteta-disappointed-with-crystal-palace-draw-despite-arsenals-dominance/428543) - **Just Arsenal News**
 
 
 ---
-*최근 업데이트: 2026-12-29 11:14:01 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-29 18:44:25 (KST) / (하루 100회 제한 준수 중)*
