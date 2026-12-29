@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Should Arsenal's goal have been ruled out?](https://www.bbc.com/sport/football/articles/cm4ggw4102evo) - **BBC News**
-2. [Why Gomez is the Premier League's most unique player](https://www.skysports.com/football/news/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player) - **Sky Sports**
-3. [Donnarumma to be given a rest - or just dropped?](https://www.bbc.com/sport/football/articles/c6vggezjvd1xo) - **BBC News**
-4. [Premier League Team of the Week: Our Best XI](https://www.footballmuse.com/features/premier-league-team-of-the-week-haaland-rashford-hinshelwood) - **Footballmuse.com**
-5. [Top of the league while playing rather poorly. Just imagine what happens when it all clicks!](https://untold-arsenal.com/archives/125058) - **Untold-arsenal.com**
-6. [Gruev has to show more awareness - Dublin](https://www.bbc.com/sport/football/articles/cxr553ped2ljo) - **BBC News**
-7. [756 days later: Why Mauricio Pochettino wants to keep 'special player' Marcus Rashford at Man United](https://www.sportingnews.com/us/soccer/manchester-united/news/756-days-mauricio-pochettino-special-player-marcus-rashford-man-united/d7b779aada3139faa253e243) - **Sporting News**
-8. [PSG target Amad Diallo as European giants join race for underused Manchester United winger](https://www.footballmuse.com/transfers/psg-target-amad-diallo-as-european-giants-join-race-for-underused-manchester-united-winger) - **Footballmuse.com**
-9. [Bayern Munich face obstacles in pursuit of Rio Ngumoha and Marcus Rashford](https://www.getfootballnewsgermany.com/2026/bayern-munich-gumoha-rashford/) - **Getfootballnewsgermany.com**
-10. [Arteta disappointed with Crystal Palace draw despite Arsenal’s dominance](https://www.justarsenal.com/arteta-disappointed-with-crystal-palace-draw-despite-arsenals-dominance/428543) - **Just Arsenal News**
+1. [Why does the Premier League season so far feel like a mess?](https://www.irishtimes.com/sport/soccer/2026/12/28/why-does-the-premier-league-season-so-far-feel-like-a-mess/) - **The Irish Times**
+2. [Hardrock Bolster Technical Team With Botswana Fitness Guru Mokaila](https://www.zimeye.net/2026/12/28/hardrock-bolster-technical-team-with-botswana-fitness-guru-mokaila/) - **ZimEye - Zimbabwe News**
+3. [Arsenal will win the title but have lost their edge, writes CRAIG HOPE - with their feckless rivals unable to mount a serious challenge, Mikel Arteta's side are in decline](https://www.dailymail.com/sport/football/article-16397845/Arsenal-win-title-lost-edge-writes-CRAIG-HOPE-feckless-rivals-unable-mount-challenge-Mikel-Artetas-decline.html) - **Dailymail.com**
+4. [UW-Green Bay men’s basketball gets boost as stars return to play](https://www.greenbaypressgazette.com/story/sports/college/uwgb/2026/12/28/orlando-lovejoy-aidan-hadaway-return-to-uw-green-bay-basketball-team/93397292007/) - **Green Bay Press Gazette**
+5. [5 Justice League Costumes DC Really Needs to Update in 2027](https://comicbook.com/comics/list/5-justice-league-costumes-dc-really-needs-to-update-in-2027/) - **ComicBook.com**
+6. [QUENTIN LETTS: Watch out, Andy. Lefty Lou is after your job and she will pluck your eyelashes out one at a time](https://www.dailymail.com/opinion/uk/article-16397955/QUENTIN-LETTS-Watch-Andy-Lefty-Lou-job-pluck-eyelashes-one-time.html) - **Dailymail.com**
+7. [Zoff: ‘Donnarumma exasperated by modern tactical theories’ at Manchester City](https://football-italia.net/zoff-donnarumma-exasperated-by-modern-tactic/) - **Football Italia**
+8. [Roy Keane backs Marcus Rashford to be Man Utd 'hero' after landmark goal](https://www.alloutsoccer.com/news/keane-rashford-manchester-united-hero-2144506) - **Alloutsoccer.com**
+9. ['They'd be stupid' - Rio Ferdinand warns Man Utd against letting Marcus Rashford leave and hits out at recruitment team amid Bayern Munich interest](https://www.goal.com/en-us/news/theyd-stupid-rio-ferdinand-warns-man-utd-against-letting-marcus-rashford-leave-hits-out-recruitment-team-bayern-munich-interest/blt83e4a08ec549f168) - **Goal.com**
+10. [New USMNT manager Roberto Martinez inherits Mauricio Pochettino’s biggest challenge](https://www.starsandstripesfc.com/hot-takes/47579/new-usmnt-manager-roberto-martinez-inherits-mauricio-pochettinos-biggest-challenge) - **Starsandstripesfc.com**
 
 
 ---
-*최근 업데이트: 2026-12-29 18:44:25 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-30 02:46:03 (KST) / (하루 100회 제한 준수 중)*
