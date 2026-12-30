@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Gossip: Real Madrid think Erling Haaland is more likely to sign for Barcelona](https://www.barcablaugranes.com/fc-barcelona-transfer-rumors-news/142045/gossip-real-madrid-erling-haaland-will-sign-for-barcelona) - **Barca Blaugranes**
-2. [Navy All-American Bowl announces finalists for Offensive Player of the Year award](https://www.nbcsports.com/college-football/navy-all-american-bowl/news/navy-all-american-bowl-announces-finalists-for-offensive-player-of-the-year-award) - **NBCSports.com**
-3. [How Suns’ Rasheer Fleming is embracing increased role with Dillon Brooks injury](https://clutchpoints.com/nba/phoenix-suns/suns-news-rasheer-fleming-embracing-role-dillon-brooks-injury) - **ClutchPoints**
-4. [Inside Marcus Rashford's uneasy Man United reunion: He could yet be their saviour in the fight against relegation - but will Ineos finally cash in on a player whose camp were left bemused by Mauricio Pochettino?](https://www.dailymail.com/sport/football/article-16397441/marcus-rashford-man-united-bayern-munich.html) - **Dailymail.com**
-5. [IPL owners emerge as key contenders in Melbourne Renegades' AUD 200-mn sale](https://www.business-standard.com/sports/business/ipl-owners-among-six-bidders-melbourne-renegades-bbl-sale-valuation-126122900050_1.html) - **Business Standard**
-6. [How to watch No. 4 USC vs. Wisconsin: TV, live stream info, storylines for Tuesday's game](https://www.nbcsports.com/womens-college-basketball/news/how-to-watch-no-4-usc-vs-wisconsin-tv-live-stream-info-storylines-for-tuesdays-game) - **NBCSports.com**
-7. [fpl-intelligence 0.29.1](https://pypi.org/project/fpl-intelligence/0.29.1/) - **Pypi.org**
-8. [One key selection had a ripple effect for Manchester City](https://esteemedkompany.com/2026/12/29/one-key-selection-had-a-ripple-effect-for-manchester-city/) - **Esteemedkompany.com**
-9. [fpl-intelligence 0.25.0](https://pypi.org/project/fpl-intelligence/0.25.0/) - **Pypi.org**
-10. [Giants vs. Lions prediction, odds, betting preview, start time: Monday Night Football picks, best bets](https://www.cbssports.com/betting/news/giants-lions-prediction-odds-betting-preview-start-time-monday-night-football-picks-best-bets/) - **CBS Sports**
+1. [Gianluigi Donnarumma 'says yes' to SHOCK Inter transfer as Man City future hangs in the balance](https://www.goal.com/en-us/news/gianluigi-donnarumma-inter-man-city-transfer/blt515bdfffba5ed15f) - **Goal.com**
+2. [Tottenham have agreement in place with former Inter director Ausilio](https://football-italia.net/tottenham-have-agreement-in-place-with-ausilio/) - **Football Italia**
+3. [Can NI and Republic of Ireland book Euros returns in 2027?](https://www.bbc.co.uk/sport/articles/cqgm30kymzvro) - **BBC News**
+4. [Arsenal 22yo excluded again despite Mikel Arteta pre-match praise](https://dailycannon.com/2026/12/mosquera-arsenal-crystal-palace-arteta/) - **Dailycannon.com**
+5. [Possession without purpose: Why Arsenal failed to beat Crystal Palace](https://www.justarsenal.com/possession-without-purpose-why-arsenal-failed-to-beat-crystal-palace/428622) - **Just Arsenal News**
+6. [Everton v Man City: Key stats and talking points](https://www.bbc.com/sport/football/articles/cmz66p57e749o) - **BBC News**
+7. [Report: Kone could help Roma land Garnacho deal with Chelsea](https://football-italia.net/report-kone-could-help-roma-land-garnacho-deal/) - **Football Italia**
+8. [Marcus Rashford 'doesn't want to be at Man United' - and ALL of their flops should be up for sale in January, says Wayne Rooney - before naming three who are 'very difficult to get out'](https://www.dailymail.com/sport/football/article-16399095/Marcus-Rashford-doesnt-want-Man-United-flops-sale-January-says-Wayne-Rooney-naming-three-difficult-out.html) - **Dailymail.com**
+9. [Marseille’s Nayef Aguerd attracting Premier League interest](https://www.getfootballnewsfrance.com/2026/marseilles-nayef-aguerd-attracting-premier-league-interest/) - **Get French Football News**
+10. [Report: Liverpool star wanted by European giants in January](https://anfieldindex.com/104702/report-liverpool-star-wanted-by-european-giants-in-january.html) - **Anfieldindex.com**
 
 
 ---
-*최근 업데이트: 2026-12-30 12:34:05 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-30 20:14:50 (KST) / (하루 100회 제한 준수 중)*
