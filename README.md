@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. ['Be careful what you wish for' - Moyes warns fans](https://www.bbc.co.uk/sport/football/articles/cx2441d42r52o) - **BBC News**
-2. [Manchester City draw at Everton to stumble in Premier League title race](https://www.aljazeera.com/sports/2026/12/29/man-city-stumble-in-everton-stalemate-brighton-held-by-spurs) - **Al Jazeera English**
-3. [Papers: Everton and Man Utd keen on Stones](https://www.skysports.com/football/news/13628549/man-utd-and-everton-interested-in-bringing-john-stones-back-to-england-as-doubts-grow-over-lisandro-martinezs-united-future-paper-talk) - **Sky Sports**
-4. [Maresca feels Man City gained a point with draw at Everton](https://dpa-international.com/sports/urn:newsml:dpa.com:20090101:261229-930-216433/) - **Dpa-international.com**
-5. [Love Island's Laura Anderson flaunts her abs in a black bikini as she returns to Dubai for a winter break with her boyfriend Clark Robertson nine months after fleeing conflict-hit city](https://www.dailymail.com/tvshowbiz/article-16400463/Love-Island-Laura-Anderson-flaunts-abs-black-bikini-returns-Dubai-fleeing-conflict.html) - **Dailymail.com**
-6. [Spurs on the up but De Zerbi must fix obvious striker flaw](https://www.bbc.com/sport/football/articles/cm3vvw70lek6o) - **BBC News**
-7. [Guehi Gets 7.5, Doku With 6 | Manchester City Players Rated In Lackluster Draw Vs Manchester City](https://the4thofficial.net/2026/12/guehi-gets-7-5-doku-with-6-manchester-city-players-rated-in-lackluster-draw-vs-manchester-city/) - **The4thofficial.net**
-8. [Everton Player Ratings vs Man City: Armstrong Shines But Team-Mate Gets 9](https://roundtable.io/sports/soccer/premier-league/everton/news/everton-player-ratings-vs-man-city-armstrong-shines-but-team-mate-gets-9) - **Roundtable.io**
-9. [PL talking points: Man Utd set for six-pointer as Arbeloa faces Arsenal test](https://www.skysports.com/football/news/13628032/premier-league-talking-points-as-alvaro-arbeloa-faces-arsenal-test-man-utd-chase-back-to-back-wins-aston-villa-and-liverpool-prepare-for-shoot-out) - **Sky Sports**
-10. [Leeds in dreamland as Farke 'inspired' by 'massive club'](https://www.bbc.com/sport/football/articles/cqrkkn8jzlgpo) - **BBC News**
+1. [Score Predictions: Will Sunderland Master Man Utd To Close Out 2026?](https://rokerreport.sbnation.com/match-previews/163454/score-predictions-will-sunderland-master-man-utd-to-close-out-2026) - **SB Nation**
+2. [Match Preview: Manchester United v Sunderland – Not A Usual Trip To Old Trafford](https://rokerreport.sbnation.com/match-previews/163876/match-preview-manchester-united-v-sunderland-not-a-usual-trip-to-old-trafford) - **SB Nation**
+3. [Starting XI: Is This How Sunderland Will Line Up At Old Trafford Tonight?](https://rokerreport.sbnation.com/general/163888/starting-xi-is-this-how-sunderland-will-line-up-at-old-trafford-tonight) - **SB Nation**
+4. ['It's too early!' - Enzo Maresca coy on Gianluigi Donnarumma return after Geronimo Rulli shines in Man City draw at Everton](https://www.goal.com/en-us/news/enzo-maresca-coy-gianluigi-donnarumma-return-geronimo-rulli-man-city-everton/bltc93edea1a81ffccc) - **Goal.com**
+5. [Rangers vs Dundee FC – Match preview and team news](https://thefootballfaithful.com/rangers-vs-dundee-fc-match-preview/) - **The Football Faithful**
+6. [Sunderland XI vs Manchester United – Predicted lineup and team news](https://thefootballfaithful.com/sunderland-xi-vs-manchester-united-lineup/) - **The Football Faithful**
+7. [Crystal Palace vs Bournemouth – Match preview and team news](https://thefootballfaithful.com/crystal-palace-vs-bournemouth-matchpreview/) - **The Football Faithful**
+8. [Bournemouth XI vs Crystal Palace – Predicted lineup and team news](https://thefootballfaithful.com/bournemouth-xi-vs-crystal-palace-lineup/) - **The Football Faithful**
+9. [Crystal Palace vs Bournemouth – Predicted lineup and team news](https://thefootballfaithful.com/crystal-palace-vs-bournemouth-lineup/) - **The Football Faithful**
+10. [Ipswich Town vs. Chelsea, Premier League: Preview, team news, how to watch](https://weaintgotnohistory.sbnation.com/premier-league/175214/ipswich-town-vs-chelsea-premier-league-preview-team-news-how-to-watch) - **SB Nation**
 
 
 ---
-*최근 업데이트: 2026-12-31 08:59:58 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2026-12-31 15:00:58 (KST) / (하루 100회 제한 준수 중)*
