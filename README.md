@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Rangers players, officials escape death in road crash](https://punchng.com/rangers-players-officials-escape-death-in-road-crash/) - **The Punch**
-2. [Manchester United news and rumors today, December 30, 2026: Sunderland, Luke Shaw, Harry Maguire, and more](https://worldsoccertalk.com/news/manchester-united-news-and-rumors-today-december-30-2026/) - **Worldsoccertalk.com**
-3. [Enzo Maresca Explains Why Phil Foden Remained Unused From the Man City Bench Against Everton](https://cityxtra.co.uk/CITYXTRA/news/enzo-maresca-explains-why-phil-foden-remained-unused-from-the-man-city-bench-against-everton) - **Cityxtra.co.uk**
-4. [Pro Bowl 2027: Travis Hunter, Parker Washington among first-time players to receive the honor](https://sports.yahoo.com/nfl/article/pro-bowl-2027-travis-hunter-parker-washington-among-first-time-players-to-receive-the-honor-142553815.html) - **Yahoo Entertainment**
-5. [Aston Villa vs Liverpool: Projected lineups for the 2026-27 Premier League match](https://worldsoccertalk.com/news/aston-villa-vs-liverpool-lineups-for-the-2026-27-premier-league-match/) - **Worldsoccertalk.com**
-6. [Ipswich Town vs Chelsea: Projected lineups for the 2026-27 Premier League match](https://worldsoccertalk.com/news/ipswich-town-vs-chelsea-lineups-for-the-2026-27-premier-league-match/) - **Worldsoccertalk.com**
-7. [Moyes warns Everton fans to be ‘careful what you wish for’](https://www.freemalaysiatoday.com/category/sports/2026/12/30/moyes-warns-everton-fans-to-be-careful-what-you-wish-for) - **Free Malaysia Today**
-8. [PROFILE | Why Monaco will try to fend off Liverpool’s interest in Lamine Camara just a little longer](https://www.getfootballnewsfrance.com/2026/profile-why-monaco-will-try-to-fend-off-liverpools-interest-in-lamine-camara-just-a-little-longer/) - **Get French Football News**
-9. ['I'm always ready to be hurt!' - Mikel Arteta makes brutally honest admission about Arsenal players after Declan Rice remark](https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_421994b2-31fe-48a5-8ac5-26e9f8e96711) - **Yahoo Entertainment**
-10. [ManCity slip up as Arsenal tighten title grip](https://sylhetmirror.com/2026/12/30/mancity-slip-up-as-arsenal-tighten-title-grip/) - **Sylhetmirror.com**
+1. [Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl](https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/) - **CBS Sports**
+2. [Villa down to 10 as Mings sees RED for foul on Mac Allister](https://www.skysports.com/football/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool) - **Sky Sports**
+3. [WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead](https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa/) - **101 Great Goals**
+4. [Bold 2027 Prediction Made About £40m Leeds United Star: Is The Hype Justified?](https://the4thofficial.net/2026/12/bold-2027-prediction-made-about-40m-leeds-united-star-is-the-hype-justified/) - **The4thofficial.net**
+5. [27 Bold Sports Predictions For 2027](https://www.foxsports.com/stories/nfl/bold-predictions-2027-sports-mlb-draft-cfb-cfp-dallas-cowboys-indiana-indycar-nascar) - **Fox Sports**
+6. [ David Raya does his best NFL impersonation as Arsenal take control](https://onefootball.com/en/news/david-raya-does-his-best-nfl-impersonation-as-arsenal-take-control-44048738) - **Onefootball.com**
+7. [Milwaukee Brewers 2026 in review: What a difference a year makes](https://sports.yahoo.com/mlb/article/milwaukee-brewers-2026-in-review-what-a-difference-a-year-makes-201833075.html) - **Yahoo Entertainment**
+8. [Raya's incredible throw sets up brilliant second for Arsenal!](https://www.skysports.com/football/video/13628696/goal-c-tzolis-41-fulham-1-2-arsenal) - **Sky Sports**
+9. [Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?](https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o) - **BBC News**
+10. [Celtic and Rangers force changes to £210m Scottish football TV deal amid fears over impact on fans](https://www.dailymail.com/sport/football/article-16402531/Celtic-Rangers-force-changes-210m-Scottish-football-TV-deal-amid-fears-impact-fans.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2026-12-31 23:43:19 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2027-01-01 06:14:16 (KST) / (하루 100회 제한 준수 중)*
