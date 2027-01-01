@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Texas vs. Wake Forest prediction, pick, odds, spread: Longhorns take on Demon Deacons in Rose Bowl](https://www.cbssports.com/college-football/news/texas-wake-forest-prediction-picks-odds-rose-bowl-cfp-quarterfinal-2026/) - **CBS Sports**
-2. [Villa down to 10 as Mings sees RED for foul on Mac Allister](https://www.skysports.com/football/video/13628707/off-t-mings-40-aston-villa-2-0-liverpool) - **Sky Sports**
-3. [WATCH: Pau Torres and John McGinn stun Liverpool as Aston Villa race into two-goal lead](https://www.101greatgoals.com/football/premier-league/watch-pau-torres-john-mcginn-stun-liverpool-aston-villa/) - **101 Great Goals**
-4. [Bold 2027 Prediction Made About £40m Leeds United Star: Is The Hype Justified?](https://the4thofficial.net/2026/12/bold-2027-prediction-made-about-40m-leeds-united-star-is-the-hype-justified/) - **The4thofficial.net**
-5. [27 Bold Sports Predictions For 2027](https://www.foxsports.com/stories/nfl/bold-predictions-2027-sports-mlb-draft-cfb-cfp-dallas-cowboys-indiana-indycar-nascar) - **Fox Sports**
-6. [ David Raya does his best NFL impersonation as Arsenal take control](https://onefootball.com/en/news/david-raya-does-his-best-nfl-impersonation-as-arsenal-take-control-44048738) - **Onefootball.com**
-7. [Milwaukee Brewers 2026 in review: What a difference a year makes](https://sports.yahoo.com/mlb/article/milwaukee-brewers-2026-in-review-what-a-difference-a-year-makes-201833075.html) - **Yahoo Entertainment**
-8. [Raya's incredible throw sets up brilliant second for Arsenal!](https://www.skysports.com/football/video/13628696/goal-c-tzolis-41-fulham-1-2-arsenal) - **Sky Sports**
-9. [Picked ahead of Welbeck and Estevao - who is Chelsea teenager Ezenwata?](https://www.bbc.co.uk/sport/football/articles/cm755dweyy73o) - **BBC News**
-10. [Celtic and Rangers force changes to £210m Scottish football TV deal amid fears over impact on fans](https://www.dailymail.com/sport/football/article-16402531/Celtic-Rangers-force-changes-210m-Scottish-football-TV-deal-amid-fears-impact-fans.html) - **Dailymail.com**
+1. [A sliding doors moment - so will the real Liverpool now stand up?](https://www.bbc.com/sport/football/articles/cmp331yd7r5lo) - **BBC News**
+2. [Iwobi, Bassey face growing Fulham relegation fears](https://punchng.com/iwobi-bassey-face-growing-fulham-relegation-fears/) - **The Punch**
+3. [Arsenal Lead, Brighton rise and Manchester United trail new order](https://clutchpoints.com/soccer/arsenal-lead-brighton-rise-and-manchester-united-trail-new-order) - **ClutchPoints**
+4. [Inter Lagos plot rebuild after difficult NPFL debut](https://punchng.com/inter-lagos-plot-rebuild-after-difficult-npfl-debut/) - **The Punch**
+5. [A sliding doors moment - so will the real Liverpool now stand up?](https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo) - **BBC News**
+6. [Year In Review: World Cup, USMNT, Balogun, Dominate U.S. Headlines](https://www.forbes.com/sites/michaellewis/2026/12/30/year-in-review-world-cup-usmnt-balogun-dominate-us--headlines/) - **Forbes**
+7. [A different element is needed to add teeth to the Manchester City attack](https://esteemedkompany.com/2026/12/31/a-different-element-is-needed-to-add-teeth-to-the-manchester-city-attack/) - **Esteemedkompany.com**
+8. [Why Man Utd's January agenda hangs on Rashford's future](https://www.bbc.com/sport/football/articles/c65yy5xl4k5qo) - **BBC News**
+9. [Mauricio Pochettino fires clear January transfer message to Man United chiefs after Sunderland win](https://thepeoplesperson.com/2026/12/31/mauricio-pochettino-urges-man-united-to-act-in-january-window-326575/) - **The Peoples Person**
+10. ['He's a player I love' - Arteta rules out Lewis-Skelly move](https://www.bbc.com/sport/football/articles/cx4gg2mj93lvo) - **BBC News**
 
 
 ---
-*최근 업데이트: 2027-01-01 06:14:16 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2027-01-01 10:56:33 (KST) / (하루 100회 제한 준수 중)*
