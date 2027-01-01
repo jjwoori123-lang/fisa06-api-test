@@ -1,16 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [Sofascore: Live Sports Scores v26.12.21 build 261221002](https://post.rlsbb.cc/sofascore-live-sports-scores-v26-12-21-build-261221002/) - **Rlsbb.cc**
-2. [Real Madrid reaches an agreement with Manchester United to sign 16-year-old striker JJ Gabriel](https://sports.yahoo.com/soccer/articles/real-madrid-reaches-agreement-manchester-174111000.html) - **Yahoo Entertainment**
-3. [Teenager JJ Gabriel joins Real Madrid after Manchester United exit​](https://www.channelnewsasia.com/sport/teenager-jj-gabriel-joins-real-madrid-after-manchester-united-exit-6745146) - **CNA**
-4. [The New Year's Day laws Labour is foisting on Britain: The first generation to be banned from buying cigarettes, Rayner's 'destructive' workers' rights... and a watered-down crackdown on immigration](https://www.dailymail.com/news/article-16403847/new-years-day-2027-laws-labour-britain.html) - **Dailymail.com**
-5. [Football Daily](https://www.bbc.co.uk/sounds/play/m0035ynj?at_campaign=rss) - **BBC News**
-6. [Liverpool now eyeing move to sign Champions League winner](https://anfieldindex.com/104791/liverpool-now-eyeing-move-to-sign-champions-league-winner.html) - **Anfieldindex.com**
-7. [Joao Pedro urges Chelsea winger Estevao to stay patient after Ipswich Town omission](https://sportsview.co.uk/2026/12/joao-pedro-urges-chelsea-winger-estevao-to-stay-patient-after-ipswich-town-omission) - **Sportsview.co.uk**
-8. [What to know for NFL's Week 17: Bengals-Ravens picks for New Year's Eve, plus Pro Bowl rosters](https://www.cbssports.com/nfl/news/pick-six-bengals-ravens-picks-pro-bowl-rosters-week-17-what-to-know/) - **CBS Sports**
-9. [TNS earn 31st Cymru Premier win of 2026](https://www.bbc.com/sport/football/articles/cmdxxnrdg2v9o) - **BBC News**
-10. [Seven bold soccer predictions for 2027: Ballon d'Or, Manchester City's future, Women's World Cup and more](https://www.cbssports.com/soccer/news/seven-bold-soccer-predictions-for-2027-ballon-dor-manchester-city-womens-world-cup-and-more/) - **CBS Sports**
+1. [How To Watch Saturday’s Delayed Rose Parade On TV & Streaming](https://deadline.com/2026/12/how-to-watch-2027-rose-parade-tv-streaming-1237261012/) - **Deadline**
+2. [Three New Year’s Resolutions for Manchester United](https://thebusbybabe.sbnation.com/general/36841/three-new-years-resolutions-for-manchester-united) - **SB Nation**
+3. [Arsenal’s win over Fulham was a huge relief, but we still need to change](https://www.justarsenal.com/arsenals-win-over-fulham-was-a-huge-relief-but-we-still-need-to-change/428802) - **Just Arsenal News**
+4. [Victor Wembanyama's record-setting outing leads Spurs past Hornets](https://www.expressnews.com/sports/spurs/article/victor-wembanyama-s-record-setting-outing-leads-22604683.php) - **San Antonio Express-News**
+5. [The lethal ex-Tottenham striker coming to the Premier League, the golfer who beat Scottie Scheffler and a 19-year-old Yorkshire heavyweight boxer: The future stars ready to breakthrough in 2027](https://www.dailymail.com/sport/othersports/article-16402225/The-goOur-experts-stars-sport-2027.html) - **Dailymail.com**
+6. [Andy Robertson weighs in on Spurs' goalscoring woes ahead of Man City trip](https://www.alloutsoccer.com/news/tottenham-hotspur-robertson-manchester-city-2147382) - **Alloutsoccer.com**
+7. [Arsenal & Chelsea dealt January transfer blow! Como refuse to sell €40m defender Jacobo Ramon as Real Madrid plot bargain €9m summer buy-back](https://www.goal.com/en-us/news/arsenal-chelsea-jacobo-ramon-real-madrid-buy-back-clause-como/bltf47757f19c185d5e) - **Goal.com**
+8. [In memoriam: Remembering the famous faces from around the world we lost in 2026](https://www.thejournal.ie/remembering-famous-faces-from-around-the-world-who-died-in-2026-7251764-Dec2026/) - **TheJournal.ie**
+9. [Scouting Report on Everton Target Roberto Fernandez](https://royalbluemersey.sbnation.com/english-premier-league-transfers-news-rumors/85916/scouting-report-everton-target-roberto-fernandez-transfer-rumours-latest) - **SB Nation**
+10. [Premier League star goes AWOL: Hull boss Sergej Jakirovic reveals he 'doesn't know' where striker Robinio Vaz, 19, is - and hasn't seen him since Christmas](https://www.dailymail.com/sport/football/article-16404669/hull-robinio-vaz-sergej-jakirovic.html) - **Dailymail.com**
 
 
 ---
-*최근 업데이트: 2027-01-02 02:42:39 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2027-01-02 08:22:30 (KST) / (하루 100회 제한 준수 중)*
