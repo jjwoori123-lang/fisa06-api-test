@@ -1,16 +1,15 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [From fear and tension to defiance and determination, JACK GAUGHAN speaks to Man City fans and hears how the guilty verdict is ripping them apart](https://www.dailymail.com/sport/football/article-16404035/Man-City-guilty-verdict-fans.html) - **Dailymail.com**
-2. [How Brighton's 'Babis' Kostoulas went from sulky and immature to explosive goal machine akin to Wayne Rooney thanks to James Milner and a Greek basketball coach](https://www.dailymail.com/sport/football/article-16401675/Brighton-Kostoulas-Wayne-Rooney.html) - **Dailymail.com**
-3. [Boston Red Sox Season In Review: Who Was Team’s MVP in 2026?](https://roundtable.io/sports/mlb/red-sox/news/boston-red-sox-season-in-review-who-was-team-s-mvp-in-2026) - **Roundtable.io**
-4. [Week 17 Yahoo Fantasy x Arena Club Slab Packs: Chase Joe Burrow, Jaxon Smith-Njigba and Ashton Jeanty grails](https://sports.yahoo.com/fantasy/article/week-17-yahoo-fantasy-x-arena-club-slab-packs-chase-joe-burrow-jaxon-smith-njigba-and-ashton-jeanty-grails-015023790.html) - **Yahoo Entertainment**
-5. [Bay Area sports calendar, Jan. 2-3](https://www.sfchronicle.com/sports/article/sportscal-22605167.php) - **San Francisco Chronicle**
-6. [Two Anfield legends, the £73m outcast and the fiery defender who has burnt his bridges at Man United: The stars who are free to hold talks with other clubs with their deals set to expire](https://www.dailymail.com/sport/football/article-16374873/Two-Anfield-legends-73m-outcast-fiery-defender-burnt-bridges-Man-United-stars-free-hold-talks-clubs-deals-set-expire.html) - **Dailymail.com**
-7. [Ilechukwu backs Rangers to bounce back](https://punchng.com/ilechukwu-backs-rangers-to-bounce-back/) - **The Punch**
-8. [Resilient Ipswich will go again – Aluko](https://punchng.com/resilient-ipswich-will-go-again-aluko/) - **The Punch**
-9. [MSP pitched Old Firm 'all stars' team to tackle sectarianism, newly released papers reveal](https://www.dailymail.com/news/article-16404407/MSP-pitched-Old-Firm-stars-team-tackle-sectarianism-newly-released-papers-reveal.html) - **Dailymail.com**
-10. [EXCLUSIVE: Radar Reveals All the Celebrities We Have Lost in 2026 as Lee Majors and Clint Eastwood Become Latest Stars to Die](https://radaronline.com/p/celebrities-who-died-in-2026-lee-majors-clint-eastwood-latest-stars/) - **Radaronline.com**
+1. [FPL GW19 Scout Picks: Our Best XI for Gameweek 19](https://www.nevermanagealone.com/playerpicks/17289/fpl-gw19-scout-picks-our-best-xi-for-gameweek-19) - **Nevermanagealone.com**
+2. [New Year's Day boost! David Moyes confirms 'fine' Harrison Armstrong and Jack Grealish are ready for Leeds United test](https://www.goal.com/en-us/news/david-moyes-harrison-armstrong-jack-grealish-everton-leeds-united/blta715e11b88018e16) - **Goal.com**
+3. [Three players to watch for potential free Serie A transfers in 2027](https://football-italia.net/3-players-watch-potential-free-2027-moves/) - **Football Italia**
+4. [Affordability, election and new Winnipeg soccer team among top stories to watch in 2027](https://www.cbc.ca/news/canada/manitoba/stories-to-watch-2027-9.7475735) - **CBC News**
+5. [Alexis Sanchez sees £3m contract terminated as former Arsenal and Man Utd star hits new career low in MLS](https://www.goal.com/en-us/news/alexis-sanchez-montreal-contract-terminated-arsenal-man-utd-mls/bltd7794fbe04dfc327) - **Goal.com**
+6. [Leeds United vs Everton: Match Preview, Latest Team News and Score Prediction](https://eplindex.com/154587/leeds-united-vs-everton-match-preview-latest-team-news-and-score-prediction.html) - **English Premier League Index - Opta Stats**
+7. [Liverpool receive green light to wrap up major January signing](https://anfieldindex.com/104795/liverpool-receive-green-light-to-wrap-up-major-january-signing.html) - **Anfieldindex.com**
+8. [ Yildiz update, Le Normand, Diallo and Lang off? Morning news ☀](https://onefootball.com/en/news/yildiz-update-le-normand-diallo-and-lang-off-morning-news-44055038) - **Onefootball.com**
+9. [Hatters sign Iceland winger Borgporsson](https://www.bbc.com/sport/football/articles/c6177r0w9vkeo) - **BBC News**
 
 
 ---
-*최근 업데이트: 2027-01-02 12:41:05 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2027-01-02 20:11:00 (KST) / (하루 100회 제한 준수 중)*
