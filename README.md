@@ -1,15 +1,16 @@
 # ⚽ 실시간 EPL 뉴스 (15분 주기 업데이트)
 
-1. [FPL GW19 Scout Picks: Our Best XI for Gameweek 19](https://www.nevermanagealone.com/playerpicks/17289/fpl-gw19-scout-picks-our-best-xi-for-gameweek-19) - **Nevermanagealone.com**
-2. [New Year's Day boost! David Moyes confirms 'fine' Harrison Armstrong and Jack Grealish are ready for Leeds United test](https://www.goal.com/en-us/news/david-moyes-harrison-armstrong-jack-grealish-everton-leeds-united/blta715e11b88018e16) - **Goal.com**
-3. [Three players to watch for potential free Serie A transfers in 2027](https://football-italia.net/3-players-watch-potential-free-2027-moves/) - **Football Italia**
-4. [Affordability, election and new Winnipeg soccer team among top stories to watch in 2027](https://www.cbc.ca/news/canada/manitoba/stories-to-watch-2027-9.7475735) - **CBC News**
-5. [Alexis Sanchez sees £3m contract terminated as former Arsenal and Man Utd star hits new career low in MLS](https://www.goal.com/en-us/news/alexis-sanchez-montreal-contract-terminated-arsenal-man-utd-mls/bltd7794fbe04dfc327) - **Goal.com**
-6. [Leeds United vs Everton: Match Preview, Latest Team News and Score Prediction](https://eplindex.com/154587/leeds-united-vs-everton-match-preview-latest-team-news-and-score-prediction.html) - **English Premier League Index - Opta Stats**
-7. [Liverpool receive green light to wrap up major January signing](https://anfieldindex.com/104795/liverpool-receive-green-light-to-wrap-up-major-january-signing.html) - **Anfieldindex.com**
-8. [ Yildiz update, Le Normand, Diallo and Lang off? Morning news ☀](https://onefootball.com/en/news/yildiz-update-le-normand-diallo-and-lang-off-morning-news-44055038) - **Onefootball.com**
-9. [Hatters sign Iceland winger Borgporsson](https://www.bbc.com/sport/football/articles/c6177r0w9vkeo) - **BBC News**
+1. [Premier League preview pod: Ipswich home](https://shows.acast.com/arseblog/episodes/premier-league-preview-pod-ipswich-home) - **Acast.com**
+2. [Man United and Liverpool set to miss out on midfield transfer target](https://eplindex.com/154592/man-united-and-liverpool-set-to-miss-out-on-midfield-transfer-target.html) - **English Premier League Index - Opta Stats**
+3. [Analysing Spurs ahead of Sunday’s Premier League clash](https://www.mancity.com/news/mens/tottenham-hotspur-opta-analysis-january-2027-63934419) - **Manchester City FC**
+4. [Aidan Morris scores first Middlesbrough brace in lopsided victory](https://sbisoccer.com/2027/01/aidan-morris-scores-first-middlesbrough-brace-in-lopsided-victory) - **Sbisoccer.com**
+5. [Liverpool star reflects on ‘unbelievable’ moment in Aston Villa win](https://anfieldindex.com/104801/liverpool-star-reflects-on-unbelievable-moment-in-aston-villa-win.html) - **Anfieldindex.com**
+6. [How to watch Serie A on Paramount+: Fiorentina vs. Lazio, Bologna vs. Juventus and more](https://www.cbssports.com/soccer/news/how-to-watch-serie-a-on-paramount-fiorentina-vs-lazio-bologna-vs-juventus-and-more/) - **CBS Sports**
+7. [EPL: Maresca backs Foden to play key role despite reduced game time](https://punchng.com/epl-maresca-backs-foden-to-play-key-role-despite-reduced-game-time/) - **The Punch**
+8. [Man Utd face stiff Brighton test as Liverpool eye second spot](https://sylhetmirror.com/2027/01/01/man-utd-face-stiff-brighton-test-as-liverpool-eye-second-spot/) - **Sylhetmirror.com**
+9. [Como tells Arsenal to forget about signing their youngster this month](https://www.justarsenal.com/como-tells-arsenal-to-forget-about-signing-their-youngster-this-month/428831) - **Just Arsenal News**
+10. [Liverpool takes a cautious approach with Virgil van Dijk's knee injury return](https://sports.yahoo.com/soccer/articles/liverpool-takes-cautious-approach-virgil-162955148.html) - **Yahoo Entertainment**
 
 
 ---
-*최근 업데이트: 2027-01-02 20:11:00 (KST) / (하루 100회 제한 준수 중)*
+*최근 업데이트: 2027-01-03 02:27:45 (KST) / (하루 100회 제한 준수 중)*
